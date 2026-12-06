@@ -1,0 +1,73 @@
+claim_id	contrast	note
+adams2020-C03	IPF_vs_control	round 4: tested on state Goblet (claims/state_claims.tsv)
+adams2020-C10	IPF_vs_COPD	round 4: tested on state Aberrant basaloid (claims/state_claims.tsv)
+adams2020-C14	IPF_vs_control	round 4: tested on state Systemic venous EC (claims/state_claims.tsv)
+adams2020-C15	IPF_vs_COPD	round 4: tested on state Systemic venous EC (claims/state_claims.tsv)
+adams2020-C16	not_available	subpopulation share (peribronchial VE (pVE, COL15A1+)) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+adams2020-C23	IPF_vs_control	round 4: tested on state Langerhans DCs (claims/state_claims.tsv)
+adams2020-C24	IPF_vs_control	round 4: tested on state Tregs (claims/state_claims.tsv)
+adams2020-C25	IPF_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+aran2019-C07	bleo_fibrotic_vs_control	round 4: tested on state Monocyte-derived macrophages (claims/state_claims.tsv)
+choi2020-C01	bleo_fibrotic_vs_control	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C04	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C05	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C06	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C07	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C10	not_available	subpopulation share (hAT2) tested as the whole AT2 class would be a class-level proxy; needs state labels
+choi2020-C13	bleo_early_vs_control	round 4: tested on state Interstitial macrophages (claims/state_claims.tsv)
+choi2020-C15	within	round 4: tested on state Interstitial macrophages (claims/state_claims.tsv)
+choi2020-C16	within	round 4: tested on state Alveolar macrophages (claims/state_claims.tsv)
+choi2020-C23	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+choi2020-C24	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+habermann2020-C02	ILD_vs_control	round 4: tested on state SCGB3A2+ secretory (claims/state_claims.tsv)
+habermann2020-C07	ILD_vs_control	round 4: tested on state Myofibroblasts (claims/state_claims.tsv)
+habermann2020-C08	ILD_vs_control	round 4: tested on state PLIN2+ fibroblasts (claims/state_claims.tsv)
+habermann2020-C09	ILD_vs_control	round 4: tested on state HAS1hi fibroblasts (claims/state_claims.tsv)
+kobayashi2020-C04	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+kobayashi2020-C06	bleo_fibrotic_vs_control	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+kobayashi2020-C12	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+kobayashi2020-C13	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+kobayashi2020-C23	within	round 4: tested on state Aberrant basaloid (claims/state_claims.tsv)
+morse2019-C01	within	round 4: tested on state Alveolar macrophages (claims/state_claims.tsv)
+morse2019-C02	within	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+morse2019-C04	not_available	subpopulation share (FABP4hi macrophages) tested as the whole Macrophages class would be a class-level proxy; needs state labels
+morse2019-C06	IPF_vs_control	round 4: the claim is about the whole class; class composition test
+morse2019-C08	IPF_vs_control	round 4: tested on state Goblet (claims/state_claims.tsv)
+morse2019-C09	IPF_vs_control	round 4: tested on state Club (claims/state_claims.tsv)
+morse2019-C11	IPF_vs_control	round 4: tested on state Alveolar macrophages (claims/state_claims.tsv)
+morse2019-C12	not_available	subpopulation share (FCN1hi monocyte/macrophages) tested as the whole Macrophages; Monocytes class would be a class-level proxy; needs state labels
+morse2019-C14	IPF_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+morse2019-C15	IPF_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+morse2019-C31	not_available	subpopulation share (SPP1hi macrophages) tested as the whole Macrophages class would be a class-level proxy; needs state labels
+morse2019-C35	not_available	subpopulation structure / ranking within macrophages: not testable on class pseudobulk (never force a test)
+peyser2019-C10	not_available	subpopulation share (proliferating myeloid cells) tested as the whole Immune (other) class would be a class-level proxy; needs state labels
+reyfman2019-C01	ILD_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+reyfman2019-C21	not_available	subpopulation share (epithelial cluster 3 (AT2, DMBT1/SERPINA1/CHI3L1)) tested as the whole AT2 class would be a class-level proxy; needs state labels
+reyfman2019-C24	ILD_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+reyfman2019-C25	IPF_vs_ILDother	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)
+strunz2020-C02	not_available	subpopulation share (Ly6c2+ monocytes) tested as the whole Monocytes class would be a class-level proxy; needs state labels
+strunz2020-C03	bleo_fibrotic_vs_control	round 4: tested on state Arg1+ macrophages (claims/state_claims.tsv)
+strunz2020-C04	bleo_fibrotic_vs_control	round 4: the claim is about the whole class; class composition test
+strunz2020-C05	bleo_fibrotic_vs_control	round 4: tested on state Mfge8+ resolution macrophages (claims/state_claims.tsv)
+strunz2020-C08	bleo_fibrotic_vs_control	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+strunz2020-C16	within	round 4: tested on state Krt8+ ADI (claims/state_claims.tsv)
+truchi2025-C05	bleo_fibrotic_vs_control	round 4: tested on state Monocyte-derived macrophages (claims/state_claims.tsv)
+truchi2025-C06	bleo_fibrotic_vs_control	round 4: tested on state Alveolar macrophages (claims/state_claims.tsv)
+truchi2025-C07	not_available	macrophage subset dynamics (no difference by age) tested as the whole Macrophages class would be a class-level proxy; needs state labels
+truchi2025-C08	not_available	subpopulation share (SV EC (systemic venous EC)) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C10	not_available	subpopulation share (sCap (systemic capillary EC)) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C12	not_available	subpopulation share (Lrg1pos gCap; Lrg1pos aCap) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C21	IPF_vs_control	round 4: tested on state Systemic venous EC (claims/state_claims.tsv)
+truchi2025-C25	not_available	subpopulation share (Lrg1pos gCap; Lrg1pos aCap; sCap; Prolif. EC; SV EC) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C26	not_available	subpopulation share (Lrg1pos gCap; Lrg1pos aCap; sCap; Prolif. EC; SV EC) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C27	not_available	subpopulation share (PV EC; Arterial EC) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+truchi2025-C28	not_available	subpopulation share (gCap; aCap) tested as the whole Endothelial class would be a class-level proxy; needs state labels
+tsukui2020-C01	bleo_fibrotic_vs_control	round 4: tested on state CTHRC1+ fibroblasts (claims/state_claims.tsv)
+tsukui2020-C04	bleo_fibrotic_vs_control	round 4: tested on state Alveolar fibroblasts (claims/state_claims.tsv)
+tsukui2020-C15	ILD_vs_control	round 4: tested on state CTHRC1+ fibroblasts (claims/state_claims.tsv)
+tsukui2020-C19	ILD_vs_control	round 4: the claim is about the whole class; class composition test
+tsukui2020-C20	ILD_vs_control	round 4: tested on state Alveolar fibroblasts (claims/state_claims.tsv)
+vannan2025-C01	ILD_vs_control	round 4: tested on state SCGB3A2+ secretory (claims/state_claims.tsv)
+vannan2025-C19	within	round 4: tested on state Aberrant basaloid (claims/state_claims.tsv)
+vannan2025-C23	not_available	subpopulation share (FABP4+ (alveolar) macrophages) tested as the whole Macrophages class would be a class-level proxy; needs state labels
+vannan2025-C25	ILD_vs_control	round 4: tested on state SPP1+ macrophages (claims/state_claims.tsv)

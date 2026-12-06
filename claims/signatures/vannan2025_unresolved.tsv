@@ -1,0 +1,4 @@
+claim_id	term	reason
+vannan2025-C01	SCGB3A2+ epithelial cells (SCGB3A2, SFTPC co-expression)	not one of the 47 annotated cell types (Supplementary Table 2 has Secretory, Goblet, Transitional AT2) and no marker list in the supplement; the claim's genes field is used
+vannan2025-C18	COL1A1, MMP7, SOX4, SOX9 higher in KRT5-/KRT17+ cells than other epithelial cells (Fig. 4j)	claim rests on genes named in the text; the claim's genes field is used. The Fig. 4j gene list is not in the supplement; the Table 10 KRT5-/KRT17+ list (linked to C08) is a literature marker set, a different claim
+vannan2025-C19	GO / PANTHER categories of KRT5-/KRT17+ genes: ECM organization, cell adhesion, motility	Supplementary Table 12 gives only term ids, names and groupings, no member genes; the Fig. 4j genes are not in the supplement

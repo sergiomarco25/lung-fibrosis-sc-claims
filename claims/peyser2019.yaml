@@ -1,0 +1,246 @@
+- id: peyser2019-C01
+  paper: peyser2019
+  statement: A 49-gene signature defines an activated subpopulation of fibroblasts in bleomycin-injured mouse lungs at day 11.
+  quote: a 49-gene signature that defined an activated subpopulation of fibroblasts
+  location: Abstract
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: activated fibroblasts (49-gene signature)
+  claim_type: state_existence
+  direction: exists
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: Supplementary material of the paper (not read; 49-gene signature list); not in the abstract
+  reported_stat: 49 genes from three complementary methods; 1,945 fibroblasts (GEO summary)
+  unit_of_analysis: cells
+  method: three complementary single-cell analysis techniques
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Gene list
+    is in the paper''s tables, not read. Authors call these cells activated fibroblasts, and discuss myofibroblasts separately, so cell_type is Fibroblasts.'
+- id: peyser2019-C02
+  paper: peyser2019
+  statement: 'Fibroblast number does not increase after bleomycin injury at day 11 (no difference claim): early fibrosis involves no significant change in fibroblast number.'
+  quote: early events in lung fibrosis need not involve significant changes in fibroblast number
+  location: Abstract (conclusion 4); GEO series summary
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: ''
+  reported_stat: not reported in abstract
+  unit_of_analysis: not stated in abstract (likely cells or mice)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. No-difference
+    claim; the GEO summary says ''fibroblast number did not increase after injury''. Authors state it for day 11 only.'
+- id: peyser2019-C03
+  paper: peyser2019
+  statement: None of the genes of the activated-fibroblast signature is specific to the activated cells or to the disease setting; the same genes are expressed in saline-control fibroblasts.
+  quote: none of the identified genes were specific to the activated cells
+  location: Abstract
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: activated fibroblasts (49-gene signature)
+  claim_type: state_existence
+  direction: NA
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: Supplementary material of the paper (not read; 49-gene signature list); not in the abstract
+  reported_stat: not reported in abstract
+  unit_of_analysis: cells
+  method: single-cell expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Null-type
+    claim: signature genes not disease-specific. Tests: signature genes also expressed in control fibroblasts. Hard to score as a replicate-level claim; use with C01.'
+- id: peyser2019-C04
+  paper: peyser2019
+  statement: Activated fibroblasts are not a separate population but show a similar, yet amplified, gene expression pattern compared with non-activated (control) fibroblasts.
+  quote: exhibit a similar, yet amplified, gene expression pattern to control cells
+  location: Abstract
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: activated fibroblasts (49-gene signature)
+  claim_type: de_pathway
+  direction: up
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: Supplementary material of the paper (not read; 49-gene signature list); not in the abstract
+  reported_stat: not reported in abstract
+  unit_of_analysis: cells
+  method: single-cell expression
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Direction
+    up is the amplified expression of the same genes in bleomycin fibroblasts; the abstract phrase compares activated with control cells, so mapping to bleomycin vs saline is an interpretation.'
+- id: peyser2019-C05
+  paper: peyser2019
+  statement: Defining myofibroblasts with any single marker fails to capture much of the underlying fibroblast biology.
+  quote: defining myofibroblasts with any single marker will fail to capture much of the underlying biology
+  location: Abstract (conclusion 1)
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: ''
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Interpretive
+    conclusion about marker use, not a group difference.'
+- id: peyser2019-C06
+  paper: peyser2019
+  statement: Fibroblast activation is poorly correlated with expression of TGF-beta pathway genes.
+  quote: fibroblast activation is poorly correlated with expression of transforming growth factor-β pathway genes
+  location: Abstract (conclusion 2)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: activated fibroblasts (49-gene signature)
+  claim_type: other
+  direction: NA
+  comparison: bleomycin vs saline at day 11
+  genes:
+  - Tgfb1
+  - Tgfb2
+  - Tgfb3
+  - Tgfbr1
+  - Tgfbr2
+  gene_source: ''
+  reported_stat: not reported in abstract
+  unit_of_analysis: cells
+  method: ''
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. No-correlation
+    claim at cell level; not a donor-level contrast. Genes are our guess at the TGF-beta pathway (not listed in the abstract).'
+- id: peyser2019-C07
+  paper: peyser2019
+  statement: 'Single-cell analysis of nintedanib treatment provides insight into the mechanism of action of this effective therapy: nintedanib alters bleomycin-induced fibroblast or lung cell programmes.'
+  quote: single-cell analysis provides insight into the mechanism of action of effective therapies (nintedanib)
+  location: Abstract (conclusion 3)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: bleomycin+nintedanib vs bleomycin
+  genes: []
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: ''
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. AMBIGUOUS:
+    the abstract states no specific nintedanib effect, so no direction or gene can be recorded. Needs full text to add specific treatment claims (genes, cell types).'
+- id: peyser2019-C08
+  paper: peyser2019
+  statement: Macrophages increase in number after bleomycin injury at day 11.
+  quote: such as macrophages, dendritic cells, and proliferating myeloid cells
+  location: Abstract (conclusion 4)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: ''
+  reported_stat: not reported in abstract
+  unit_of_analysis: not stated
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Abstract lists
+    populations that increase in number in early fibrosis.'
+- id: peyser2019-C09
+  paper: peyser2019
+  statement: Dendritic cells increase in number after bleomycin injury at day 11.
+  quote: such as macrophages, dendritic cells, and proliferating myeloid cells
+  location: Abstract (conclusion 4)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Dendritic cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs saline at day 11
+  genes: []
+  gene_source: ''
+  reported_stat: not reported in abstract
+  unit_of_analysis: not stated
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. '
+- id: peyser2019-C10
+  paper: peyser2019
+  statement: Proliferating myeloid cells increase in number after bleomycin injury at day 11.
+  quote: such as macrophages, dendritic cells, and proliferating myeloid cells
+  location: Abstract (conclusion 4)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Immune (other)
+  cell_state: proliferating myeloid cells
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs saline at day 11
+  genes:
+  - Mki67
+  - Top2a
+  gene_source: ''
+  reported_stat: not reported in abstract
+  unit_of_analysis: not stated
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (oropharyngeal), male C57BL/6 12-13 weeks, whole-lung scRNA-seq at day 11, saline n=4, bleomycin n=4, bleomycin+nintedanib n=3 (GSE129605). ABSTRACT ONLY: full text (Am J
+    Respir Cell Mol Biol 2019;61:74-85) is not open access and not in PMC or Europe PMC, so claims come from the abstract and the GEO series summary; no figure panels or statistics are given. Proliferating
+    myeloid cells mapped to Immune (other); the genes are typical proliferation markers, not from the paper.'

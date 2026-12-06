@@ -1,0 +1,767 @@
+- id: vannan2025-C01
+  paper: vannan2025
+  statement: SCGB3A2+ epithelial cells are restricted to small/terminal airways in control lungs but are found widely in remodeled areas of PF lungs, where they often co-express SFTPC.
+  quote: SCGB3A2+ epithelial cells were restricted to small/terminal airways in control lungs
+  location: Extended Data Fig. 6a; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Secretory
+  cell_state: SCGB3A2+
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: PF vs unaffected
+  genes:
+  - SCGB3A2
+  - SFTPC
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based spatial localisation (descriptive)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Confirms earlier scRNA-seq reports (re-analysed concept). Distal-lung location cannot be tested in dissociated data; the testable part is a higher SCGB3A2+ share of epithelial cells in PF.
+- id: vannan2025-C02
+  paper: vannan2025
+  statement: PI16+/MFAP5+ adventitial fibroblasts are largely associated with the vasculature.
+  quote: PI16+/MFAP5+ adventitial fibroblasts were largely associated with vasculature
+  location: Extended Data Fig. 6b; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: PI16+/MFAP5+ adventitial fibroblasts
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: adventitial fibroblasts vs vasculature
+  genes:
+  - PI16
+  - MFAP5
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based localisation
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: vessel annotation or endothelial / smooth muscle cell positions
+  notes: Normal-tissue localisation claim, not disease related.
+- id: vannan2025-C03
+  paper: vannan2025
+  statement: WNT5A+ myofibroblasts are found in ductal regions and at the interface between the lamina propria and adventitia of conducting airways.
+  quote: WNT5A+ myofibroblasts were observed in ductal regions
+  location: Fig. 2h,i; Extended Data Fig. 6c; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: WNT5A+ myofibroblasts
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: myofibroblasts vs airway structures
+  genes:
+  - WNT5A
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based localisation
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: airway annotation or airway epithelial cell positions
+  notes: Authors call these myofibroblasts. Mapped as Myofibroblasts.
+- id: vannan2025-C04
+  paper: vannan2025
+  statement: Activated 'fibrotic' fibroblasts (CTHRC1/FAP/POSTN) are concentrated in subepithelial regions beneath areas of extensive epithelial metaplasia.
+  quote: most concentrated in subepithelial regions underlying areas of extensive epithelial metaplasia
+  location: Fig. 2h,i; Results 'Diverse cellular landscape of the lung'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Fibroblasts; Transitional epithelial
+  cell_state: activated fibrotic fibroblasts (CTHRC1+/FAP+/POSTN+)
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: activated fibrotic fibroblasts vs remodeled epithelium
+  genes:
+  - CTHRC1
+  - FAP
+  - POSTN
+  gene_source: Supplementary Table 2
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based localisation
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Authors do not call these myofibroblasts here, so Fibroblasts.
+- id: vannan2025-C05
+  paper: vannan2025
+  statement: COL15A1+ 'systemic venous' endothelial cells are found widely in PF samples, particularly those with the most advanced structural remodeling.
+  quote: found relatively widely in PF samples, particularly those with the most advanced structural remodeling
+  location: Extended Data Fig. 6d; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Endothelial
+  cell_state: COL15A1+ systemic venous endothelial cells
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: along percent pathology (higher = more remodeling)
+  genes:
+  - COL15A1
+  gene_source: Supplementary Table 2
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based localisation
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: remodeling severity or fibrosis grade
+  notes: Qualitative statement; no statistic reported in the text.
+- id: vannan2025-C06
+  paper: vannan2025
+  statement: KRT5-/KRT17+ aberrant basaloid cells are located in close proximity to activated fibrotic fibroblasts.
+  quote: close proximity to activated fibrotic fibroblasts
+  location: Supplementary Fig. 3; Results 'Diverse cellular landscape of the lung'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial; Fibroblasts
+  cell_state: KRT5-/KRT17+ (aberrant basaloid)
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: KRT5-/KRT17+ cells vs activated fibrotic fibroblasts (nearest neighbours)
+  genes:
+  - KRT5
+  - KRT17
+  - CTHRC1
+  - FAP
+  gene_source: Supplementary Tables 2,3,11
+  reported_stat: log OR of nearest neighbour; FDR<0.05
+  unit_of_analysis: cells within niches
+  method: Nearest-neighbour odds ratio (cell-level)
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Consistent with earlier reports (authors' prior work). Cell-level proximity statistics.
+- id: vannan2025-C07
+  paper: vannan2025
+  statement: KRT5-/KRT17+ cells are most likely to be adjacent to alveolar-type rather than airway-type epithelial cells, and more so in less than in severely remodeled regions.
+  quote: most likely to be located adjacent to alveolar type rather than airway-type epithelial cells
+  location: Supplementary Figs. 3,4; Supplementary Table 3; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial; AT2; AT1
+  cell_state: KRT5-/KRT17+
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: 'KRT5-/KRT17+ neighbours: alveolar-type vs airway-type epithelium'
+  genes:
+  - KRT5
+  - KRT17
+  gene_source: Supplementary Table 3
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Neighbourhood enrichment
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Contrasts with one recent report cited by the authors (airway-type adjacency). Second half (more adjacent to airway-type in severely remodeled regions) folded in.
+- id: vannan2025-C08
+  paper: vannan2025
+  statement: KRT5-/KRT17+ cells are most abundant in less affected PF regions compared with more affected regions.
+  quote: were most abundant in less affected regions
+  location: Supplementary Fig. 5; Results 'Diverse cellular landscape of the lung'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung_less_affected; lung_more_affected
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ (aberrant basaloid)
+  claim_type: composition
+  direction: up
+  comparison: less affected vs more affected PF samples
+  genes:
+  - KRT5
+  - KRT17
+  gene_source: Supplementary Fig. 5
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: propeller/limma on logit-transformed proportions (sample level)
+  testable_with: spatial
+  test_template: composition_donor
+  requires: less/more fibrotic region labels
+  notes: 'Direction relative to less affected. Region mapping: ''less affected'' = percent pathology <75%, ''more affected'' >=75% (Methods); mapped to lung_less_affected / lung_more_affected.'
+- id: vannan2025-C09
+  paper: vannan2025
+  statement: Unaffected lungs are defined by healthy alveolar niches (transcript niche T4, cell niche C8) that have substantially lower relative abundance in PF samples.
+  quote: which had substantially lower relative abundance in PF samples
+  location: Fig. 3b,c; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: All
+  cell_state: healthy alveolar niche (T4; C8)
+  claim_type: composition
+  direction: down
+  comparison: PF vs unaffected
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: Fig. 3c; 10 unaffected, 35 PF samples
+  unit_of_analysis: samples
+  method: Niche proportions per sample (GraphSAGE transcript niches; Seurat cell niches)
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Niche is a spatial construct; testing requires spatial data and a niche definition or a proxy (AT1, AT2, capillary, alveolar fibroblast share). Unaffected n counts samples (9 donors).
+- id: vannan2025-C10
+  paper: vannan2025
+  statement: Immune niches (T2, C7, C9) are enriched in PF compared with unaffected lungs.
+  quote: many niches were either disease-emergent or enriched in disease
+  location: Fig. 3c; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Immune (other); T cells; B cells
+  cell_state: immune/lymphoid niches T2, C7, C9
+  claim_type: composition
+  direction: up
+  comparison: PF vs unaffected
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: Fig. 3c, Supplementary Fig. 14
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: One of three niche-family claims in this paragraph (immune, fibrotic, transitional epithelial).
+- id: vannan2025-C11
+  paper: vannan2025
+  statement: Fibrotic niches (T6, T9, C4) are enriched in PF compared with unaffected lungs; T6 contains activated fibrotic fibroblasts around remodeled epithelium and T9 reflects broader end-stage fibrosis.
+  quote: T6 included activated fibrotic fibroblasts
+  location: Fig. 3b,c; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: fibrotic niches T6, T9, C4
+  claim_type: composition
+  direction: up
+  comparison: PF vs unaffected
+  genes:
+  - CTHRC1
+  - FAP
+  - POSTN
+  - COL1A1
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Fibroblast classes in niches are not called myofibroblasts.
+- id: vannan2025-C12
+  paper: vannan2025
+  statement: Transitional epithelial niches (T3, C2) are nearly absent from control samples and contain the majority of epithelial cells of diseased samples.
+  quote: Transitional epithelial niches were nearly absent from control samples
+  location: Fig. 3c; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: transitional epithelial niches T3, C2
+  claim_type: composition
+  direction: up
+  comparison: PF vs unaffected
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Testable as the share of transitional / KRT5-/KRT17+ epithelial cells in PF vs control.
+- id: vannan2025-C13
+  paper: vannan2025
+  statement: Lymphocytic-inflammation niches (T2, C9) are much more prevalent in more remodeled samples, suggesting a role in later rather than early pathogenesis.
+  quote: niches enriched for lymphocytic inflammation (T2, C9) were much more prevalent in more remodeled samples
+  location: Fig. 3c; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung_less_affected; lung_more_affected
+  cell_type: T cells; B cells; Immune (other)
+  cell_state: lymphoid niches T2, C9
+  claim_type: composition
+  direction: up
+  comparison: more affected vs less affected PF samples
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Authors' 'later disease' interpretation is speculation; the abundance difference is the claim.
+- id: vannan2025-C14
+  paper: vannan2025
+  statement: 'Even minimally remodeled (less affected) regions of PF lungs have a niche composition closer to more affected PF than to controls: the healthy alveolar niche is nearly absent from them.'
+  quote: more closely resembled that of more affected PF than control lungs
+  location: Fig. 3c; Results 'Niche analyses reveal disease-emergent cellular interactions'; Discussion
+  centrality: headline
+  modality: spatial-Xenium
+  region: lung_less_affected; lung_more_affected; lung
+  cell_type: All
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: less affected PF vs unaffected (vs more affected PF)
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: Niche proportions per sample (descriptive)
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: 'Direction NA because the claim is a similarity (less affected PF closer to more affected than to unaffected). A test: healthy alveolar niche or AT1/capillary share lower in less affected PF than unaffected, similar to more affected.'
+- id: vannan2025-C15
+  paper: vannan2025
+  statement: Epithelial detachment from the basement membrane is strongly associated with transcript niche T3 and cell niche C3, which contain most KRT5-/KRT17+ cells (96% and 64%).
+  quote: epithelial detachment was strongly associated with the transcript- and cell-based niches T3 and C3
+  location: Fig. 3b,d; Fig. 4a; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ (aberrant basaloid)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: KRT5-/KRT17+ cells across niches
+  genes:
+  - KRT5
+  - KRT17
+  gene_source: Supplementary Table 9
+  reported_stat: 96% (T3) and 64% (C3) of KRT5-/KRT17+ cells
+  unit_of_analysis: cells
+  method: Cell assignment to niches
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Detachment is a histology annotation; the testable part is niche or neighbourhood membership of KRT5-/KRT17+ cells.
+- id: vannan2025-C16
+  paper: vannan2025
+  statement: The detachment-associated niches T3 and C3 are present across PF samples (slightly higher in less affected biopsies) and virtually absent in controls.
+  quote: virtually absent in controls
+  location: Fig. 4h; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: niches T3, C3
+  claim_type: composition
+  direction: up
+  comparison: PF vs unaffected
+  genes: []
+  gene_source: Supplementary Table 2 (cell types), Supplementary Table 9 (niche markers)
+  reported_stat: n = 10 unaffected, 15 less affected, 20 more affected samples
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Slightly higher in less affected than more affected, as stated in the text, not separately claimed. 45 samples from 35 donors.
+- id: vannan2025-C17
+  paper: vannan2025
+  statement: Within the C3 niche, KRT5-/KRT17+ cells and activated fibrotic fibroblasts are significantly more likely to be each other's nearest neighbour, the strongest such association of any niche.
+  quote: within the C3 niche, we see a significantly increased likelihood for proximity
+  location: Fig. 4i; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial; Fibroblasts
+  cell_state: KRT5-/KRT17+; activated fibrotic fibroblasts
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: KRT5-/KRT17+ vs activated fibroblasts within niche C3
+  genes:
+  - KRT5
+  - KRT17
+  - CTHRC1
+  - FAP
+  gene_source: Supplementary Tables 2,11
+  reported_stat: log OR with 5-95% CI, FDR<0.05; n = 6-29,535 cells per cell type per niche
+  unit_of_analysis: cells
+  method: Nearest-neighbour odds ratio
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Cell-level statistics; pooled across samples.
+- id: vannan2025-C18
+  paper: vannan2025
+  statement: KRT5-/KRT17+ cells express higher COL1A1, MMP7, SOX4 and SOX9 than other epithelial cell types.
+  quote: increased COL1A1, known PF blood biomarker MMP7
+  location: Fig. 4j; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ (aberrant basaloid)
+  claim_type: de_gene
+  direction: up
+  comparison: KRT5-/KRT17+ cells vs other epithelial cell types
+  genes:
+  - COL1A1
+  - MMP7
+  - SOX4
+  - SOX9
+  gene_source: Fig. 4j; Supplementary Table 12
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Differential expression versus all other epithelial types
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Within-dataset marker contrast, matches prior scRNA-seq literature; test as a signature in other data.
+- id: vannan2025-C19
+  paper: vannan2025
+  statement: Genes specific to KRT5-/KRT17+ cells map to Gene Ontology pathways of extracellular matrix organization, cell adhesion and motility.
+  quote: correspond to Gene Ontology (GO) pathways related to extracellular matrix organization
+  location: Fig. 4j; Supplementary Table 12; Results 'Niche analyses reveal disease-emergent cellular interactions'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ (aberrant basaloid)
+  claim_type: de_pathway
+  direction: up
+  comparison: KRT5-/KRT17+ cells vs other epithelial cell types
+  genes: []
+  gene_source: Supplementary Table 12 (GO and PANTHER groupings)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: GO / PANTHER over-representation
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Member genes in Supplementary Table 12, not read. The detachment mechanism the authors suggest is speculation.
+- id: vannan2025-C20
+  paper: vannan2025
+  statement: Granulomas and tertiary lymphoid structures are marked predominantly by the immune niches C9 and T2, and multinucleated cells by C11 and T8.
+  quote: predominantly in the disease-enriched C9 and T2 immune niches
+  location: Fig. 3d; Supplementary Fig. 17
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Immune (other)
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: histologic annotations vs niches
+  genes: []
+  gene_source: Supplementary Fig. 17b
+  reported_stat: ''
+  unit_of_analysis: annotated regions
+  method: Niche composition of annotated features
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Rests on clinician H&E annotations of 27 histologic features, not available in other datasets.
+- id: vannan2025-C21
+  paper: vannan2025
+  statement: A cell-based niche of macrophage accumulation within airspaces (C11) is found across all PF samples irrespective of diagnosis and is more abundant in PF than in unaffected lungs.
+  quote: found across all disease samples irrespective of diagnosis
+  location: Fig. 5a,b; Results 'Disease-emergent macrophages accumulate in airspaces'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages
+  cell_state: airspace macrophage niche C11
+  claim_type: composition
+  direction: up
+  comparison: PF vs unaffected
+  genes: []
+  gene_source: Supplementary Table 9
+  reported_stat: n = 10 unaffected, 15 less affected, 20 more affected samples (Fig. 5a)
+  unit_of_analysis: samples
+  method: Niche proportions per sample
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: Direction of the PF vs unaffected difference read from Fig. 5a and the section title ('Disease-emergent'); the quoted text states presence across samples.
+- id: vannan2025-C22
+  paper: vannan2025
+  statement: Airspace-accumulated macrophages include two mostly distinct populations, one marked by FABP4 (alveolar) and one by SPP1.
+  quote: two mostly distinct populations, one marked predominately by FABP4 and another by SPP1
+  location: Fig. 5c-e; Results 'Disease-emergent macrophages accumulate in airspaces'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4+ macrophages; SPP1+ macrophages
+  claim_type: state_existence
+  direction: exists
+  comparison: PF lung macrophages
+  genes:
+  - FABP4
+  - SPP1
+  gene_source: text; Supplementary Table 10 (Visium HD marker lists)
+  reported_stat: ''
+  unit_of_analysis: samples (qualitative)
+  method: Image-based localisation; Visium HD confirmation
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Visium HD on 4 samples (1 unaffected, 3 PF) confirms FABP4+ and mixed FABP4+/SPP1+ accumulations.
+- id: vannan2025-C23
+  paper: vannan2025
+  statement: FABP4+ macrophages are only modestly increased as a proportion of all macrophages in less affected PF samples compared with unaffected samples.
+  quote: FABP4+ macrophages were only modestly increased in less affected samples
+  location: Fig. 5f; Results 'Disease-emergent macrophages accumulate in airspaces'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung_less_affected; lung
+  cell_type: Macrophages
+  cell_state: FABP4+ (alveolar) macrophages
+  claim_type: composition
+  direction: up
+  comparison: less affected PF vs unaffected
+  genes:
+  - FABP4
+  gene_source: Supplementary Table 2
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: propeller/limma on logit-transformed proportions (sample level)
+  testable_with: spatial
+  test_template: composition_donor
+  requires: ''
+  notes: Modest effect; the text gives no statistic for this panel.
+- id: vannan2025-C24
+  paper: vannan2025
+  statement: The proportion of FABP4+ macrophages among all macrophages falls with increasing percent pathology.
+  quote: became less frequent with increasing percent pathology
+  location: Fig. 5f; Supplementary Fig. 7; Supplementary Table 7
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4+ (alveolar) macrophages
+  claim_type: pathology_association
+  direction: associated_neg
+  comparison: along percent pathology (higher = more remodeled)
+  genes:
+  - FABP4
+  gene_source: Supplementary Tables 2, 7
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: propeller/limma on logit-transformed proportions (sample level) regression on percent pathology (FDR<0.01)
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade per sample
+  notes: ''
+- id: vannan2025-C25
+  paper: vannan2025
+  statement: SPP1+ macrophages make up a higher proportion of all macrophages in more affected PF samples than in unaffected or less affected samples (they are also present in controls).
+  quote: comprise a higher proportion of the total macrophage population in more affected samples
+  location: Fig. 5f; Results 'Disease-emergent macrophages accumulate in airspaces'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung_more_affected; lung
+  cell_type: Macrophages
+  cell_state: SPP1+ macrophages
+  claim_type: composition
+  direction: up
+  comparison: more affected PF vs unaffected
+  genes:
+  - SPP1
+  gene_source: Supplementary Tables 2, 7, 8
+  reported_stat: ''
+  unit_of_analysis: samples
+  method: propeller/limma on logit-transformed proportions (sample level)
+  testable_with: spatial
+  test_template: composition_donor
+  requires: ''
+  notes: Consistent with other studies (SPP1+ macrophage expansion in IPF).
+- id: vannan2025-C26
+  paper: vannan2025
+  statement: SPP1 expression increases with percent pathology score.
+  quote: increased expression of SPP1 was associated with higher pathology scores
+  location: Fig. 5f; Supplementary Table 8
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: associated_pos
+  comparison: along percent pathology (higher = more remodeled)
+  genes:
+  - SPP1
+  gene_source: Supplementary Table 8 and Supplementary Data (cell-type-aware pathology DE)
+  reported_stat: ''
+  unit_of_analysis: samples (pseudobulk per cell type)
+  method: limma on pseudobulk per cell type vs percent pathology
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade per sample
+  notes: Cell type taken as macrophages, since the sentence is about SPP1+ macrophages; the all-cell versus cell-type-aware analysis is not distinguished in the text.
+- id: vannan2025-C27
+  paper: vannan2025
+  statement: Along the airspace remodeling pseudotime (ordered by falling healthy alveolar niche T4 share), initial loss of alveolar homeostasis is marked by loss of capillary endothelial cells and AT1 cells.
+  quote: marked by a loss of capillary endothelial cells and AT1 cells
+  location: Fig. 6b; Results 'A timeline of alveolar dysregulation'
+  centrality: headline
+  modality: spatial-Xenium
+  region: lung
+  cell_type: AT1; Endothelial
+  cell_state: capillary endothelial cells; AT1
+  claim_type: trajectory
+  direction: down
+  comparison: along airspace remodeling pseudotime (early)
+  genes: []
+  gene_source: Supplementary Tables 14-17
+  reported_stat: 1,747 alveolar airspaces; GAM association test
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs on composition per airspace
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade as proxy for the pseudotime
+  notes: Unit is airspaces pooled across 35 donors (pseudoreplication). Pseudotime is the authors' own; test template maps to a pathology-correlation proxy.
+- id: vannan2025-C28
+  paper: vannan2025
+  statement: Proliferating AT2 cells increase initially along the remodeling pseudotime and then become less frequent as the epithelium acquires transitional and terminal airway-type features.
+  quote: We observe an initial increase in proliferating AT2 cells
+  location: Fig. 6b; Results 'A timeline of alveolar dysregulation'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: AT2
+  cell_state: proliferating AT2
+  claim_type: trajectory
+  direction: up
+  comparison: along airspace remodeling pseudotime (early, then falling)
+  genes: []
+  gene_source: Supplementary Tables 14-17
+  reported_stat: ''
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade as proxy
+  notes: Non-monotonic claim (rise then fall); direction up refers to the early phase.
+- id: vannan2025-C29
+  paper: vannan2025
+  statement: Along the remodeling pseudotime the epithelium acquires increasingly transitional and terminal airway-type cell types and niches.
+  quote: terminal airway-type features/niches
+  location: Fig. 6b; Results 'A timeline of alveolar dysregulation'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: transitional and airway-type epithelial cells
+  claim_type: trajectory
+  direction: up
+  comparison: along airspace remodeling pseudotime
+  genes: []
+  gene_source: Supplementary Tables 14-17
+  reported_stat: ''
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade as proxy
+  notes: Exact cell types not enumerated in the text; Transitional epithelial used as the broad class.
+- id: vannan2025-C30
+  paper: vannan2025
+  statement: Activated (CTHRC1+/FAP+) fibrotic fibroblasts emerge along the pseudotime around the transition to a more airway-like epithelium, after the epithelial and capillary changes.
+  quote: Emergence of activated (CTHRC1+/FAP+) fibrotic fibroblasts appears around the transition to a more airway-like epithelium
+  location: Fig. 6b; Results 'A timeline of alveolar dysregulation'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: activated fibrotic fibroblasts (CTHRC1+/FAP+)
+  claim_type: trajectory
+  direction: up
+  comparison: along airspace remodeling pseudotime (middle)
+  genes:
+  - CTHRC1
+  - FAP
+  gene_source: Supplementary Tables 14-17
+  reported_stat: ''
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade as proxy
+  notes: Order-of-events claim; the testable component is a positive association with remodeling severity.
+- id: vannan2025-C31
+  paper: vannan2025
+  statement: FABP4+ then SPP1+ macrophages accumulate progressively as later events along the remodeling pseudotime, with two ordered peaks.
+  quote: two ordered peaks of FABP4+ macrophages followed by SPP1+ macrophages
+  location: Fig. 6b,d; Results 'A timeline of alveolar dysregulation'
+  centrality: main
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4+ macrophages then SPP1+ macrophages
+  claim_type: trajectory
+  direction: up
+  comparison: along airspace remodeling pseudotime (late)
+  genes:
+  - FABP4
+  - SPP1
+  gene_source: Supplementary Tables 14-17
+  reported_stat: ''
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: percent pathology or fibrosis grade as proxy
+  notes: Peak order within pseudotime is not testable without an equivalent ordering; the association with severity is.
+- id: vannan2025-C32
+  paper: vannan2025
+  statement: Gene expression changes in the homeostatic and early-remodeling stages localise mainly to epithelial cells (about 31-32% of cell-type-level associations; AT2 16-19%), implying molecular pathology in the alveolar epithelium precedes extensive architectural remodeling.
+  quote: molecular pathology in the alveolar epithelium is evident before extensive architectural remodeling occurs
+  location: Fig. 6c; Supplementary Tables 18,19; Results 'A timeline of alveolar dysregulation'
+  centrality: headline
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Epithelial (other); AT2
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: along airspace remodeling pseudotime (homeostatic and early stages)
+  genes: []
+  gene_source: Supplementary Tables 18, 19 (gene clusters by stage, per cell type)
+  reported_stat: 30.9% and 32.3% of significant associations epithelial; 18.6% and 16.1% AT2 (homeostasis, early remodeling); FDR<0.05
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs per cell type (25 cell types)
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: ''
+  notes: 124 genes with altered expression in homeostatic (89) or early remodeling (35) stages. Interpretation (epithelial injury precedes) is the authors' conclusion; the testable part is where early-stage gene changes are located. Direction NA.
+- id: vannan2025-C33
+  paper: vannan2025
+  statement: In late remodeling the share of significant gene associations from myeloid cells (37.8%) exceeds that from epithelial cells (34.5%), unlike early stages.
+  quote: but 37.8% are from myeloid cells
+  location: Supplementary Fig. 22; Results 'A timeline of alveolar dysregulation'
+  centrality: secondary
+  modality: spatial-Xenium
+  region: lung
+  cell_type: Macrophages; Immune (other)
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: along airspace remodeling pseudotime (late stage)
+  genes: []
+  gene_source: Supplementary Fig. 22
+  reported_stat: 34.5% epithelial vs 37.8% myeloid of total associations
+  unit_of_analysis: airspaces
+  method: tradeSeq GAMs per cell type
+  testable_with: spatial
+  test_template: pathology_correlation
+  requires: ''
+  notes: Descriptive proportions of significant tests; sensitive to cell numbers per lineage.

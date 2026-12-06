@@ -1,0 +1,873 @@
+dataset	author_cell_type	cell_class	n
+adams2020	ATI	AT1	1053
+adams2020	ATII	AT2	3961
+adams2020	Aberrant_Basaloid	Transitional epithelial	481
+adams2020	B	B cells	7895
+adams2020	B_Plasma	Plasma cells	1136
+adams2020	Basal	Basal	1687
+adams2020	Ciliated	Ciliated	9520
+adams2020	Club	Secretory	2551
+adams2020	DC_Langerhans	Dendritic cells	320
+adams2020	DC_Mature	Dendritic cells	784
+adams2020	Fibroblast	Fibroblasts	2649
+adams2020	Goblet	Secretory	1277
+adams2020	ILC_A	NK cells	741
+adams2020	ILC_B	NK cells	471
+adams2020	Ionocyte	Epithelial (other)	25
+adams2020	Lymphatic	Lymphatic endothelial	2102
+adams2020	Macrophage	Macrophages	108994
+adams2020	Macrophage_Alveolar	Macrophages	74558
+adams2020	Mast	Mast cells	1424
+adams2020	Mesothelial	Mesothelial	567
+adams2020	Multiplet	Unknown	5278
+adams2020	Myofibroblast	Myofibroblasts	3517
+adams2020	NK	NK cells	11338
+adams2020	PNEC	Epithelial (other)	62
+adams2020	Pericyte	Pericytes	670
+adams2020	SMC	Smooth muscle	706
+adams2020	T	T cells	16102
+adams2020	T_Cytotoxic	T cells	16396
+adams2020	T_Regulatory	T cells	1464
+adams2020	VE_Arterial	Endothelial	769
+adams2020	VE_Capillary_A	Endothelial	519
+adams2020	VE_Capillary_B	Endothelial	1243
+adams2020	VE_Peribronchial	Endothelial	2080
+adams2020	VE_Venous	Endothelial	730
+adams2020	cDC1	Dendritic cells	1133
+adams2020	cDC2	Dendritic cells	6834
+adams2020	cMonocyte	Monocytes	15476
+adams2020	ncMonocyte	Monocytes	5708
+adams2020	pDC	Dendritic cells	707
+angeleslopez2025	leiden_0	Macrophages	1654
+angeleslopez2025	leiden_1	AT2	426
+angeleslopez2025	leiden_10	Smooth muscle	1804
+angeleslopez2025	leiden_11	Neutrophils	1424
+angeleslopez2025	leiden_12	Myofibroblasts	2839
+angeleslopez2025	leiden_13	Lymphatic endothelial	521
+angeleslopez2025	leiden_14	AT2	2793
+angeleslopez2025	leiden_15	Basal	1609
+angeleslopez2025	leiden_16	Fibroblasts	1795
+angeleslopez2025	leiden_17	Fibroblasts	2441
+angeleslopez2025	leiden_18	T cells	1312
+angeleslopez2025	leiden_19	NK cells	1218
+angeleslopez2025	leiden_2	Macrophages	2534
+angeleslopez2025	leiden_20	Ciliated	1560
+angeleslopez2025	leiden_21	Plasma cells	1371
+angeleslopez2025	leiden_22	Macrophages	1513
+angeleslopez2025	leiden_23	Mast cells	893
+angeleslopez2025	leiden_24	B cells	1339
+angeleslopez2025	leiden_25	Endothelial	1972
+angeleslopez2025	leiden_26	Endothelial	848
+angeleslopez2025	leiden_27	AT2	1585
+angeleslopez2025	leiden_28	NK cells	544
+angeleslopez2025	leiden_29	AT1	1034
+angeleslopez2025	leiden_3	Monocytes	1356
+angeleslopez2025	leiden_30	Fibroblasts	1554
+angeleslopez2025	leiden_31	Pericytes	276
+angeleslopez2025	leiden_4	Monocytes	1899
+angeleslopez2025	leiden_5	T cells	4905
+angeleslopez2025	leiden_6	Endothelial	2960
+angeleslopez2025	leiden_7	Endothelial	1552
+angeleslopez2025	leiden_8	AT1	1691
+angeleslopez2025	leiden_9	Endothelial	1491
+aran2019	leiden_0	Monocytes	2298
+aran2019	leiden_1	Unknown	1927
+aran2019	leiden_10	T cells	1133
+aran2019	leiden_11	Neutrophils	1201
+aran2019	leiden_12	Endothelial	1309
+aran2019	leiden_13	Unknown	1153
+aran2019	leiden_14	Unknown	728
+aran2019	leiden_15	Fibroblasts	1087
+aran2019	leiden_16	T cells	817
+aran2019	leiden_17	Unknown	181
+aran2019	leiden_2	Macrophages	1677
+aran2019	leiden_3	T cells	2008
+aran2019	leiden_4	Unknown	4287
+aran2019	leiden_5	Macrophages	3999
+aran2019	leiden_6	T cells	5458
+aran2019	leiden_7	Macrophages	4296
+aran2019	leiden_8	B cells	2431
+aran2019	leiden_9	Macrophages	5908
+blumhagen2026	leiden_0	Fibroblasts	11262
+blumhagen2026	leiden_1	Fibroblasts	7755
+blumhagen2026	leiden_10	AT2	4643
+blumhagen2026	leiden_11	Macrophages	4721
+blumhagen2026	leiden_12	AT2	12527
+blumhagen2026	leiden_13	Secretory	4061
+blumhagen2026	leiden_14	Endothelial	14356
+blumhagen2026	leiden_15	Mast cells	1850
+blumhagen2026	leiden_2	Unknown	5546
+blumhagen2026	leiden_3	Smooth muscle	5134
+blumhagen2026	leiden_4	Endothelial	5062
+blumhagen2026	leiden_5	Plasma cells	6485
+blumhagen2026	leiden_6	T cells	7426
+blumhagen2026	leiden_7	AT2	2056
+blumhagen2026	leiden_8	Neutrophils	3680
+blumhagen2026	leiden_9	Macrophages	8117
+derooij2023	AT1	AT1	13377
+derooij2023	AT2	AT2	26438
+derooij2023	B_cell	B cells	1216
+derooij2023	CD4_EM	T cells	1235
+derooij2023	CD4_Th1	T cells	275
+derooij2023	CD4_Th17	T cells	270
+derooij2023	CD4_Treg	T cells	856
+derooij2023	CD4_naive	T cells	2221
+derooij2023	CD8_EM	T cells	1229
+derooij2023	CD8_EMRA	T cells	635
+derooij2023	CD8_MAIT	T cells	252
+derooij2023	CD8_RM	T cells	471
+derooij2023	CD8_gamma_delta	T cells	179
+derooij2023	CD8_naive	T cells	570
+derooij2023	LEC	Lymphatic endothelial	2338
+derooij2023	NK	NK cells	1804
+derooij2023	NK_KLRC1	NK cells	242
+derooij2023	SMC	Smooth muscle	5098
+derooij2023	adventitial_fibroblast	Fibroblasts	7041
+derooij2023	alveolar_fibroblast	Fibroblasts	11875
+derooij2023	artery_1	Endothelial	2740
+derooij2023	artery_2	Endothelial	457
+derooij2023	basal	Basal	1153
+derooij2023	cDC_type_1	Dendritic cells	252
+derooij2023	cDC_type_2	Dendritic cells	601
+derooij2023	cap_1	Endothelial	8321
+derooij2023	cap_2	Endothelial	9257
+derooij2023	cap_CX3CL1	Endothelial	1374
+derooij2023	cap_PB	Endothelial	1181
+derooij2023	cap_arterial	Endothelial	1032
+derooij2023	cap_venous	Endothelial	541
+derooij2023	ciliated	Ciliated	4995
+derooij2023	club	Secretory	2035
+derooij2023	fibroblast_intermediate	Fibroblasts	1440
+derooij2023	fibroblast_matrix	Fibroblasts	713
+derooij2023	fibromyocyte	Unknown	491
+derooij2023	goblet	Secretory	2110
+derooij2023	granulocyte	Neutrophils	819
+derooij2023	large_vessel	Endothelial	336
+derooij2023	macro_HS3ST2	Macrophages	1064
+derooij2023	macro_alveolar	Macrophages	7476
+derooij2023	macro_alveolar_SPP1	Macrophages	735
+derooij2023	macrophage_interstitial	Macrophages	4243
+derooij2023	mast_cell	Mast cells	2443
+derooij2023	mesothelial	Mesothelial	150
+derooij2023	migDC	Dendritic cells	100
+derooij2023	monocyte_IL1B	Monocytes	125
+derooij2023	monocyte_classical	Monocytes	3216
+derooij2023	monocyte_non_classical	Monocytes	373
+derooij2023	myofibroblast	Myofibroblasts	606
+derooij2023	neuroendocrine	Epithelial (other)	69
+derooij2023	pDC	Dendritic cells	47
+derooij2023	pericyte	Pericytes	1942
+derooij2023	plasma	Plasma cells	1810
+derooij2023	proliferating_endothelial	Unknown	123
+derooij2023	proliferating_epithelial	Unknown	231
+derooij2023	proliferating_lymphoid	Unknown	164
+derooij2023	proliferating_myeloid	Unknown	414
+derooij2023	vascular_SMC	Endothelial	626
+derooij2023	vein_1	Endothelial	1279
+derooij2023	vein_2	Endothelial	1105
+derooij2023	vein_PB	Endothelial	2343
+ediga2025	AT1	AT1	5987
+ediga2025	AT2	AT2	17897
+ediga2025	Adventitial Fibroblasts	Fibroblasts	1541
+ediga2025	Alveolar Fibroblasts	Fibroblasts	4702
+ediga2025	Alveolar Macrophages	Macrophages	3821
+ediga2025	Arterial Endothelial	Endothelial	2397
+ediga2025	B Lymphocytes	B cells	832
+ediga2025	Basal	Basal	3559
+ediga2025	CAP1	Endothelial	5249
+ediga2025	CAP2	Endothelial	2793
+ediga2025	Ciliated	Ciliated	11874
+ediga2025	Club	Secretory	6467
+ediga2025	DCs	Dendritic cells	781
+ediga2025	Goblet	Secretory	4094
+ediga2025	Interstitial Macrophages	Macrophages	5885
+ediga2025	Lymphatic Endothelial	Lymphatic endothelial	2239
+ediga2025	Mast Cells	Mast cells	427
+ediga2025	Mesothelial	Mesothelial	241
+ediga2025	Monocytes	Monocytes	1663
+ediga2025	Myofibroblasts	Myofibroblasts	371
+ediga2025	Pericytes	Pericytes	1503
+ediga2025	Plasma(B) Lymphocytes	Plasma cells	547
+ediga2025	Smooth Muscle Cells	Smooth muscle	1266
+ediga2025	Systemic Venous Endothelial	Endothelial	3373
+ediga2025	T Lymphocytes	T cells	1879
+ediga2025	Translational AT1-AT2	Transitional epithelial	2673
+ediga2025	Venous Endothelial	Endothelial	1750
+ediga2025	WT1 Fibroblasts	Fibroblasts	4247
+enomoto2024	leiden_0	B cells	17832
+enomoto2024	leiden_1	Secretory	799
+enomoto2024	leiden_10	Endothelial	11672
+enomoto2024	leiden_11	AT2	3624
+enomoto2024	leiden_12	AT2	26
+enomoto2024	leiden_13	Macrophages	7042
+enomoto2024	leiden_14	Fibroblasts	544
+enomoto2024	leiden_15	Pericytes	1964
+enomoto2024	leiden_16	AT1	3112
+enomoto2024	leiden_17	Endothelial	819
+enomoto2024	leiden_18	Monocytes	1894
+enomoto2024	leiden_19	Dendritic cells	3457
+enomoto2024	leiden_2	B cells	2347
+enomoto2024	leiden_20	T cells	5508
+enomoto2024	leiden_21	Neutrophils	3174
+enomoto2024	leiden_22	Mesothelial	1123
+enomoto2024	leiden_23	NK cells	2175
+enomoto2024	leiden_24	Ciliated	1350
+enomoto2024	leiden_25	Neutrophils	386
+enomoto2024	leiden_26	Monocytes	2741
+enomoto2024	leiden_27	Macrophages	4137
+enomoto2024	leiden_28	Lymphatic endothelial	504
+enomoto2024	leiden_29	T cells	2708
+enomoto2024	leiden_3	Fibroblasts	5816
+enomoto2024	leiden_30	Plasma cells	274
+enomoto2024	leiden_31	Secretory	95
+enomoto2024	leiden_32	Pericytes	1099
+enomoto2024	leiden_33	Smooth muscle	1294
+enomoto2024	leiden_34	NK cells	412
+enomoto2024	leiden_35	NK cells	316
+enomoto2024	leiden_4	T cells	7679
+enomoto2024	leiden_5	B cells	459
+enomoto2024	leiden_6	Endothelial	860
+enomoto2024	leiden_7	Neutrophils	68
+enomoto2024	leiden_8	Endothelial	1934
+enomoto2024	leiden_9	Endothelial	3681
+habermann2020	AT1	AT1	771
+habermann2020	AT2	AT2	9311
+habermann2020	B Cells	B cells	997
+habermann2020	Basal	Basal	2058
+habermann2020	Ciliated	Ciliated	14671
+habermann2020	Differentiating Ciliated	Ciliated	1362
+habermann2020	Endothelial Cells	Endothelial	9243
+habermann2020	Fibroblasts	Fibroblasts	427
+habermann2020	HAS1 High Fibroblasts	Fibroblasts	179
+habermann2020	KRT5-/KRT17+	Transitional epithelial	485
+habermann2020	Lymphatic Endothelial Cells	Lymphatic endothelial	1203
+habermann2020	MUC5AC+ High	Secretory	103
+habermann2020	MUC5B+	Secretory	2433
+habermann2020	Macrophages	Macrophages	38928
+habermann2020	Mast Cells	Mast cells	701
+habermann2020	Mesothelial Cells	Mesothelial	233
+habermann2020	Monocytes	Monocytes	6765
+habermann2020	Myofibroblasts	Myofibroblasts	1712
+habermann2020	NK Cells	NK cells	2322
+habermann2020	PLIN2+ Fibroblasts	Fibroblasts	1287
+habermann2020	Plasma Cells	Plasma cells	604
+habermann2020	Proliferating Epithelial Cells	Unknown	341
+habermann2020	Proliferating Macrophages	Unknown	1563
+habermann2020	Proliferating T Cells	Unknown	490
+habermann2020	SCGB3A2+	Secretory	3220
+habermann2020	SCGB3A2+ SCGB1A1+	Secretory	1410
+habermann2020	Smooth Muscle Cells	Smooth muscle	1394
+habermann2020	T Cells	T cells	6703
+habermann2020	Transitional AT2	Transitional epithelial	1160
+habermann2020	cDCs	Dendritic cells	2132
+habermann2020	pDCs	Dendritic cells	188
+hasegawa2024	leiden_0	B cells	1341
+hasegawa2024	leiden_1	Monocytes	1576
+hasegawa2024	leiden_10	Endothelial	2259
+hasegawa2024	leiden_11	Endothelial	671
+hasegawa2024	leiden_12	Pericytes	225
+hasegawa2024	leiden_13	Endothelial	726
+hasegawa2024	leiden_14	Basal	299
+hasegawa2024	leiden_15	AT2	344
+hasegawa2024	leiden_16	Mesothelial	391
+hasegawa2024	leiden_17	Ciliated	745
+hasegawa2024	leiden_18	Fibroblasts	2124
+hasegawa2024	leiden_19	Neutrophils	463
+hasegawa2024	leiden_2	Secretory	1986
+hasegawa2024	leiden_20	Lymphatic endothelial	313
+hasegawa2024	leiden_21	Plasma cells	143
+hasegawa2024	leiden_3	AT2	2778
+hasegawa2024	leiden_4	AT1	2929
+hasegawa2024	leiden_5	AT2	1780
+hasegawa2024	leiden_6	Secretory	831
+hasegawa2024	leiden_7	Macrophages	2395
+hasegawa2024	leiden_8	T cells	1973
+hasegawa2024	leiden_9	Macrophages	1031
+jaeger2022	leiden_0	Ciliated	512
+jaeger2022	leiden_1	Ciliated	1253
+jaeger2022	leiden_10	Ciliated	1345
+jaeger2022	leiden_11	T cells	268
+jaeger2022	leiden_12	T cells	786
+jaeger2022	leiden_13	Ciliated	918
+jaeger2022	leiden_14	Monocytes	1074
+jaeger2022	leiden_15	B cells	42
+jaeger2022	leiden_16	Myofibroblasts	116
+jaeger2022	leiden_17	Secretory	275
+jaeger2022	leiden_18	Ciliated	661
+jaeger2022	leiden_19	Mast cells	50
+jaeger2022	leiden_2	Transitional epithelial	2039
+jaeger2022	leiden_20	Basal	212
+jaeger2022	leiden_21	Macrophages	242
+jaeger2022	leiden_22	Transitional epithelial	436
+jaeger2022	leiden_23	Basal	507
+jaeger2022	leiden_3	Secretory	905
+jaeger2022	leiden_4	Secretory	1344
+jaeger2022	leiden_5	Secretory	796
+jaeger2022	leiden_6	Basal	1840
+jaeger2022	leiden_7	Ciliated	554
+jaeger2022	leiden_8	Basal	475
+jaeger2022	leiden_9	Ciliated	689
+liang2022	leiden_0	Ciliated	978
+liang2022	leiden_1	Secretory	5164
+liang2022	leiden_10	Lymphatic endothelial	1642
+liang2022	leiden_11	Transitional epithelial	9125
+liang2022	leiden_12	Basal	1011
+liang2022	leiden_13	Secretory	1633
+liang2022	leiden_14	Secretory	1336
+liang2022	leiden_15	Ciliated	3494
+liang2022	leiden_16	Mesothelial	84
+liang2022	leiden_17	Lymphatic endothelial	715
+liang2022	leiden_18	Ciliated	4151
+liang2022	leiden_19	AT2	6753
+liang2022	leiden_2	Secretory	2134
+liang2022	leiden_20	Transitional epithelial	6304
+liang2022	leiden_21	Secretory	6696
+liang2022	leiden_22	Secretory	758
+liang2022	leiden_23	Secretory	690
+liang2022	leiden_24	AT2	956
+liang2022	leiden_3	AT2	2711
+liang2022	leiden_4	Monocytes	22
+liang2022	leiden_5	AT2	15788
+liang2022	leiden_6	AT1	3207
+liang2022	leiden_7	AT2	1928
+liang2022	leiden_8	Ciliated	3090
+liang2022	leiden_9	AT2	10112
+markov2025	leiden_0	T cells	13386
+markov2025	leiden_1	Macrophages	9438
+markov2025	leiden_10	Macrophages	13978
+markov2025	leiden_11	Monocytes	993
+markov2025	leiden_12	Macrophages	7448
+markov2025	leiden_13	Macrophages	1397
+markov2025	leiden_14	Macrophages	7427
+markov2025	leiden_15	Macrophages	8416
+markov2025	leiden_16	Macrophages	13332
+markov2025	leiden_17	Macrophages	5077
+markov2025	leiden_18	Macrophages	1673
+markov2025	leiden_19	Secretory	2131
+markov2025	leiden_2	Dendritic cells	11065
+markov2025	leiden_20	Macrophages	6030
+markov2025	leiden_21	Plasma cells	685
+markov2025	leiden_22	Macrophages	1753
+markov2025	leiden_23	Macrophages	4463
+markov2025	leiden_24	Ciliated	2125
+markov2025	leiden_25	Macrophages	3380
+markov2025	leiden_26	T cells	4333
+markov2025	leiden_3	Macrophages	11445
+markov2025	leiden_4	Macrophages	5988
+markov2025	leiden_5	Monocytes	12222
+markov2025	leiden_6	Secretory	1397
+markov2025	leiden_7	Dendritic cells	2029
+markov2025	leiden_8	Dendritic cells	292
+markov2025	leiden_9	B cells	1798
+mayr2024	Adh7+ fibroblasts	Fibroblasts	1281
+mayr2024	Adventitial fibroblasts	Fibroblasts	6768
+mayr2024	Cthrc1+ Myofibroblasts	Myofibroblasts	2102
+mayr2024	Lgr5/Lgr6 fibroblasts	Fibroblasts	985
+mayr2024	Lipofibroblasts	Fibroblasts	6006
+mayr2024	Pericytes	Pericytes	773
+mayr2024	SMCs	Smooth muscle	569
+mayr2024	Spp1+ Myofibroblasts	Myofibroblasts	2226
+mayr2024	Transition	Fibroblasts	3612
+moore2026	leiden_0	Macrophages	4887
+moore2026	leiden_1	Dendritic cells	4488
+moore2026	leiden_10	Macrophages	16
+moore2026	leiden_11	Macrophages	5340
+moore2026	leiden_12	Macrophages	4423
+moore2026	leiden_13	Macrophages	962
+moore2026	leiden_14	Monocytes	1347
+moore2026	leiden_15	Macrophages	1790
+moore2026	leiden_16	Macrophages	12965
+moore2026	leiden_17	Macrophages	2849
+moore2026	leiden_18	Ciliated	352
+moore2026	leiden_19	Macrophages	2485
+moore2026	leiden_2	Macrophages	4241
+moore2026	leiden_20	Macrophages	1601
+moore2026	leiden_21	Macrophages	3610
+moore2026	leiden_22	Macrophages	4386
+moore2026	leiden_23	Macrophages	1574
+moore2026	leiden_3	Macrophages	4025
+moore2026	leiden_4	Macrophages	1616
+moore2026	leiden_5	T cells	1518
+moore2026	leiden_6	T cells	12234
+moore2026	leiden_7	Macrophages	8964
+moore2026	leiden_8	Macrophages	3014
+moore2026	leiden_9	Macrophages	6760
+moos2024	leiden_0	Ciliated	1562
+moos2024	leiden_1	Endothelial	4614
+moos2024	leiden_10	Endothelial	5138
+moos2024	leiden_11	Endothelial	261
+moos2024	leiden_12	Fibroblasts	2256
+moos2024	leiden_13	Monocytes	2573
+moos2024	leiden_14	AT2	3116
+moos2024	leiden_15	Neutrophils	2368
+moos2024	leiden_16	Macrophages	2034
+moos2024	leiden_17	Dendritic cells	1200
+moos2024	leiden_18	Lymphatic endothelial	1102
+moos2024	leiden_19	Macrophages	3336
+moos2024	leiden_2	AT1	2330
+moos2024	leiden_20	Macrophages	2298
+moos2024	leiden_21	Macrophages	407
+moos2024	leiden_22	Endothelial	721
+moos2024	leiden_23	Ciliated	191
+moos2024	leiden_24	Secretory	893
+moos2024	leiden_25	Secretory	3104
+moos2024	leiden_26	Dendritic cells	381
+moos2024	leiden_27	B cells	5032
+moos2024	leiden_28	Plasma cells	136
+moos2024	leiden_29	B cells	129
+moos2024	leiden_3	Macrophages	1620
+moos2024	leiden_30	NK cells	1750
+moos2024	leiden_31	Pericytes	1013
+moos2024	leiden_32	B cells	1682
+moos2024	leiden_33	Mast cells	184
+moos2024	leiden_34	Fibroblasts	2003
+moos2024	leiden_35	Lymphatic endothelial	310
+moos2024	leiden_36	B cells	98
+moos2024	leiden_37	B cells	138
+moos2024	leiden_38	Transitional epithelial	9
+moos2024	leiden_39	Secretory	772
+moos2024	leiden_4	AT1	1881
+moos2024	leiden_5	Secretory	2467
+moos2024	leiden_6	Endothelial	3081
+moos2024	leiden_7	T cells	3529
+moos2024	leiden_8	T cells	3036
+moos2024	leiden_9	Neutrophils	3110
+natri2024	AT1	AT1	5810
+natri2024	AT2	AT2	42420
+natri2024	Adventitial FB	Fibroblasts	4129
+natri2024	Alveolar FB	Fibroblasts	2666
+natri2024	Alveolar macrophage	Macrophages	18296
+natri2024	Arteriole	Endothelial	8001
+natri2024	B cells	B cells	2589
+natri2024	Basal	Basal	9349
+natri2024	CD4	T cells	8168
+natri2024	CD8/NKT	T cells	14352
+natri2024	Ciliated	Ciliated	74760
+natri2024	Differentiating ciliated	Ciliated	9088
+natri2024	Inflamed	Unknown	345
+natri2024	Inflammatory monocyte	Monocytes	24715
+natri2024	Interstitial macrophage	Macrophages	8584
+natri2024	KRT5-/KRT17+	Transitional epithelial	2284
+natri2024	Lymphatic	Lymphatic endothelial	4361
+natri2024	Mast	Mast cells	2604
+natri2024	Mesothelial	Mesothelial	2782
+natri2024	Monocyte	Monocytes	12853
+natri2024	Monocyte-derived macrophage	Macrophages	93773
+natri2024	MyoFB	Myofibroblasts	457
+natri2024	MyoFB - Activated	Myofibroblasts	1235
+natri2024	NK	NK cells	8155
+natri2024	PLIN2+ FB	Fibroblasts	1435
+natri2024	PNEC	Epithelial (other)	250
+natri2024	Pericyte	Pericytes	1949
+natri2024	Plasma	Plasma cells	1142
+natri2024	Proliferating - Epi	Unknown	4551
+natri2024	Proliferating - Imm	Unknown	5805
+natri2024	SMC	Smooth muscle	1704
+natri2024	Secretory - SCGB1A1+/MUC5B+	Secretory	20689
+natri2024	Secretory - SCGB1A1+/SCGB3A2+	Secretory	7962
+natri2024	Secretory - SCGB3A2+	Secretory	15711
+natri2024	Systemic venous	Endothelial	10238
+natri2024	Transitional AT2	Transitional epithelial	5104
+natri2024	Venule	Endothelial	7512
+natri2024	aCap	Endothelial	5034
+natri2024	cDC1	Dendritic cells	664
+natri2024	cDC2	Dendritic cells	8027
+natri2024	gCap	Endothelial	2397
+natri2024	moDC	Dendritic cells	9178
+natri2024	pDC	Dendritic cells	777
+peyser2019	leiden_0	Macrophages	483
+peyser2019	leiden_1	Macrophages	1157
+peyser2019	leiden_10	Macrophages	1450
+peyser2019	leiden_11	NK cells	188
+peyser2019	leiden_12	Fibroblasts	1267
+peyser2019	leiden_13	AT2	884
+peyser2019	leiden_14	Ciliated	398
+peyser2019	leiden_15	Endothelial	450
+peyser2019	leiden_16	Smooth muscle	434
+peyser2019	leiden_17	Dendritic cells	492
+peyser2019	leiden_18	NK cells	618
+peyser2019	leiden_19	Plasma cells	61
+peyser2019	leiden_2	B cells	1319
+peyser2019	leiden_20	Macrophages	179
+peyser2019	leiden_21	T cells	664
+peyser2019	leiden_22	AT1	415
+peyser2019	leiden_23	Fibroblasts	368
+peyser2019	leiden_24	Unknown	30
+peyser2019	leiden_25	Monocytes	513
+peyser2019	leiden_26	Unknown	223
+peyser2019	leiden_27	Endothelial	366
+peyser2019	leiden_28	Dendritic cells	262
+peyser2019	leiden_29	Plasma cells	275
+peyser2019	leiden_3	Mesothelial	617
+peyser2019	leiden_30	Lymphatic endothelial	89
+peyser2019	leiden_31	Monocytes	465
+peyser2019	leiden_32	Macrophages	498
+peyser2019	leiden_33	T cells	269
+peyser2019	leiden_4	Macrophages	1076
+peyser2019	leiden_5	Endothelial	1058
+peyser2019	leiden_6	B cells	27
+peyser2019	leiden_7	Endothelial	385
+peyser2019	leiden_8	Neutrophils	789
+peyser2019	leiden_9	T cells	1206
+pittsburgh	leiden_0	Macrophages	15566
+pittsburgh	leiden_1	Macrophages	14751
+pittsburgh	leiden_10	Macrophages	2112
+pittsburgh	leiden_11	Macrophages	226
+pittsburgh	leiden_12	Monocytes	7736
+pittsburgh	leiden_13	Fibroblasts	8055
+pittsburgh	leiden_14	Lymphatic endothelial	21
+pittsburgh	leiden_15	Smooth muscle	3647
+pittsburgh	leiden_16	Secretory	6426
+pittsburgh	leiden_17	Basal	2832
+pittsburgh	leiden_18	AT2	7242
+pittsburgh	leiden_19	B cells	1802
+pittsburgh	leiden_2	Dendritic cells	7628
+pittsburgh	leiden_20	T cells	6797
+pittsburgh	leiden_21	AT1	1108
+pittsburgh	leiden_22	Endothelial	7407
+pittsburgh	leiden_23	Endothelial	3539
+pittsburgh	leiden_24	Ciliated	1297
+pittsburgh	leiden_25	NK cells	2362
+pittsburgh	leiden_26	NK cells	4383
+pittsburgh	leiden_27	T cells	13017
+pittsburgh	leiden_28	Endothelial	8002
+pittsburgh	leiden_29	Pericytes	294
+pittsburgh	leiden_3	Macrophages	4130
+pittsburgh	leiden_30	Plasma cells	1504
+pittsburgh	leiden_31	Ciliated	1503
+pittsburgh	leiden_32	Ciliated	4914
+pittsburgh	leiden_33	Lymphatic endothelial	2071
+pittsburgh	leiden_34	Fibroblasts	2583
+pittsburgh	leiden_35	Neutrophils	1940
+pittsburgh	leiden_36	AT2	164
+pittsburgh	leiden_4	Monocytes	9375
+pittsburgh	leiden_5	Macrophages	7210
+pittsburgh	leiden_6	Secretory	5279
+pittsburgh	leiden_7	Mast cells	3931
+pittsburgh	leiden_8	Macrophages	1740
+pittsburgh	leiden_9	Macrophages	6772
+reyfman2019	leiden_0	AT2	2290
+reyfman2019	leiden_1	AT2	3646
+reyfman2019	leiden_10	Endothelial	1351
+reyfman2019	leiden_11	Mast cells	386
+reyfman2019	leiden_12	AT2	1757
+reyfman2019	leiden_13	Plasma cells	1586
+reyfman2019	leiden_14	Monocytes	2526
+reyfman2019	leiden_15	Macrophages	3827
+reyfman2019	leiden_16	Macrophages	2499
+reyfman2019	leiden_17	Fibroblasts	460
+reyfman2019	leiden_18	AT1	1032
+reyfman2019	leiden_19	AT2	2042
+reyfman2019	leiden_2	Mesothelial	3428
+reyfman2019	leiden_20	AT2	1768
+reyfman2019	leiden_21	Secretory	422
+reyfman2019	leiden_22	AT2	4864
+reyfman2019	leiden_23	T cells	1274
+reyfman2019	leiden_24	B cells	759
+reyfman2019	leiden_25	Ciliated	2155
+reyfman2019	leiden_26	Macrophages	3228
+reyfman2019	leiden_27	AT2	2404
+reyfman2019	leiden_28	Basal	2929
+reyfman2019	leiden_29	AT1	4907
+reyfman2019	leiden_3	Macrophages	2608
+reyfman2019	leiden_30	Macrophages	4103
+reyfman2019	leiden_31	AT2	1413
+reyfman2019	leiden_32	Macrophages	294
+reyfman2019	leiden_33	Macrophages	2425
+reyfman2019	leiden_4	Macrophages	4039
+reyfman2019	leiden_5	Macrophages	2086
+reyfman2019	leiden_6	Macrophages	1447
+reyfman2019	leiden_7	Dendritic cells	2032
+reyfman2019	leiden_8	Macrophages	5658
+reyfman2019	leiden_9	Macrophages	1597
+serezani2026	CD3+ sorted	T cells	225778
+strunz2020	AM (Bleo)	Macrophages	3286
+strunz2020	AM (PBS)	Macrophages	1194
+strunz2020	AT1 cells	AT1	38
+strunz2020	AT2 cells	AT2	2711
+strunz2020	Activated AT2 cells	AT2	788
+strunz2020	Activated mesothelial cells	Mesothelial	301
+strunz2020	B-lymphocytes	B cells	911
+strunz2020	CECs	Endothelial	172
+strunz2020	Ccl17+ DCs	Dendritic cells	283
+strunz2020	Cd103+ DCs	Dendritic cells	689
+strunz2020	Cd163+/Cd11c- IMs	Macrophages	480
+strunz2020	Cd163-/Cd11c+ IMs	Macrophages	734
+strunz2020	Ciliated cell subset	Ciliated	114
+strunz2020	Ciliated cells	Ciliated	856
+strunz2020	Club cells	Secretory	1020
+strunz2020	DCs	Dendritic cells	1911
+strunz2020	Fibroblasts	Fibroblasts	356
+strunz2020	Fn1+ macrophages	Macrophages	247
+strunz2020	Goblet cells	Secretory	264
+strunz2020	Krt8 ADI	Transitional epithelial	700
+strunz2020	LECs	Lymphatic endothelial	256
+strunz2020	Low quality cells	Unknown	126
+strunz2020	M2 macrophages	Macrophages	2361
+strunz2020	Mesothelial cells	Mesothelial	351
+strunz2020	Mki67+ proliferating cells	Unknown	942
+strunz2020	Mki67+/Top2a+ proliferating cells	Unknown	590
+strunz2020	Myofibroblasts	Myofibroblasts	518
+strunz2020	NK cells	NK cells	229
+strunz2020	Neutrophils	Neutrophils	452
+strunz2020	Non-classical monocytes (Ly6c2-)	Monocytes	172
+strunz2020	Plasma cells	Plasma cells	243
+strunz2020	Recruited macrophages	Macrophages	1000
+strunz2020	Resolution macrophages	Macrophages	1935
+strunz2020	SMCs	Smooth muscle	136
+strunz2020	T cell subset	T cells	114
+strunz2020	T-lymphocytes	T cells	1518
+strunz2020	Themis+ T-lymphocytes	T cells	160
+strunz2020	VECs	Endothelial	772
+strunz2020	Vcam1+ VECs	Endothelial	338
+strunz2020	nan	Unknown	29
+truchi2025	leiden_0	Endothelial	2767
+truchi2025	leiden_1	T cells	4021
+truchi2025	leiden_10	T cells	4127
+truchi2025	leiden_11	Endothelial	2707
+truchi2025	leiden_12	AT1	2883
+truchi2025	leiden_13	B cells	823
+truchi2025	leiden_14	Neutrophils	3703
+truchi2025	leiden_15	Macrophages	3318
+truchi2025	leiden_16	Macrophages	226
+truchi2025	leiden_17	Macrophages	2255
+truchi2025	leiden_18	Ciliated	1441
+truchi2025	leiden_19	NK cells	2965
+truchi2025	leiden_2	Endothelial	1392
+truchi2025	leiden_20	Monocytes	237
+truchi2025	leiden_21	T cells	3053
+truchi2025	leiden_22	T cells	1398
+truchi2025	leiden_23	Monocytes	2293
+truchi2025	leiden_24	AT2	809
+truchi2025	leiden_25	Endothelial	291
+truchi2025	leiden_26	Mast cells	408
+truchi2025	leiden_27	Endothelial	719
+truchi2025	leiden_28	B cells	144
+truchi2025	leiden_29	Lymphatic endothelial	99
+truchi2025	leiden_3	Macrophages	1160
+truchi2025	leiden_4	AT1	1142
+truchi2025	leiden_5	Unknown	1826
+truchi2025	leiden_6	AT2	278
+truchi2025	leiden_7	B cells	4449
+truchi2025	leiden_8	Fibroblasts	779
+truchi2025	leiden_9	B cells	1696
+tsukui2024	leiden_0	Fibroblasts	7177
+tsukui2024	leiden_1	Fibroblasts	3120
+tsukui2024	leiden_10	Pericytes	2329
+tsukui2024	leiden_11	Smooth muscle	2936
+tsukui2024	leiden_12	Fibroblasts	424
+tsukui2024	leiden_13	Pericytes	366
+tsukui2024	leiden_14	Fibroblasts	7409
+tsukui2024	leiden_15	Myofibroblasts	4244
+tsukui2024	leiden_16	Mesothelial	381
+tsukui2024	leiden_17	Myofibroblasts	1144
+tsukui2024	leiden_2	Plasma cells	472
+tsukui2024	leiden_3	Fibroblasts	2899
+tsukui2024	leiden_4	Fibroblasts	5827
+tsukui2024	leiden_5	Fibroblasts	2106
+tsukui2024	leiden_6	Myofibroblasts	4599
+tsukui2024	leiden_7	Myofibroblasts	2886
+tsukui2024	leiden_8	Myofibroblasts	705
+tsukui2024	leiden_9	Myofibroblasts	1761
+unterman2024	leiden_0	T cells	539
+unterman2024	leiden_1	Monocytes	2291
+unterman2024	leiden_10	NK cells	21071
+unterman2024	leiden_11	NK cells	4311
+unterman2024	leiden_12	Unknown	2330
+unterman2024	leiden_13	Plasma cells	1204
+unterman2024	leiden_14	NK cells	4510
+unterman2024	leiden_15	T cells	559
+unterman2024	leiden_16	Monocytes	15008
+unterman2024	leiden_17	Monocytes	4977
+unterman2024	leiden_18	Unknown	9099
+unterman2024	leiden_19	Dendritic cells	2233
+unterman2024	leiden_2	T cells	11331
+unterman2024	leiden_20	Monocytes	1145
+unterman2024	leiden_21	Neutrophils	85
+unterman2024	leiden_22	B cells	11679
+unterman2024	leiden_23	B cells	281
+unterman2024	leiden_24	B cells	713
+unterman2024	leiden_25	B cells	1592
+unterman2024	leiden_3	NK cells	13429
+unterman2024	leiden_4	T cells	3458
+unterman2024	leiden_5	T cells	27226
+unterman2024	leiden_6	T cells	2286
+unterman2024	leiden_7	Monocytes	5557
+unterman2024	leiden_8	Monocytes	16957
+unterman2024	leiden_9	Monocytes	2352
+valenzi2023	leiden_0	NK cells	4776
+valenzi2023	leiden_1	T cells	3581
+valenzi2023	leiden_10	AT2	1418
+valenzi2023	leiden_11	AT2	1043
+valenzi2023	leiden_12	Mast cells	1588
+valenzi2023	leiden_13	Ciliated	2296
+valenzi2023	leiden_14	Macrophages	1080
+valenzi2023	leiden_15	Macrophages	1843
+valenzi2023	leiden_16	Fibroblasts	2097
+valenzi2023	leiden_17	Fibroblasts	937
+valenzi2023	leiden_18	B cells	836
+valenzi2023	leiden_19	T cells	3008
+valenzi2023	leiden_2	Macrophages	6208
+valenzi2023	leiden_20	Endothelial	14
+valenzi2023	leiden_21	AT1	528
+valenzi2023	leiden_22	B cells	525
+valenzi2023	leiden_23	Secretory	2253
+valenzi2023	leiden_24	NK cells	1047
+valenzi2023	leiden_25	Basal	1074
+valenzi2023	leiden_26	Smooth muscle	1029
+valenzi2023	leiden_27	Fibroblasts	2233
+valenzi2023	leiden_28	Endothelial	3251
+valenzi2023	leiden_29	Plasma cells	785
+valenzi2023	leiden_3	Monocytes	4091
+valenzi2023	leiden_4	Monocytes	3768
+valenzi2023	leiden_5	Macrophages	5191
+valenzi2023	leiden_6	Macrophages	1453
+valenzi2023	leiden_7	Macrophages	1998
+valenzi2023	leiden_8	Endothelial	4068
+valenzi2023	leiden_9	Lymphatic endothelial	1007
+vannan2025	AT1	AT1	24983
+vannan2025	AT2	AT2	100277
+vannan2025	Activated Fibrotic FBs	Fibroblasts	49424
+vannan2025	Adventitial FBs	Fibroblasts	9456
+vannan2025	Alveolar FBs	Fibroblasts	223681
+vannan2025	Alveolar Macrophages	Macrophages	25880
+vannan2025	Arteriole	Endothelial	9254
+vannan2025	B cells	B cells	41692
+vannan2025	Basal	Basal	37025
+vannan2025	Basophils	Mast cells	1034
+vannan2025	CD4+ T-cells	T cells	91229
+vannan2025	CD8+ T-cells	T cells	58089
+vannan2025	Capillary	Endothelial	136727
+vannan2025	Goblet	Secretory	16729
+vannan2025	Inflammatory FBs	Fibroblasts	21729
+vannan2025	Interstitial Macrophages	Macrophages	128169
+vannan2025	KRT5-/KRT17+	Transitional epithelial	4241
+vannan2025	Langerhans cells	Dendritic cells	175
+vannan2025	Lymphatic	Lymphatic endothelial	13537
+vannan2025	Macrophages - IFN-activated	Macrophages	15671
+vannan2025	Mast	Mast cells	37307
+vannan2025	Mesothelial	Mesothelial	295
+vannan2025	Migratory DCs	Dendritic cells	7462
+vannan2025	Monocytes/MDMs	Monocytes	36827
+vannan2025	Multiciliated	Ciliated	47058
+vannan2025	Myofibroblasts	Myofibroblasts	7693
+vannan2025	NK/NKT	NK cells	25122
+vannan2025	Neutrophils	Neutrophils	39179
+vannan2025	PNEC	Epithelial (other)	383
+vannan2025	Plasma	Plasma cells	70234
+vannan2025	Proliferating AT2	Unknown	2020
+vannan2025	Proliferating Airway	Unknown	471
+vannan2025	Proliferating B cells	Unknown	321
+vannan2025	Proliferating FBs	Unknown	11226
+vannan2025	Proliferating Myeloid	Unknown	9317
+vannan2025	Proliferating NK/NKT	Unknown	111
+vannan2025	Proliferating T-cells	Unknown	1879
+vannan2025	RASC	Secretory	18337
+vannan2025	SMCs/Pericytes	Smooth muscle	120462
+vannan2025	SPP1+ Macrophages	Macrophages	27478
+vannan2025	Secretory	Secretory	6998
+vannan2025	Subpleural FBs	Fibroblasts	4905
+vannan2025	Transitional AT2	Transitional epithelial	23580
+vannan2025	Tregs	T cells	14406
+vannan2025	Venous	Endothelial	98021
+vannan2025	cDCs	Dendritic cells	7813
+vannan2025	pDCs	Dendritic cells	2412
+wu2025	leiden_0	AT2	2310
+wu2025	leiden_1	AT2	1816
+wu2025	leiden_10	Ciliated	1863
+wu2025	leiden_11	AT1	3765
+wu2025	leiden_12	Fibroblasts	642
+wu2025	leiden_13	Endothelial	3752
+wu2025	leiden_14	AT1	641
+wu2025	leiden_15	Smooth muscle	1234
+wu2025	leiden_16	AT1	3103
+wu2025	leiden_17	Lymphatic endothelial	335
+wu2025	leiden_18	Macrophages	330
+wu2025	leiden_19	Myofibroblasts	964
+wu2025	leiden_2	Endothelial	3012
+wu2025	leiden_20	Secretory	1898
+wu2025	leiden_21	Endothelial	1128
+wu2025	leiden_22	Dendritic cells	922
+wu2025	leiden_23	NK cells	476
+wu2025	leiden_24	AT2	225
+wu2025	leiden_25	B cells	420
+wu2025	leiden_26	Mesothelial	686
+wu2025	leiden_27	Macrophages	266
+wu2025	leiden_28	Macrophages	299
+wu2025	leiden_29	Lymphatic endothelial	92
+wu2025	leiden_3	Endothelial	1335
+wu2025	leiden_30	AT1	585
+wu2025	leiden_31	Secretory	47
+wu2025	leiden_4	Endothelial	2604
+wu2025	leiden_5	Macrophages	2776
+wu2025	leiden_6	Macrophages	2597
+wu2025	leiden_7	Fibroblasts	4151
+wu2025	leiden_8	Fibroblasts	3424
+wu2025	leiden_9	Fibroblasts	1465
+zhao2024	leiden_0	NK cells	33638
+zhao2024	leiden_1	NK cells	35528
+zhao2024	leiden_10	NK cells	4490
+zhao2024	leiden_11	T cells	26013
+zhao2024	leiden_12	Monocytes	8872
+zhao2024	leiden_13	Monocytes	21435
+zhao2024	leiden_14	NK cells	7446
+zhao2024	leiden_15	Monocytes	1550
+zhao2024	leiden_16	Dendritic cells	8348
+zhao2024	leiden_17	Unknown	17433
+zhao2024	leiden_18	Monocytes	17719
+zhao2024	leiden_19	Monocytes	24268
+zhao2024	leiden_2	NK cells	17143
+zhao2024	leiden_20	Monocytes	32464
+zhao2024	leiden_21	Monocytes	19086
+zhao2024	leiden_22	Monocytes	14699
+zhao2024	leiden_23	Dendritic cells	3665
+zhao2024	leiden_24	B cells	4162
+zhao2024	leiden_25	B cells	6455
+zhao2024	leiden_26	B cells	2780
+zhao2024	leiden_27	Macrophages	11809
+zhao2024	leiden_28	Macrophages	51338
+zhao2024	leiden_29	Neutrophils	2043
+zhao2024	leiden_3	T cells	20018
+zhao2024	leiden_4	T cells	62558
+zhao2024	leiden_5	Plasma cells	5961
+zhao2024	leiden_6	B cells	26297
+zhao2024	leiden_7	NK cells	24249
+zhao2024	leiden_8	T cells	18431
+zhao2024	leiden_9	Monocytes	5499
+zhou2024	leiden_0	NK cells	3387
+zhou2024	leiden_1	T cells	7729
+zhou2024	leiden_10	Smooth muscle	3106
+zhou2024	leiden_11	Fibroblasts	6847
+zhou2024	leiden_12	Macrophages	7524
+zhou2024	leiden_13	Endothelial	22
+zhou2024	leiden_14	Monocytes	6386
+zhou2024	leiden_15	Macrophages	8011
+zhou2024	leiden_16	Macrophages	12553
+zhou2024	leiden_17	Dendritic cells	1794
+zhou2024	leiden_18	Macrophages	2002
+zhou2024	leiden_19	Macrophages	5139
+zhou2024	leiden_2	Macrophages	232
+zhou2024	leiden_20	B cells	1181
+zhou2024	leiden_21	Secretory	7442
+zhou2024	leiden_22	AT2	4389
+zhou2024	leiden_23	AT2	1209
+zhou2024	leiden_24	AT2	1472
+zhou2024	leiden_25	Ciliated	1188
+zhou2024	leiden_26	Ciliated	4887
+zhou2024	leiden_27	Macrophages	7371
+zhou2024	leiden_28	Neutrophils	1785
+zhou2024	leiden_29	Secretory	5012
+zhou2024	leiden_3	Endothelial	6446
+zhou2024	leiden_30	Plasma cells	939
+zhou2024	leiden_31	Secretory	32
+zhou2024	leiden_32	Macrophages	2299
+zhou2024	leiden_33	Lymphatic endothelial	1534
+zhou2024	leiden_34	Mast cells	2726
+zhou2024	leiden_35	Macrophages	202
+zhou2024	leiden_36	AT2	165
+zhou2024	leiden_4	Endothelial	5970
+zhou2024	leiden_5	Monocytes	6490
+zhou2024	leiden_6	Monocytes	4469
+zhou2024	leiden_7	Endothelial	2227
+zhou2024	leiden_8	T cells	4941
+zhou2024	leiden_9	NK cells	3813

@@ -1,0 +1,1406 @@
+item	field	problem
+adams2020	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+angeleslopez2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+aran2019	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+blumhagen2026	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+derooij2023	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+ediga2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+enomoto2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+habermann2020	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+hasegawa2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+jaeger2022	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+liang2022	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+markov2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+mayr2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+moore2026	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+moos2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+natri2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+peyser2019	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+pittsburgh	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+reyfman2019	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+serezani2026	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+strunz2020	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+truchi2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+tsukui2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+unterman2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+valenzi2023	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+vannan2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+wu2025	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+zhao2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+zhou2024	cohort	no cohort entry (inventory/cohorts.yaml or cohorts_extracted.yaml)
+adams2020-C01	region	not in vocabulary: ['lung']
+adams2020-C01	cell_type	not in vocabulary: ['Basal']
+adams2020-C01	modality	not in vocabulary: scRNA
+adams2020-C02	region	not in vocabulary: ['lung']
+adams2020-C02	cell_type	not in vocabulary: ['Ciliated']
+adams2020-C02	modality	not in vocabulary: scRNA
+adams2020-C03	region	not in vocabulary: ['lung']
+adams2020-C03	cell_type	not in vocabulary: ['Secretory']
+adams2020-C03	modality	not in vocabulary: scRNA
+adams2020-C04	region	not in vocabulary: ['lung']
+adams2020-C04	cell_type	not in vocabulary: ['AT1']
+adams2020-C04	modality	not in vocabulary: scRNA
+adams2020-C05	region	not in vocabulary: ['lung']
+adams2020-C05	cell_type	not in vocabulary: ['AT2']
+adams2020-C05	modality	not in vocabulary: scRNA
+adams2020-C06	region	not in vocabulary: ['lung']
+adams2020-C06	cell_type	not in vocabulary: ['AT1', 'AT2', 'Basal', 'Secretory', 'Ciliated', 'Epithelial (other)']
+adams2020-C06	modality	not in vocabulary: scRNA
+adams2020-C07	region	not in vocabulary: ['lung']
+adams2020-C07	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C07	modality	not in vocabulary: scRNA
+adams2020-C08	region	not in vocabulary: ['lung']
+adams2020-C08	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C08	modality	not in vocabulary: scRNA
+adams2020-C09	region	not in vocabulary: ['lung']
+adams2020-C09	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C09	modality	not in vocabulary: scRNA
+adams2020-C10	region	not in vocabulary: ['lung']
+adams2020-C10	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C10	modality	not in vocabulary: scRNA
+adams2020-C11	region	not in vocabulary: ['lung']
+adams2020-C11	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C11	modality	not in vocabulary: scRNA
+adams2020-C12	region	not in vocabulary: ['lung']
+adams2020-C12	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C12	modality	not in vocabulary: imaging
+adams2020-C13	region	not in vocabulary: ['lung']
+adams2020-C13	cell_type	not in vocabulary: ['Transitional epithelial']
+adams2020-C13	modality	not in vocabulary: scRNA
+adams2020-C14	region	not in vocabulary: ['lung']
+adams2020-C14	cell_type	not in vocabulary: ['Endothelial']
+adams2020-C14	modality	not in vocabulary: scRNA
+adams2020-C15	region	not in vocabulary: ['lung']
+adams2020-C15	cell_type	not in vocabulary: ['Endothelial']
+adams2020-C15	modality	not in vocabulary: scRNA
+adams2020-C16	region	not in vocabulary: ['airway', 'lung']
+adams2020-C16	cell_type	not in vocabulary: ['Endothelial']
+adams2020-C16	modality	not in vocabulary: scRNA
+adams2020-C17	region	not in vocabulary: ['lung']
+adams2020-C17	cell_type	not in vocabulary: ['Fibroblasts', 'Myofibroblasts']
+adams2020-C17	modality	not in vocabulary: scRNA
+adams2020-C18	region	not in vocabulary: ['lung']
+adams2020-C18	cell_type	not in vocabulary: ['Myofibroblasts']
+adams2020-C18	modality	not in vocabulary: scRNA
+adams2020-C19	region	not in vocabulary: ['lung']
+adams2020-C19	cell_type	not in vocabulary: ['Fibroblasts']
+adams2020-C19	modality	not in vocabulary: scRNA
+adams2020-C20	region	not in vocabulary: ['lung']
+adams2020-C20	cell_type	not in vocabulary: ['Myofibroblasts']
+adams2020-C20	modality	not in vocabulary: scRNA
+adams2020-C21	region	not in vocabulary: ['lung']
+adams2020-C21	cell_type	not in vocabulary: ['Fibroblasts']
+adams2020-C21	modality	not in vocabulary: scRNA
+adams2020-C22	region	not in vocabulary: ['lung']
+adams2020-C22	cell_type	not in vocabulary: ['Fibroblasts', 'Myofibroblasts']
+adams2020-C22	modality	not in vocabulary: scRNA
+adams2020-C23	region	not in vocabulary: ['lung']
+adams2020-C23	cell_type	not in vocabulary: ['Dendritic cells']
+adams2020-C23	modality	not in vocabulary: scRNA
+adams2020-C24	region	not in vocabulary: ['lung']
+adams2020-C24	cell_type	not in vocabulary: ['T cells']
+adams2020-C24	modality	not in vocabulary: scRNA
+adams2020-C25	region	not in vocabulary: ['lung']
+adams2020-C25	cell_type	not in vocabulary: ['Macrophages']
+adams2020-C25	modality	not in vocabulary: scRNA
+adams2020-C26	region	not in vocabulary: ['lung']
+adams2020-C26	cell_type	not in vocabulary: ['Macrophages', 'Monocytes']
+adams2020-C26	modality	not in vocabulary: scRNA
+adams2020-C27	region	not in vocabulary: ['lung']
+adams2020-C27	cell_type	not in vocabulary: ['All']
+adams2020-C27	modality	not in vocabulary: scRNA
+adams2020-C28	region	not in vocabulary: ['lung']
+adams2020-C28	cell_type	not in vocabulary: ['All']
+adams2020-C28	modality	not in vocabulary: scRNA
+aran2019-C01	region	not in vocabulary: ['lung']
+aran2019-C01	cell_type	not in vocabulary: ['All']
+aran2019-C01	modality	not in vocabulary: scRNA
+aran2019-C02	region	not in vocabulary: ['lung']
+aran2019-C02	cell_type	not in vocabulary: ['Macrophages', 'Dendritic cells']
+aran2019-C02	modality	not in vocabulary: scRNA
+aran2019-C03	region	not in vocabulary: ['blood']
+aran2019-C03	cell_type	not in vocabulary: ['T cells', 'B cells']
+aran2019-C03	modality	not in vocabulary: scRNA
+aran2019-C04	region	not in vocabulary: ['lung']
+aran2019-C04	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C04	modality	not in vocabulary: scRNA
+aran2019-C05	region	not in vocabulary: ['lung']
+aran2019-C05	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C05	modality	not in vocabulary: scRNA
+aran2019-C06	region	not in vocabulary: ['lung']
+aran2019-C06	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C06	modality	not in vocabulary: scRNA
+aran2019-C07	region	not in vocabulary: ['lung']
+aran2019-C07	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C07	modality	not in vocabulary: scRNA
+aran2019-C08	region	not in vocabulary: ['lung']
+aran2019-C08	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C08	modality	not in vocabulary: scRNA
+aran2019-C09	region	not in vocabulary: ['lung']
+aran2019-C09	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C09	modality	not in vocabulary: scRNA
+aran2019-C10	region	not in vocabulary: ['lung']
+aran2019-C10	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C10	modality	not in vocabulary: scRNA
+aran2019-C11	region	not in vocabulary: ['lung']
+aran2019-C11	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C11	modality	not in vocabulary: scRNA
+aran2019-C12	region	not in vocabulary: ['lung']
+aran2019-C12	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C12	modality	not in vocabulary: scRNA
+aran2019-C13	region	not in vocabulary: ['lung']
+aran2019-C13	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C13	modality	not in vocabulary: scRNA
+aran2019-C14	region	not in vocabulary: ['lung']
+aran2019-C14	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C14	modality	not in vocabulary: scRNA
+aran2019-C15	region	not in vocabulary: ['lung']
+aran2019-C15	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C15	modality	not in vocabulary: scRNA
+aran2019-C16	region	not in vocabulary: ['lung']
+aran2019-C16	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C16	modality	not in vocabulary: imaging
+aran2019-C17	region	not in vocabulary: ['lung']
+aran2019-C17	cell_type	not in vocabulary: ['Macrophages', 'Fibroblasts']
+aran2019-C17	modality	not in vocabulary: imaging
+aran2019-C18	region	not in vocabulary: ['lung']
+aran2019-C18	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C18	modality	not in vocabulary: scRNA
+aran2019-C19	region	not in vocabulary: ['lung']
+aran2019-C19	cell_type	not in vocabulary: ['Macrophages', 'Fibroblasts']
+aran2019-C19	modality	not in vocabulary: imaging
+aran2019-C20	region	not in vocabulary: ['lung']
+aran2019-C20	cell_type	not in vocabulary: ['Macrophages', 'Fibroblasts']
+aran2019-C20	modality	not in vocabulary: imaging
+aran2019-C21	region	not in vocabulary: ['lung']
+aran2019-C21	cell_type	not in vocabulary: ['Fibroblasts']
+aran2019-C21	modality	not in vocabulary: scRNA
+aran2019-C22	region	not in vocabulary: ['lung_more_affected']
+aran2019-C22	cell_type	not in vocabulary: ['Macrophages']
+aran2019-C22	modality	not in vocabulary: imaging
+choi2020-C01	region	not in vocabulary: ['lung']
+choi2020-C01	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C01	modality	not in vocabulary: scRNA
+choi2020-C02	region	not in vocabulary: ['lung']
+choi2020-C02	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C02	modality	not in vocabulary: scRNA
+choi2020-C03	region	not in vocabulary: ['lung']
+choi2020-C03	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C03	modality	not in vocabulary: scRNA
+choi2020-C04	region	not in vocabulary: ['lung']
+choi2020-C04	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C04	modality	not in vocabulary: scRNA
+choi2020-C05	region	not in vocabulary: ['lung']
+choi2020-C05	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C05	modality	not in vocabulary: scRNA
+choi2020-C06	region	not in vocabulary: ['lung']
+choi2020-C06	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C06	modality	not in vocabulary: scRNA
+choi2020-C07	region	not in vocabulary: ['lung']
+choi2020-C07	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C07	modality	not in vocabulary: scRNA
+choi2020-C08	region	not in vocabulary: ['lung']
+choi2020-C08	cell_type	not in vocabulary: ['AT2']
+choi2020-C08	modality	not in vocabulary: scRNA
+choi2020-C09	region	not in vocabulary: ['lung']
+choi2020-C09	cell_type	not in vocabulary: ['AT2']
+choi2020-C09	modality	not in vocabulary: scRNA
+choi2020-C10	region	not in vocabulary: ['lung']
+choi2020-C10	cell_type	not in vocabulary: ['AT2']
+choi2020-C10	modality	not in vocabulary: scRNA
+choi2020-C11	region	not in vocabulary: ['lung']
+choi2020-C11	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C11	modality	not in vocabulary: scRNA
+choi2020-C12	region	not in vocabulary: ['lung']
+choi2020-C12	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C12	modality	not in vocabulary: scRNA
+choi2020-C13	region	not in vocabulary: ['lung']
+choi2020-C13	cell_type	not in vocabulary: ['Macrophages']
+choi2020-C13	modality	not in vocabulary: scRNA
+choi2020-C14	region	not in vocabulary: ['lung']
+choi2020-C14	cell_type	not in vocabulary: ['Macrophages']
+choi2020-C14	modality	not in vocabulary: scRNA
+choi2020-C15	region	not in vocabulary: ['lung']
+choi2020-C15	cell_type	not in vocabulary: ['Macrophages']
+choi2020-C15	modality	not in vocabulary: scRNA
+choi2020-C16	region	not in vocabulary: ['lung']
+choi2020-C16	cell_type	not in vocabulary: ['Macrophages']
+choi2020-C16	modality	not in vocabulary: scRNA
+choi2020-C17	region	not in vocabulary: ['lung']
+choi2020-C17	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C17	modality	not in vocabulary: scRNA
+choi2020-C18	region	not in vocabulary: ['lung']
+choi2020-C18	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C18	modality	not in vocabulary: scRNA
+choi2020-C19	region	not in vocabulary: ['lung']
+choi2020-C19	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C19	modality	not in vocabulary: scRNA
+choi2020-C20	region	not in vocabulary: ['lung']
+choi2020-C20	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C20	modality	not in vocabulary: scRNA
+choi2020-C21	region	not in vocabulary: ['lung']
+choi2020-C21	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C21	modality	not in vocabulary: scRNA
+choi2020-C22	region	not in vocabulary: ['lung']
+choi2020-C22	cell_type	not in vocabulary: ['AT2']
+choi2020-C22	modality	not in vocabulary: scRNA
+choi2020-C23	region	not in vocabulary: ['lung']
+choi2020-C23	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C23	modality	not in vocabulary: scRNA
+choi2020-C24	region	not in vocabulary: ['lung']
+choi2020-C24	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C24	modality	not in vocabulary: scRNA
+choi2020-C25	region	not in vocabulary: ['lung']
+choi2020-C25	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C25	modality	not in vocabulary: scRNA
+choi2020-C26	region	not in vocabulary: ['lung']
+choi2020-C26	cell_type	not in vocabulary: ['AT2']
+choi2020-C26	modality	not in vocabulary: scRNA
+choi2020-C27	region	not in vocabulary: ['lung']
+choi2020-C27	cell_type	not in vocabulary: ['AT2']
+choi2020-C27	modality	not in vocabulary: scRNA
+choi2020-C28	region	not in vocabulary: ['lung']
+choi2020-C28	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C28	modality	not in vocabulary: scRNA
+choi2020-C29	region	not in vocabulary: ['lung']
+choi2020-C29	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C29	modality	not in vocabulary: imaging
+choi2020-C30	region	not in vocabulary: ['lung']
+choi2020-C30	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C30	modality	not in vocabulary: scRNA
+choi2020-C31	region	not in vocabulary: ['lung']
+choi2020-C31	cell_type	not in vocabulary: ['Transitional epithelial']
+choi2020-C31	modality	not in vocabulary: imaging
+habermann2020-C01	region	not in vocabulary: ['lung']
+habermann2020-C01	cell_type	not in vocabulary: ['Basal']
+habermann2020-C01	modality	not in vocabulary: scRNA
+habermann2020-C02	region	not in vocabulary: ['lung']
+habermann2020-C02	cell_type	not in vocabulary: ['Secretory']
+habermann2020-C02	modality	not in vocabulary: scRNA
+habermann2020-C03	region	not in vocabulary: ['lung']
+habermann2020-C03	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C03	modality	not in vocabulary: scRNA
+habermann2020-C04	region	not in vocabulary: ['lung']
+habermann2020-C04	cell_type	not in vocabulary: ['AT1']
+habermann2020-C04	modality	not in vocabulary: scRNA
+habermann2020-C05	region	not in vocabulary: ['lung']
+habermann2020-C05	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C05	modality	not in vocabulary: scRNA
+habermann2020-C06	region	not in vocabulary: ['lung']
+habermann2020-C06	cell_type	not in vocabulary: ['Fibroblasts']
+habermann2020-C06	modality	not in vocabulary: scRNA
+habermann2020-C07	region	not in vocabulary: ['lung']
+habermann2020-C07	cell_type	not in vocabulary: ['Myofibroblasts']
+habermann2020-C07	modality	not in vocabulary: scRNA
+habermann2020-C08	region	not in vocabulary: ['lung']
+habermann2020-C08	cell_type	not in vocabulary: ['Fibroblasts']
+habermann2020-C08	modality	not in vocabulary: scRNA
+habermann2020-C09	region	not in vocabulary: ['lung']
+habermann2020-C09	cell_type	not in vocabulary: ['Fibroblasts']
+habermann2020-C09	modality	not in vocabulary: scRNA
+habermann2020-C10	region	not in vocabulary: ['lung']
+habermann2020-C10	cell_type	not in vocabulary: ['Fibroblasts']
+habermann2020-C10	modality	not in vocabulary: scRNA
+habermann2020-C11	region	not in vocabulary: ['lung']
+habermann2020-C11	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C11	modality	not in vocabulary: scRNA
+habermann2020-C12	region	not in vocabulary: ['lung']
+habermann2020-C12	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C12	modality	not in vocabulary: scRNA
+habermann2020-C13	region	not in vocabulary: ['lung']
+habermann2020-C13	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C13	modality	not in vocabulary: scRNA
+habermann2020-C14	region	not in vocabulary: ['lung']
+habermann2020-C14	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C14	modality	not in vocabulary: scRNA
+habermann2020-C15	region	not in vocabulary: ['lung']
+habermann2020-C15	cell_type	not in vocabulary: ['Secretory']
+habermann2020-C15	modality	not in vocabulary: scRNA
+habermann2020-C16	region	not in vocabulary: ['lung']
+habermann2020-C16	cell_type	not in vocabulary: ['Secretory']
+habermann2020-C16	modality	not in vocabulary: scRNA
+habermann2020-C17	region	not in vocabulary: ['lung']
+habermann2020-C17	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C17	modality	not in vocabulary: scRNA
+habermann2020-C18	region	not in vocabulary: ['lung']
+habermann2020-C18	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial', 'AT1']
+habermann2020-C18	modality	not in vocabulary: scRNA
+habermann2020-C19	region	not in vocabulary: ['lung']
+habermann2020-C19	cell_type	not in vocabulary: ['Secretory', 'Transitional epithelial', 'AT1']
+habermann2020-C19	modality	not in vocabulary: scRNA
+habermann2020-C20	region	not in vocabulary: ['lung']
+habermann2020-C20	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'Secretory']
+habermann2020-C20	modality	not in vocabulary: scRNA
+habermann2020-C21	region	not in vocabulary: ['lung']
+habermann2020-C21	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial']
+habermann2020-C21	modality	not in vocabulary: scRNA
+habermann2020-C22	region	not in vocabulary: ['lung']
+habermann2020-C22	cell_type	not in vocabulary: ['Transitional epithelial', 'Secretory']
+habermann2020-C22	modality	not in vocabulary: scRNA
+habermann2020-C23	region	not in vocabulary: ['lung']
+habermann2020-C23	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C23	modality	not in vocabulary: scRNA
+habermann2020-C24	region	not in vocabulary: ['lung']
+habermann2020-C24	cell_type	not in vocabulary: ['All']
+habermann2020-C24	modality	not in vocabulary: scRNA
+habermann2020-C25	region	not in vocabulary: ['lung']
+habermann2020-C25	cell_type	not in vocabulary: ['All']
+habermann2020-C25	modality	not in vocabulary: scRNA
+habermann2020-C26	region	not in vocabulary: ['lung']
+habermann2020-C26	cell_type	not in vocabulary: ['Fibroblasts', 'Myofibroblasts']
+habermann2020-C26	modality	not in vocabulary: scRNA
+habermann2020-C27	region	not in vocabulary: ['lung']
+habermann2020-C27	cell_type	not in vocabulary: ['Fibroblasts', 'Myofibroblasts', 'Epithelial (other)']
+habermann2020-C27	modality	not in vocabulary: scRNA
+habermann2020-C28	region	not in vocabulary: ['lung']
+habermann2020-C28	cell_type	not in vocabulary: ['Transitional epithelial', 'Secretory', 'Fibroblasts']
+habermann2020-C28	modality	not in vocabulary: scRNA
+habermann2020-C29	region	not in vocabulary: ['lung']
+habermann2020-C29	cell_type	not in vocabulary: ['Secretory']
+habermann2020-C29	modality	not in vocabulary: imaging
+habermann2020-C30	region	not in vocabulary: ['lung']
+habermann2020-C30	cell_type	not in vocabulary: ['Fibroblasts', 'Myofibroblasts']
+habermann2020-C30	modality	not in vocabulary: imaging
+habermann2020-C31	region	not in vocabulary: ['lung']
+habermann2020-C31	cell_type	not in vocabulary: ['Transitional epithelial']
+habermann2020-C31	modality	not in vocabulary: imaging
+kobayashi2020-C01	region	not in vocabulary: ['lung']
+kobayashi2020-C01	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C01	modality	not in vocabulary: scRNA
+kobayashi2020-C02	region	not in vocabulary: ['lung']
+kobayashi2020-C02	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C02	modality	not in vocabulary: scRNA
+kobayashi2020-C03	region	not in vocabulary: ['lung']
+kobayashi2020-C03	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C03	modality	not in vocabulary: scRNA
+kobayashi2020-C04	region	not in vocabulary: ['lung']
+kobayashi2020-C04	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C04	modality	not in vocabulary: scRNA
+kobayashi2020-C05	region	not in vocabulary: ['lung']
+kobayashi2020-C05	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C05	modality	not in vocabulary: scRNA
+kobayashi2020-C06	region	not in vocabulary: ['lung']
+kobayashi2020-C06	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C06	modality	not in vocabulary: scRNA
+kobayashi2020-C07	region	not in vocabulary: ['lung']
+kobayashi2020-C07	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C07	modality	not in vocabulary: scRNA
+kobayashi2020-C08	region	not in vocabulary: ['lung']
+kobayashi2020-C08	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C08	modality	not in vocabulary: scRNA
+kobayashi2020-C09	region	not in vocabulary: ['lung']
+kobayashi2020-C09	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C09	modality	not in vocabulary: scRNA
+kobayashi2020-C10	region	not in vocabulary: ['lung']
+kobayashi2020-C10	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C10	modality	not in vocabulary: scRNA
+kobayashi2020-C11	region	not in vocabulary: ['lung']
+kobayashi2020-C11	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C11	modality	not in vocabulary: scRNA
+kobayashi2020-C12	region	not in vocabulary: ['lung']
+kobayashi2020-C12	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C12	modality	not in vocabulary: scRNA
+kobayashi2020-C13	region	not in vocabulary: ['lung']
+kobayashi2020-C13	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C13	modality	not in vocabulary: scRNA
+kobayashi2020-C14	region	not in vocabulary: ['lung']
+kobayashi2020-C14	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C14	modality	not in vocabulary: scRNA
+kobayashi2020-C15	region	not in vocabulary: ['lung']
+kobayashi2020-C15	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C15	modality	not in vocabulary: scRNA
+kobayashi2020-C16	region	not in vocabulary: ['lung']
+kobayashi2020-C16	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C16	modality	not in vocabulary: scRNA
+kobayashi2020-C17	region	not in vocabulary: ['lung']
+kobayashi2020-C17	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C17	modality	not in vocabulary: scRNA
+kobayashi2020-C18	region	not in vocabulary: ['lung']
+kobayashi2020-C18	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C18	modality	not in vocabulary: scRNA
+kobayashi2020-C19	region	not in vocabulary: ['lung']
+kobayashi2020-C19	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C19	modality	not in vocabulary: scRNA
+kobayashi2020-C20	region	not in vocabulary: ['lung']
+kobayashi2020-C20	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C20	modality	not in vocabulary: scRNA
+kobayashi2020-C21	region	not in vocabulary: ['lung']
+kobayashi2020-C21	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C21	modality	not in vocabulary: scRNA
+kobayashi2020-C22	region	not in vocabulary: ['lung']
+kobayashi2020-C22	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C22	modality	not in vocabulary: scRNA
+kobayashi2020-C23	region	not in vocabulary: ['lung']
+kobayashi2020-C23	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C23	modality	not in vocabulary: scRNA
+kobayashi2020-C24	region	not in vocabulary: ['lung']
+kobayashi2020-C24	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C24	modality	not in vocabulary: scRNA
+kobayashi2020-C25	region	not in vocabulary: ['lung']
+kobayashi2020-C25	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C25	modality	not in vocabulary: scRNA
+kobayashi2020-C26	region	not in vocabulary: ['lung_more_affected', 'lung_less_affected']
+kobayashi2020-C26	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C26	modality	not in vocabulary: imaging
+kobayashi2020-C27	region	not in vocabulary: ['lung']
+kobayashi2020-C27	cell_type	not in vocabulary: ['Transitional epithelial']
+kobayashi2020-C27	modality	not in vocabulary: scRNA
+mayr2021-C01	region	not in vocabulary: ['lung']
+mayr2021-C01	cell_type	not in vocabulary: ['AT1', 'AT2']
+mayr2021-C01	modality	not in vocabulary: scRNA
+mayr2021-C02	region	not in vocabulary: ['lung']
+mayr2021-C02	cell_type	not in vocabulary: ['AT1', 'AT2']
+mayr2021-C02	modality	not in vocabulary: scRNA
+mayr2021-C03	region	not in vocabulary: ['lung']
+mayr2021-C03	cell_type	not in vocabulary: ['Fibroblasts']
+mayr2021-C03	modality	not in vocabulary: scRNA
+mayr2021-C04	region	not in vocabulary: ['lung']
+mayr2021-C04	cell_type	not in vocabulary: ['Macrophages']
+mayr2021-C04	modality	not in vocabulary: scRNA
+mayr2021-C05	region	not in vocabulary: ['lung']
+mayr2021-C05	cell_type	not in vocabulary: ['Macrophages']
+mayr2021-C05	modality	not in vocabulary: scRNA
+mayr2021-C06	region	not in vocabulary: ['lung']
+mayr2021-C06	cell_type	not in vocabulary: ['Macrophages']
+mayr2021-C06	modality	not in vocabulary: scRNA
+mayr2021-C07	region	not in vocabulary: ['lung']
+mayr2021-C07	cell_type	not in vocabulary: ['Macrophages']
+mayr2021-C07	modality	not in vocabulary: scRNA
+mayr2021-C08	region	not in vocabulary: ['lung']
+mayr2021-C08	cell_type	not in vocabulary: ['All']
+mayr2021-C08	modality	not in vocabulary: scRNA
+mayr2021-C09	region	not in vocabulary: ['lung']
+mayr2021-C09	cell_type	not in vocabulary: ['AT1']
+mayr2021-C09	modality	not in vocabulary: scRNA
+mayr2021-C10	region	not in vocabulary: ['lung']
+mayr2021-C10	cell_type	not in vocabulary: ['AT2']
+mayr2021-C10	modality	not in vocabulary: scRNA
+mayr2021-C11	region	not in vocabulary: ['lung']
+mayr2021-C11	cell_type	not in vocabulary: ['Transitional epithelial']
+mayr2021-C11	modality	not in vocabulary: scRNA
+mayr2021-C12	region	not in vocabulary: ['lung']
+mayr2021-C12	cell_type	not in vocabulary: ['Myofibroblasts']
+mayr2021-C12	modality	not in vocabulary: scRNA
+mayr2021-C13	region	not in vocabulary: ['lung']
+mayr2021-C13	cell_type	not in vocabulary: ['Transitional epithelial']
+mayr2021-C13	modality	not in vocabulary: scRNA
+mayr2021-C14	region	not in vocabulary: ['lung']
+mayr2021-C14	cell_type	not in vocabulary: ['Plasma cells']
+mayr2021-C14	modality	not in vocabulary: scRNA
+mayr2021-C15	region	not in vocabulary: ['lung']
+mayr2021-C15	cell_type	not in vocabulary: ['Ciliated']
+mayr2021-C15	modality	not in vocabulary: scRNA
+mayr2021-C16	region	not in vocabulary: ['lung']
+mayr2021-C16	cell_type	not in vocabulary: ['B cells', 'T cells']
+mayr2021-C16	modality	not in vocabulary: scRNA
+mayr2021-C17	region	not in vocabulary: ['BAL']
+mayr2021-C17	cell_type	not in vocabulary: ['All']
+mayr2021-C17	modality	not in vocabulary: imaging
+mayr2021-C18	region	not in vocabulary: ['BAL']
+mayr2021-C18	cell_type	not in vocabulary: ['All']
+mayr2021-C18	modality	not in vocabulary: imaging
+mayr2021-C19	region	not in vocabulary: ['BAL']
+mayr2021-C19	cell_type	not in vocabulary: ['Myofibroblasts']
+mayr2021-C19	modality	not in vocabulary: imaging
+mayr2021-C20	region	not in vocabulary: ['BAL', 'lung']
+mayr2021-C20	cell_type	not in vocabulary: ['Secretory', 'Basal', 'AT1', 'AT2']
+mayr2021-C20	modality	not in vocabulary: imaging
+mayr2021-C21	region	not in vocabulary: ['BAL', 'lung']
+mayr2021-C21	cell_type	not in vocabulary: ['All']
+mayr2021-C21	modality	not in vocabulary: scRNA
+mayr2021-C22	region	not in vocabulary: ['lung']
+mayr2021-C22	cell_type	not in vocabulary: ['Basal', 'AT1', 'AT2']
+mayr2021-C22	modality	not in vocabulary: scRNA
+mayr2021-C23	region	not in vocabulary: ['lung']
+mayr2021-C23	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C23	modality	not in vocabulary: scRNA
+mayr2021-C24	region	not in vocabulary: ['lung']
+mayr2021-C24	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C24	modality	not in vocabulary: scRNA
+mayr2021-C25	region	not in vocabulary: ['lung']
+mayr2021-C25	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C25	modality	not in vocabulary: scRNA
+mayr2021-C26	region	not in vocabulary: ['lung']
+mayr2021-C26	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C26	modality	not in vocabulary: scRNA
+mayr2021-C27	region	not in vocabulary: ['lung']
+mayr2021-C27	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C27	modality	not in vocabulary: scRNA
+mayr2021-C28	region	not in vocabulary: ['lung']
+mayr2021-C28	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C28	modality	not in vocabulary: scRNA
+mayr2021-C29	region	not in vocabulary: ['lung']
+mayr2021-C29	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C29	modality	not in vocabulary: imaging
+mayr2021-C30	region	not in vocabulary: ['lung']
+mayr2021-C30	cell_type	not in vocabulary: ['AT2', 'Secretory', 'Lymphatic endothelial']
+mayr2021-C30	modality	not in vocabulary: scRNA
+mayr2021-C31	region	not in vocabulary: ['lung']
+mayr2021-C31	cell_type	not in vocabulary: ['AT2', 'AT1']
+mayr2021-C31	modality	not in vocabulary: scRNA
+mayr2021-C32	region	not in vocabulary: ['lung']
+mayr2021-C32	cell_type	not in vocabulary: ['All']
+mayr2021-C32	modality	not in vocabulary: scRNA
+mayr2021-C33	region	not in vocabulary: ['lung']
+mayr2021-C33	cell_type	not in vocabulary: ['AT2']
+mayr2021-C33	modality	not in vocabulary: scRNA
+mayr2021-C34	region	not in vocabulary: ['lung']
+mayr2021-C34	cell_type	not in vocabulary: ['AT2']
+mayr2021-C34	modality	not in vocabulary: scRNA
+mayr2021-C35	region	not in vocabulary: ['lung']
+mayr2021-C35	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial']
+mayr2021-C35	modality	not in vocabulary: scRNA
+mayr2021-C36	region	not in vocabulary: ['lung']
+mayr2021-C36	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial']
+mayr2021-C36	modality	not in vocabulary: scRNA
+mayr2021-C37	region	not in vocabulary: ['lung']
+mayr2021-C37	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial']
+mayr2021-C37	modality	not in vocabulary: scRNA
+mayr2021-C38	region	not in vocabulary: ['BAL', 'blood']
+mayr2021-C38	cell_type	not in vocabulary: ['AT2']
+mayr2021-C38	modality	not in vocabulary: imaging
+mayr2021-C39	region	not in vocabulary: ['BAL']
+mayr2021-C39	cell_type	not in vocabulary: ['Pericytes']
+mayr2021-C39	modality	not in vocabulary: imaging
+mayr2021-C40	region	not in vocabulary: ['blood']
+mayr2021-C40	cell_type	not in vocabulary: ['All']
+mayr2021-C40	modality	not in vocabulary: imaging
+morse2019-C01	region	not in vocabulary: ['lung']
+morse2019-C01	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C01	modality	not in vocabulary: scRNA
+morse2019-C02	region	not in vocabulary: ['lung']
+morse2019-C02	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C02	modality	not in vocabulary: scRNA
+morse2019-C03	region	not in vocabulary: ['lung']
+morse2019-C03	cell_type	not in vocabulary: ['Macrophages', 'Monocytes']
+morse2019-C03	modality	not in vocabulary: scRNA
+morse2019-C04	region	not in vocabulary: ['BAL']
+morse2019-C04	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C04	modality	not in vocabulary: scRNA
+morse2019-C05	region	not in vocabulary: ['lung']
+morse2019-C05	cell_type	not in vocabulary: ['Fibroblasts']
+morse2019-C05	modality	not in vocabulary: scRNA
+morse2019-C06	region	not in vocabulary: ['lung']
+morse2019-C06	cell_type	not in vocabulary: ['Basal']
+morse2019-C06	modality	not in vocabulary: scRNA
+morse2019-C07	region	not in vocabulary: ['lung']
+morse2019-C07	cell_type	not in vocabulary: ['Ciliated']
+morse2019-C07	modality	not in vocabulary: scRNA
+morse2019-C08	region	not in vocabulary: ['lung']
+morse2019-C08	cell_type	not in vocabulary: ['Secretory']
+morse2019-C08	modality	not in vocabulary: scRNA
+morse2019-C09	region	not in vocabulary: ['lung']
+morse2019-C09	cell_type	not in vocabulary: ['Secretory']
+morse2019-C09	modality	not in vocabulary: scRNA
+morse2019-C10	region	not in vocabulary: ['lung']
+morse2019-C10	cell_type	not in vocabulary: ['AT1', 'AT2']
+morse2019-C10	modality	not in vocabulary: scRNA
+morse2019-C11	region	not in vocabulary: ['lung']
+morse2019-C11	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C11	modality	not in vocabulary: scRNA
+morse2019-C12	region	not in vocabulary: ['lung']
+morse2019-C12	cell_type	not in vocabulary: ['Macrophages', 'Monocytes']
+morse2019-C12	modality	not in vocabulary: scRNA
+morse2019-C13	region	not in vocabulary: ['lung']
+morse2019-C13	cell_type	not in vocabulary: ['NK cells']
+morse2019-C13	modality	not in vocabulary: scRNA
+morse2019-C14	region	not in vocabulary: ['lung']
+morse2019-C14	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C14	modality	not in vocabulary: scRNA
+morse2019-C15	region	not in vocabulary: ['lung']
+morse2019-C15	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C15	modality	not in vocabulary: scRNA
+morse2019-C16	region	not in vocabulary: ['lung']
+morse2019-C16	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C16	modality	not in vocabulary: scRNA
+morse2019-C17	region	not in vocabulary: ['lung']
+morse2019-C17	cell_type	not in vocabulary: ['T cells', 'B cells', 'Plasma cells']
+morse2019-C17	modality	not in vocabulary: scRNA
+morse2019-C18	region	not in vocabulary: ['lung']
+morse2019-C18	cell_type	not in vocabulary: ['Pericytes', 'Endothelial', 'Lymphatic endothelial']
+morse2019-C18	modality	not in vocabulary: scRNA
+morse2019-C19	region	not in vocabulary: ['lung']
+morse2019-C19	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C19	modality	not in vocabulary: scRNA
+morse2019-C20	region	not in vocabulary: ['lung']
+morse2019-C20	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C20	modality	not in vocabulary: scRNA
+morse2019-C21	region	not in vocabulary: ['lung']
+morse2019-C21	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C21	modality	not in vocabulary: scRNA
+morse2019-C22	region	not in vocabulary: ['lung']
+morse2019-C22	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C22	modality	not in vocabulary: scRNA
+morse2019-C23	region	not in vocabulary: ['lung']
+morse2019-C23	cell_type	not in vocabulary: ['Fibroblasts']
+morse2019-C23	modality	not in vocabulary: scRNA
+morse2019-C24	region	not in vocabulary: ['lung']
+morse2019-C24	cell_type	not in vocabulary: ['Fibroblasts']
+morse2019-C24	modality	not in vocabulary: scRNA
+morse2019-C25	region	not in vocabulary: ['lung']
+morse2019-C25	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C25	modality	not in vocabulary: scRNA
+morse2019-C26	region	not in vocabulary: ['lung']
+morse2019-C26	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C26	modality	not in vocabulary: scRNA
+morse2019-C27	region	not in vocabulary: ['lung']
+morse2019-C27	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C27	modality	not in vocabulary: scRNA
+morse2019-C28	region	not in vocabulary: ['lung']
+morse2019-C28	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C28	modality	not in vocabulary: scRNA
+morse2019-C29	region	not in vocabulary: ['lung']
+morse2019-C29	cell_type	not in vocabulary: ['Basal']
+morse2019-C29	modality	not in vocabulary: scRNA
+morse2019-C30	region	not in vocabulary: ['lung']
+morse2019-C30	cell_type	not in vocabulary: ['Mast cells']
+morse2019-C30	modality	not in vocabulary: scRNA
+morse2019-C31	region	not in vocabulary: ['lung']
+morse2019-C31	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C31	modality	not in vocabulary: scRNA
+morse2019-C32	region	not in vocabulary: ['lung']
+morse2019-C32	cell_type	not in vocabulary: ['Macrophages', 'Fibroblasts']
+morse2019-C32	modality	not in vocabulary: scRNA
+morse2019-C33	region	not in vocabulary: ['lung']
+morse2019-C33	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C33	modality	not in vocabulary: scRNA
+morse2019-C34	region	not in vocabulary: ['lung']
+morse2019-C34	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C34	modality	not in vocabulary: scRNA
+morse2019-C35	region	not in vocabulary: ['lung']
+morse2019-C35	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C35	modality	not in vocabulary: scRNA
+morse2019-C36	region	not in vocabulary: ['lung']
+morse2019-C36	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C36	modality	not in vocabulary: imaging
+morse2019-C37	region	not in vocabulary: ['lung']
+morse2019-C37	cell_type	not in vocabulary: ['Macrophages']
+morse2019-C37	modality	not in vocabulary: imaging
+natri2024-C01	region	not in vocabulary: ['lung']
+natri2024-C01	cell_type	not in vocabulary: ['All']
+natri2024-C01	modality	not in vocabulary: scRNA
+natri2024-C02	region	not in vocabulary: ['lung']
+natri2024-C02	cell_type	not in vocabulary: ['All']
+natri2024-C02	modality	not in vocabulary: scRNA
+natri2024-C03	region	not in vocabulary: ['lung']
+natri2024-C03	cell_type	not in vocabulary: ['All']
+natri2024-C03	modality	not in vocabulary: scRNA
+natri2024-C04	region	not in vocabulary: ['lung']
+natri2024-C04	cell_type	not in vocabulary: ['All']
+natri2024-C04	modality	not in vocabulary: scRNA
+natri2024-C05	region	not in vocabulary: ['lung']
+natri2024-C05	cell_type	not in vocabulary: ['All']
+natri2024-C05	modality	not in vocabulary: scRNA
+natri2024-C06	region	not in vocabulary: ['lung']
+natri2024-C06	cell_type	not in vocabulary: ['Epithelial (other)', 'Macrophages', 'Immune (other)']
+natri2024-C06	modality	not in vocabulary: scRNA
+natri2024-C07	region	not in vocabulary: ['lung']
+natri2024-C07	cell_type	not in vocabulary: ['All']
+natri2024-C07	modality	not in vocabulary: scRNA
+natri2024-C08	region	not in vocabulary: ['lung']
+natri2024-C08	cell_type	not in vocabulary: ['All']
+natri2024-C08	modality	not in vocabulary: scRNA
+natri2024-C09	region	not in vocabulary: ['lung']
+natri2024-C09	cell_type	not in vocabulary: ['All']
+natri2024-C09	modality	not in vocabulary: scRNA
+natri2024-C10	region	not in vocabulary: ['lung']
+natri2024-C10	cell_type	not in vocabulary: ['All']
+natri2024-C10	modality	not in vocabulary: scRNA
+natri2024-C11	region	not in vocabulary: ['lung']
+natri2024-C11	cell_type	not in vocabulary: ['AT2', 'AT1', 'Transitional epithelial', 'Epithelial (other)']
+natri2024-C11	modality	not in vocabulary: scRNA
+natri2024-C12	region	not in vocabulary: ['lung']
+natri2024-C12	cell_type	not in vocabulary: ['All']
+natri2024-C12	modality	not in vocabulary: scRNA
+natri2024-C13	region	not in vocabulary: ['lung']
+natri2024-C13	cell_type	not in vocabulary: ['All']
+natri2024-C13	modality	not in vocabulary: scRNA
+natri2024-C14	region	not in vocabulary: ['lung']
+natri2024-C14	cell_type	not in vocabulary: ['All']
+natri2024-C14	modality	not in vocabulary: scRNA
+natri2024-C15	region	not in vocabulary: ['lung']
+natri2024-C15	cell_type	not in vocabulary: ['AT2', 'AT1', 'Transitional epithelial', 'Epithelial (other)']
+natri2024-C15	modality	not in vocabulary: scRNA
+natri2024-C16	region	not in vocabulary: ['lung']
+natri2024-C16	cell_type	not in vocabulary: ['All']
+natri2024-C16	modality	not in vocabulary: scRNA
+natri2024-C17	region	not in vocabulary: ['lung']
+natri2024-C17	cell_type	not in vocabulary: ['All']
+natri2024-C17	modality	not in vocabulary: scRNA
+natri2024-C18	region	not in vocabulary: ['lung']
+natri2024-C18	cell_type	not in vocabulary: ['All']
+natri2024-C18	modality	not in vocabulary: scRNA
+natri2024-C19	region	not in vocabulary: ['lung']
+natri2024-C19	cell_type	not in vocabulary: ['AT2', 'Macrophages', 'Monocytes']
+natri2024-C19	modality	not in vocabulary: scRNA
+natri2024-C20	region	not in vocabulary: ['lung']
+natri2024-C20	cell_type	not in vocabulary: ['All']
+natri2024-C20	modality	not in vocabulary: scRNA
+natri2024-C21	region	not in vocabulary: ['lung']
+natri2024-C21	cell_type	not in vocabulary: ['Secretory']
+natri2024-C21	modality	not in vocabulary: scRNA
+natri2024-C22	region	not in vocabulary: ['lung']
+natri2024-C22	cell_type	not in vocabulary: ['AT2', 'Transitional epithelial', 'AT1']
+natri2024-C22	modality	not in vocabulary: scRNA
+natri2024-C23	region	not in vocabulary: ['lung']
+natri2024-C23	cell_type	not in vocabulary: ['Ciliated']
+natri2024-C23	modality	not in vocabulary: scRNA
+natri2024-C24	region	not in vocabulary: ['lung']
+natri2024-C24	cell_type	not in vocabulary: ['Macrophages', 'Monocytes', 'Dendritic cells']
+natri2024-C24	modality	not in vocabulary: scRNA
+natri2024-C25	region	not in vocabulary: ['lung']
+natri2024-C25	cell_type	not in vocabulary: ['Monocytes', 'Macrophages', 'Immune (other)']
+natri2024-C25	modality	not in vocabulary: scRNA
+peyser2019-C01	region	not in vocabulary: ['lung']
+peyser2019-C01	cell_type	not in vocabulary: ['Fibroblasts']
+peyser2019-C01	modality	not in vocabulary: scRNA
+peyser2019-C02	region	not in vocabulary: ['lung']
+peyser2019-C02	cell_type	not in vocabulary: ['Fibroblasts']
+peyser2019-C02	modality	not in vocabulary: scRNA
+peyser2019-C03	region	not in vocabulary: ['lung']
+peyser2019-C03	cell_type	not in vocabulary: ['Fibroblasts']
+peyser2019-C03	modality	not in vocabulary: scRNA
+peyser2019-C04	region	not in vocabulary: ['lung']
+peyser2019-C04	cell_type	not in vocabulary: ['Fibroblasts']
+peyser2019-C04	modality	not in vocabulary: scRNA
+peyser2019-C05	region	not in vocabulary: ['lung']
+peyser2019-C05	cell_type	not in vocabulary: ['Myofibroblasts']
+peyser2019-C05	modality	not in vocabulary: scRNA
+peyser2019-C06	region	not in vocabulary: ['lung']
+peyser2019-C06	cell_type	not in vocabulary: ['Fibroblasts']
+peyser2019-C06	modality	not in vocabulary: scRNA
+peyser2019-C07	region	not in vocabulary: ['lung']
+peyser2019-C07	cell_type	not in vocabulary: ['All']
+peyser2019-C07	modality	not in vocabulary: scRNA
+peyser2019-C08	region	not in vocabulary: ['lung']
+peyser2019-C08	cell_type	not in vocabulary: ['Macrophages']
+peyser2019-C08	modality	not in vocabulary: scRNA
+peyser2019-C09	region	not in vocabulary: ['lung']
+peyser2019-C09	cell_type	not in vocabulary: ['Dendritic cells']
+peyser2019-C09	modality	not in vocabulary: scRNA
+peyser2019-C10	region	not in vocabulary: ['lung']
+peyser2019-C10	cell_type	not in vocabulary: ['Immune (other)']
+peyser2019-C10	modality	not in vocabulary: scRNA
+reyfman2019-C01	region	not in vocabulary: ['lung']
+reyfman2019-C01	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C01	modality	not in vocabulary: scRNA
+reyfman2019-C02	region	not in vocabulary: ['lung']
+reyfman2019-C02	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C02	modality	not in vocabulary: scRNA
+reyfman2019-C03	region	not in vocabulary: ['lung']
+reyfman2019-C03	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C03	modality	not in vocabulary: scRNA
+reyfman2019-C04	region	not in vocabulary: ['lung']
+reyfman2019-C04	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C04	modality	not in vocabulary: scRNA
+reyfman2019-C05	region	not in vocabulary: ['lung']
+reyfman2019-C05	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C05	modality	not in vocabulary: scRNA
+reyfman2019-C06	region	not in vocabulary: ['lung']
+reyfman2019-C06	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C06	modality	not in vocabulary: scRNA
+reyfman2019-C07	region	not in vocabulary: ['lung']
+reyfman2019-C07	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C07	modality	not in vocabulary: scRNA
+reyfman2019-C08	region	not in vocabulary: ['lung']
+reyfman2019-C08	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C08	modality	not in vocabulary: scRNA
+reyfman2019-C09	region	not in vocabulary: ['lung']
+reyfman2019-C09	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C09	modality	not in vocabulary: scRNA
+reyfman2019-C10	region	not in vocabulary: ['lung']
+reyfman2019-C10	cell_type	not in vocabulary: ['Fibroblasts']
+reyfman2019-C10	modality	not in vocabulary: scRNA
+reyfman2019-C11	region	not in vocabulary: ['lung']
+reyfman2019-C11	cell_type	not in vocabulary: ['All']
+reyfman2019-C11	modality	not in vocabulary: scRNA
+reyfman2019-C12	region	not in vocabulary: ['lung']
+reyfman2019-C12	cell_type	not in vocabulary: ['AT2', 'Macrophages']
+reyfman2019-C12	modality	not in vocabulary: scRNA
+reyfman2019-C13	region	not in vocabulary: ['lung']
+reyfman2019-C13	cell_type	not in vocabulary: ['AT2', 'Secretory']
+reyfman2019-C13	modality	not in vocabulary: scRNA
+reyfman2019-C14	region	not in vocabulary: ['lung']
+reyfman2019-C14	cell_type	not in vocabulary: ['Endothelial']
+reyfman2019-C14	modality	not in vocabulary: scRNA
+reyfman2019-C15	region	not in vocabulary: ['lung']
+reyfman2019-C15	cell_type	not in vocabulary: ['Fibroblasts']
+reyfman2019-C15	modality	not in vocabulary: scRNA
+reyfman2019-C16	region	not in vocabulary: ['lung']
+reyfman2019-C16	cell_type	not in vocabulary: ['AT1', 'AT2', 'Ciliated', 'Secretory', 'Basal']
+reyfman2019-C16	modality	not in vocabulary: scRNA
+reyfman2019-C17	region	not in vocabulary: ['lung']
+reyfman2019-C17	cell_type	not in vocabulary: ['AT2', 'Secretory', 'Epithelial (other)']
+reyfman2019-C17	modality	not in vocabulary: scRNA
+reyfman2019-C18	region	not in vocabulary: ['lung']
+reyfman2019-C18	cell_type	not in vocabulary: ['Basal']
+reyfman2019-C18	modality	not in vocabulary: scRNA
+reyfman2019-C19	region	not in vocabulary: ['lung']
+reyfman2019-C19	cell_type	not in vocabulary: ['AT2', 'Basal', 'Secretory', 'Ciliated', 'AT1']
+reyfman2019-C19	modality	not in vocabulary: scRNA
+reyfman2019-C20	region	not in vocabulary: ['lung']
+reyfman2019-C20	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C20	modality	not in vocabulary: scRNA
+reyfman2019-C21	region	not in vocabulary: ['lung']
+reyfman2019-C21	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C21	modality	not in vocabulary: scRNA
+reyfman2019-C22	region	not in vocabulary: ['lung']
+reyfman2019-C22	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C22	modality	not in vocabulary: scRNA
+reyfman2019-C23	region	not in vocabulary: ['lung']
+reyfman2019-C23	cell_type	not in vocabulary: ['AT1', 'Ciliated']
+reyfman2019-C23	modality	not in vocabulary: scRNA
+reyfman2019-C24	region	not in vocabulary: ['lung']
+reyfman2019-C24	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C24	modality	not in vocabulary: scRNA
+reyfman2019-C25	region	not in vocabulary: ['lung']
+reyfman2019-C25	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C25	modality	not in vocabulary: scRNA
+reyfman2019-C26	region	not in vocabulary: ['lung']
+reyfman2019-C26	cell_type	not in vocabulary: ['AT2']
+reyfman2019-C26	modality	not in vocabulary: scRNA
+reyfman2019-C27	region	not in vocabulary: ['lung']
+reyfman2019-C27	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C27	modality	not in vocabulary: imaging
+reyfman2019-C28	region	not in vocabulary: ['lung']
+reyfman2019-C28	cell_type	not in vocabulary: ['Macrophages']
+reyfman2019-C28	modality	not in vocabulary: imaging
+strunz2020-C01	region	not in vocabulary: ['lung']
+strunz2020-C01	cell_type	not in vocabulary: ['T cells']
+strunz2020-C01	modality	not in vocabulary: scRNA
+strunz2020-C02	region	not in vocabulary: ['lung']
+strunz2020-C02	cell_type	not in vocabulary: ['Monocytes']
+strunz2020-C02	modality	not in vocabulary: scRNA
+strunz2020-C03	region	not in vocabulary: ['lung']
+strunz2020-C03	cell_type	not in vocabulary: ['Macrophages']
+strunz2020-C03	modality	not in vocabulary: scRNA
+strunz2020-C04	region	not in vocabulary: ['lung']
+strunz2020-C04	cell_type	not in vocabulary: ['Myofibroblasts']
+strunz2020-C04	modality	not in vocabulary: scRNA
+strunz2020-C05	region	not in vocabulary: ['lung']
+strunz2020-C05	cell_type	not in vocabulary: ['Macrophages']
+strunz2020-C05	modality	not in vocabulary: scRNA
+strunz2020-C06	region	not in vocabulary: ['lung']
+strunz2020-C06	cell_type	not in vocabulary: ['All']
+strunz2020-C06	modality	not in vocabulary: scRNA
+strunz2020-C07	region	not in vocabulary: ['lung']
+strunz2020-C07	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C07	modality	not in vocabulary: scRNA
+strunz2020-C08	region	not in vocabulary: ['lung']
+strunz2020-C08	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C08	modality	not in vocabulary: scRNA
+strunz2020-C09	region	not in vocabulary: ['lung']
+strunz2020-C09	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C09	modality	not in vocabulary: scRNA
+strunz2020-C10	region	not in vocabulary: ['lung']
+strunz2020-C10	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C10	modality	not in vocabulary: scRNA
+strunz2020-C11	region	not in vocabulary: ['lung']
+strunz2020-C11	cell_type	not in vocabulary: ['AT2']
+strunz2020-C11	modality	not in vocabulary: scRNA
+strunz2020-C12	region	not in vocabulary: ['lung']
+strunz2020-C12	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'AT1']
+strunz2020-C12	modality	not in vocabulary: scRNA
+strunz2020-C13	region	not in vocabulary: ['lung']
+strunz2020-C13	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C13	modality	not in vocabulary: scRNA
+strunz2020-C14	region	not in vocabulary: ['lung']
+strunz2020-C14	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C14	modality	not in vocabulary: scRNA
+strunz2020-C15	region	not in vocabulary: ['lung']
+strunz2020-C15	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C15	modality	not in vocabulary: scRNA
+strunz2020-C16	region	not in vocabulary: ['lung']
+strunz2020-C16	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C16	modality	not in vocabulary: scRNA
+strunz2020-C17	region	not in vocabulary: ['lung']
+strunz2020-C17	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C17	modality	not in vocabulary: scRNA
+strunz2020-C18	region	not in vocabulary: ['lung']
+strunz2020-C18	cell_type	not in vocabulary: ['Transitional epithelial', 'Fibroblasts', 'Macrophages', 'Endothelial']
+strunz2020-C18	modality	not in vocabulary: scRNA
+strunz2020-C19	region	not in vocabulary: ['lung']
+strunz2020-C19	cell_type	not in vocabulary: ['Transitional epithelial', 'AT1', 'Endothelial']
+strunz2020-C19	modality	not in vocabulary: scRNA
+strunz2020-C20	region	not in vocabulary: ['lung']
+strunz2020-C20	cell_type	not in vocabulary: ['Secretory']
+strunz2020-C20	modality	not in vocabulary: scRNA
+strunz2020-C21	region	not in vocabulary: ['lung']
+strunz2020-C21	cell_type	not in vocabulary: ['Secretory']
+strunz2020-C21	modality	not in vocabulary: scRNA
+strunz2020-C22	region	not in vocabulary: ['lung']
+strunz2020-C22	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'Secretory']
+strunz2020-C22	modality	not in vocabulary: scRNA
+strunz2020-C23	region	not in vocabulary: ['lung']
+strunz2020-C23	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C23	modality	not in vocabulary: scRNA
+strunz2020-C24	region	not in vocabulary: ['lung']
+strunz2020-C24	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'Secretory']
+strunz2020-C24	modality	not in vocabulary: scRNA
+strunz2020-C25	region	not in vocabulary: ['lung']
+strunz2020-C25	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'Secretory']
+strunz2020-C25	modality	not in vocabulary: scRNA
+strunz2020-C26	region	not in vocabulary: ['lung']
+strunz2020-C26	cell_type	not in vocabulary: ['Transitional epithelial', 'AT1']
+strunz2020-C26	modality	not in vocabulary: scRNA
+strunz2020-C27	region	not in vocabulary: ['lung']
+strunz2020-C27	cell_type	not in vocabulary: ['AT1']
+strunz2020-C27	modality	not in vocabulary: scRNA
+strunz2020-C28	region	not in vocabulary: ['lung']
+strunz2020-C28	cell_type	not in vocabulary: ['AT2']
+strunz2020-C28	modality	not in vocabulary: scRNA
+strunz2020-C29	region	not in vocabulary: ['lung']
+strunz2020-C29	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C29	modality	not in vocabulary: scRNA
+strunz2020-C30	region	not in vocabulary: ['lung']
+strunz2020-C30	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C30	modality	not in vocabulary: scRNA
+strunz2020-C31	region	not in vocabulary: ['lung']
+strunz2020-C31	cell_type	not in vocabulary: ['Basal', 'Secretory', 'Ciliated']
+strunz2020-C31	modality	not in vocabulary: scRNA
+strunz2020-C32	region	not in vocabulary: ['lung']
+strunz2020-C32	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C32	modality	not in vocabulary: scRNA
+strunz2020-C33	region	not in vocabulary: ['lung']
+strunz2020-C33	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C33	modality	not in vocabulary: scRNA
+strunz2020-C34	region	not in vocabulary: ['lung']
+strunz2020-C34	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C34	modality	not in vocabulary: imaging
+strunz2020-C35	region	not in vocabulary: ['lung']
+strunz2020-C35	cell_type	not in vocabulary: ['Transitional epithelial']
+strunz2020-C35	modality	not in vocabulary: imaging
+strunz2020-C36	region	not in vocabulary: ['lung']
+strunz2020-C36	cell_type	not in vocabulary: ['Macrophages', 'Fibroblasts', 'AT1', 'AT2']
+strunz2020-C36	modality	not in vocabulary: scRNA
+truchi2025-C01	region	not in vocabulary: ['lung']
+truchi2025-C01	cell_type	not in vocabulary: ['All']
+truchi2025-C01	modality	not in vocabulary: imaging
+truchi2025-C02	region	not in vocabulary: ['lung']
+truchi2025-C02	cell_type	not in vocabulary: ['All']
+truchi2025-C02	modality	not in vocabulary: spatial-Visium
+truchi2025-C03	region	not in vocabulary: ['lung']
+truchi2025-C03	cell_type	not in vocabulary: ['Plasma cells']
+truchi2025-C03	modality	not in vocabulary: spatial-Visium
+truchi2025-C04	region	not in vocabulary: ['lung']
+truchi2025-C04	cell_type	not in vocabulary: ['All']
+truchi2025-C04	modality	not in vocabulary: spatial-Visium
+truchi2025-C05	region	not in vocabulary: ['lung']
+truchi2025-C05	cell_type	not in vocabulary: ['Macrophages']
+truchi2025-C05	modality	not in vocabulary: scRNA
+truchi2025-C06	region	not in vocabulary: ['lung']
+truchi2025-C06	cell_type	not in vocabulary: ['Macrophages']
+truchi2025-C06	modality	not in vocabulary: scRNA
+truchi2025-C07	region	not in vocabulary: ['lung']
+truchi2025-C07	cell_type	not in vocabulary: ['Macrophages']
+truchi2025-C07	modality	not in vocabulary: scRNA
+truchi2025-C08	region	not in vocabulary: ['lung']
+truchi2025-C08	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C08	modality	not in vocabulary: scRNA
+truchi2025-C09	region	not in vocabulary: ['lung']
+truchi2025-C09	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C09	modality	not in vocabulary: scRNA
+truchi2025-C10	region	not in vocabulary: ['lung']
+truchi2025-C10	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C10	modality	not in vocabulary: scRNA
+truchi2025-C11	region	not in vocabulary: ['lung']
+truchi2025-C11	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C11	modality	not in vocabulary: scRNA
+truchi2025-C12	region	not in vocabulary: ['lung']
+truchi2025-C12	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C12	modality	not in vocabulary: scRNA
+truchi2025-C13	region	not in vocabulary: ['lung']
+truchi2025-C13	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C13	modality	not in vocabulary: scRNA
+truchi2025-C14	region	not in vocabulary: ['lung']
+truchi2025-C14	cell_type	not in vocabulary: ['Macrophages']
+truchi2025-C14	modality	not in vocabulary: scRNA
+truchi2025-C15	region	not in vocabulary: ['lung']
+truchi2025-C15	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C15	modality	not in vocabulary: scRNA
+truchi2025-C16	region	not in vocabulary: ['lung']
+truchi2025-C16	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C16	modality	not in vocabulary: scRNA
+truchi2025-C17	region	not in vocabulary: ['lung']
+truchi2025-C17	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C17	modality	not in vocabulary: scRNA
+truchi2025-C18	region	not in vocabulary: ['lung']
+truchi2025-C18	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C18	modality	not in vocabulary: scRNA
+truchi2025-C19	region	not in vocabulary: ['lung']
+truchi2025-C19	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C19	modality	not in vocabulary: scRNA
+truchi2025-C20	region	not in vocabulary: ['lung']
+truchi2025-C20	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C20	modality	not in vocabulary: scRNA
+truchi2025-C21	region	not in vocabulary: ['lung']
+truchi2025-C21	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C21	modality	not in vocabulary: scRNA
+truchi2025-C22	region	not in vocabulary: ['lung']
+truchi2025-C22	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C22	modality	not in vocabulary: scRNA
+truchi2025-C23	region	not in vocabulary: ['lung']
+truchi2025-C23	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C23	modality	not in vocabulary: scRNA
+truchi2025-C24	region	not in vocabulary: ['lung']
+truchi2025-C24	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C24	modality	not in vocabulary: scRNA
+truchi2025-C25	region	not in vocabulary: ['lung']
+truchi2025-C25	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C25	modality	not in vocabulary: scRNA
+truchi2025-C26	region	not in vocabulary: ['lung']
+truchi2025-C26	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C26	modality	not in vocabulary: scRNA
+truchi2025-C27	region	not in vocabulary: ['lung']
+truchi2025-C27	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C27	modality	not in vocabulary: scRNA
+truchi2025-C28	region	not in vocabulary: ['lung']
+truchi2025-C28	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C28	modality	not in vocabulary: scRNA
+truchi2025-C29	region	not in vocabulary: ['lung']
+truchi2025-C29	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C29	modality	not in vocabulary: scRNA
+truchi2025-C30	region	not in vocabulary: ['lung']
+truchi2025-C30	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C30	modality	not in vocabulary: imaging
+truchi2025-C31	region	not in vocabulary: ['lung']
+truchi2025-C31	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C31	modality	not in vocabulary: scRNA
+truchi2025-C32	region	not in vocabulary: ['lung']
+truchi2025-C32	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C32	modality	not in vocabulary: scRNA
+truchi2025-C33	region	not in vocabulary: ['lung']
+truchi2025-C33	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C33	modality	not in vocabulary: scRNA
+truchi2025-C34	region	not in vocabulary: ['lung']
+truchi2025-C34	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C34	modality	not in vocabulary: scRNA
+truchi2025-C35	region	not in vocabulary: ['lung']
+truchi2025-C35	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C35	modality	not in vocabulary: scRNA
+truchi2025-C36	region	not in vocabulary: ['lung']
+truchi2025-C36	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C36	modality	not in vocabulary: scRNA
+truchi2025-C37	region	not in vocabulary: ['lung']
+truchi2025-C37	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C37	modality	not in vocabulary: scRNA
+truchi2025-C38	region	not in vocabulary: ['lung']
+truchi2025-C38	cell_type	not in vocabulary: ['Endothelial']
+truchi2025-C38	modality	not in vocabulary: imaging
+tsukui2020-C01	region	not in vocabulary: ['lung']
+tsukui2020-C01	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C01	modality	not in vocabulary: scRNA
+tsukui2020-C02	region	not in vocabulary: ['lung']
+tsukui2020-C02	cell_type	not in vocabulary: ['Smooth muscle', 'Pericytes']
+tsukui2020-C02	modality	not in vocabulary: scRNA
+tsukui2020-C03	region	not in vocabulary: ['lung']
+tsukui2020-C03	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C03	modality	not in vocabulary: scRNA
+tsukui2020-C04	region	not in vocabulary: ['lung']
+tsukui2020-C04	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C04	modality	not in vocabulary: scRNA
+tsukui2020-C05	region	not in vocabulary: ['lung']
+tsukui2020-C05	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C05	modality	not in vocabulary: scRNA
+tsukui2020-C06	region	not in vocabulary: ['lung']
+tsukui2020-C06	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C06	modality	not in vocabulary: scRNA
+tsukui2020-C07	region	not in vocabulary: ['lung']
+tsukui2020-C07	cell_type	not in vocabulary: ['Macrophages']
+tsukui2020-C07	modality	not in vocabulary: scRNA
+tsukui2020-C08	region	not in vocabulary: ['lung']
+tsukui2020-C08	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C08	modality	not in vocabulary: imaging
+tsukui2020-C09	region	not in vocabulary: ['lung']
+tsukui2020-C09	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C09	modality	not in vocabulary: scRNA
+tsukui2020-C10	region	not in vocabulary: ['lung']
+tsukui2020-C10	cell_type	not in vocabulary: ['Fibroblasts', 'Smooth muscle', 'Pericytes']
+tsukui2020-C10	modality	not in vocabulary: scRNA
+tsukui2020-C11	region	not in vocabulary: ['lung']
+tsukui2020-C11	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C11	modality	not in vocabulary: scRNA
+tsukui2020-C12	region	not in vocabulary: ['lung']
+tsukui2020-C12	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C12	modality	not in vocabulary: scRNA
+tsukui2020-C13	region	not in vocabulary: ['lung']
+tsukui2020-C13	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C13	modality	not in vocabulary: scRNA
+tsukui2020-C14	region	not in vocabulary: ['lung']
+tsukui2020-C14	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C14	modality	not in vocabulary: scRNA
+tsukui2020-C15	region	not in vocabulary: ['lung']
+tsukui2020-C15	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C15	modality	not in vocabulary: scRNA
+tsukui2020-C16	region	not in vocabulary: ['lung']
+tsukui2020-C16	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C16	modality	not in vocabulary: scRNA
+tsukui2020-C17	region	not in vocabulary: ['lung']
+tsukui2020-C17	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C17	modality	not in vocabulary: scRNA
+tsukui2020-C18	region	not in vocabulary: ['lung']
+tsukui2020-C18	cell_type	not in vocabulary: ['Fibroblasts', 'Smooth muscle', 'Pericytes']
+tsukui2020-C18	modality	not in vocabulary: scRNA
+tsukui2020-C19	region	not in vocabulary: ['lung']
+tsukui2020-C19	cell_type	not in vocabulary: ['Pericytes']
+tsukui2020-C19	modality	not in vocabulary: scRNA
+tsukui2020-C20	region	not in vocabulary: ['lung']
+tsukui2020-C20	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C20	modality	not in vocabulary: scRNA
+tsukui2020-C21	region	not in vocabulary: ['lung']
+tsukui2020-C21	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C21	modality	not in vocabulary: scRNA
+tsukui2020-C22	region	not in vocabulary: ['lung']
+tsukui2020-C22	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C22	modality	not in vocabulary: scRNA
+tsukui2020-C23	region	not in vocabulary: ['lung']
+tsukui2020-C23	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C23	modality	not in vocabulary: scRNA
+tsukui2020-C24	region	not in vocabulary: ['lung']
+tsukui2020-C24	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C24	modality	not in vocabulary: imaging
+tsukui2020-C25	region	not in vocabulary: ['lung']
+tsukui2020-C25	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C25	modality	not in vocabulary: scRNA
+tsukui2020-C26	region	not in vocabulary: ['lung']
+tsukui2020-C26	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C26	modality	not in vocabulary: imaging
+tsukui2020-C27	region	not in vocabulary: ['lung']
+tsukui2020-C27	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C27	modality	not in vocabulary: imaging
+tsukui2020-C28	region	not in vocabulary: ['lung']
+tsukui2020-C28	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C28	modality	not in vocabulary: scRNA
+tsukui2020-C29	region	not in vocabulary: ['lung']
+tsukui2020-C29	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C29	modality	not in vocabulary: imaging
+tsukui2020-C30	region	not in vocabulary: ['lung']
+tsukui2020-C30	cell_type	not in vocabulary: ['Fibroblasts']
+tsukui2020-C30	modality	not in vocabulary: imaging
+vannan2025-C01	region	not in vocabulary: ['lung']
+vannan2025-C01	cell_type	not in vocabulary: ['Secretory']
+vannan2025-C01	modality	not in vocabulary: spatial-Xenium
+vannan2025-C02	region	not in vocabulary: ['lung']
+vannan2025-C02	cell_type	not in vocabulary: ['Fibroblasts']
+vannan2025-C02	modality	not in vocabulary: spatial-Xenium
+vannan2025-C03	region	not in vocabulary: ['lung']
+vannan2025-C03	cell_type	not in vocabulary: ['Myofibroblasts']
+vannan2025-C03	modality	not in vocabulary: spatial-Xenium
+vannan2025-C04	region	not in vocabulary: ['lung']
+vannan2025-C04	cell_type	not in vocabulary: ['Fibroblasts', 'Transitional epithelial']
+vannan2025-C04	modality	not in vocabulary: spatial-Xenium
+vannan2025-C05	region	not in vocabulary: ['lung']
+vannan2025-C05	cell_type	not in vocabulary: ['Endothelial']
+vannan2025-C05	modality	not in vocabulary: spatial-Xenium
+vannan2025-C06	region	not in vocabulary: ['lung']
+vannan2025-C06	cell_type	not in vocabulary: ['Transitional epithelial', 'Fibroblasts']
+vannan2025-C06	modality	not in vocabulary: spatial-Xenium
+vannan2025-C07	region	not in vocabulary: ['lung']
+vannan2025-C07	cell_type	not in vocabulary: ['Transitional epithelial', 'AT2', 'AT1']
+vannan2025-C07	modality	not in vocabulary: spatial-Xenium
+vannan2025-C08	region	not in vocabulary: ['lung_less_affected', 'lung_more_affected']
+vannan2025-C08	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C08	modality	not in vocabulary: spatial-Xenium
+vannan2025-C09	region	not in vocabulary: ['lung']
+vannan2025-C09	cell_type	not in vocabulary: ['All']
+vannan2025-C09	modality	not in vocabulary: spatial-Xenium
+vannan2025-C10	region	not in vocabulary: ['lung']
+vannan2025-C10	cell_type	not in vocabulary: ['Immune (other)', 'T cells', 'B cells']
+vannan2025-C10	modality	not in vocabulary: spatial-Xenium
+vannan2025-C11	region	not in vocabulary: ['lung']
+vannan2025-C11	cell_type	not in vocabulary: ['Fibroblasts']
+vannan2025-C11	modality	not in vocabulary: spatial-Xenium
+vannan2025-C12	region	not in vocabulary: ['lung']
+vannan2025-C12	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C12	modality	not in vocabulary: spatial-Xenium
+vannan2025-C13	region	not in vocabulary: ['lung_less_affected', 'lung_more_affected']
+vannan2025-C13	cell_type	not in vocabulary: ['T cells', 'B cells', 'Immune (other)']
+vannan2025-C13	modality	not in vocabulary: spatial-Xenium
+vannan2025-C14	region	not in vocabulary: ['lung_less_affected', 'lung_more_affected', 'lung']
+vannan2025-C14	cell_type	not in vocabulary: ['All']
+vannan2025-C14	modality	not in vocabulary: spatial-Xenium
+vannan2025-C15	region	not in vocabulary: ['lung']
+vannan2025-C15	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C15	modality	not in vocabulary: spatial-Xenium
+vannan2025-C16	region	not in vocabulary: ['lung']
+vannan2025-C16	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C16	modality	not in vocabulary: spatial-Xenium
+vannan2025-C17	region	not in vocabulary: ['lung']
+vannan2025-C17	cell_type	not in vocabulary: ['Transitional epithelial', 'Fibroblasts']
+vannan2025-C17	modality	not in vocabulary: spatial-Xenium
+vannan2025-C18	region	not in vocabulary: ['lung']
+vannan2025-C18	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C18	modality	not in vocabulary: spatial-Xenium
+vannan2025-C19	region	not in vocabulary: ['lung']
+vannan2025-C19	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C19	modality	not in vocabulary: spatial-Xenium
+vannan2025-C20	region	not in vocabulary: ['lung']
+vannan2025-C20	cell_type	not in vocabulary: ['Immune (other)']
+vannan2025-C20	modality	not in vocabulary: spatial-Xenium
+vannan2025-C21	region	not in vocabulary: ['lung']
+vannan2025-C21	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C21	modality	not in vocabulary: spatial-Xenium
+vannan2025-C22	region	not in vocabulary: ['lung']
+vannan2025-C22	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C22	modality	not in vocabulary: spatial-Xenium
+vannan2025-C23	region	not in vocabulary: ['lung_less_affected', 'lung']
+vannan2025-C23	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C23	modality	not in vocabulary: spatial-Xenium
+vannan2025-C24	region	not in vocabulary: ['lung']
+vannan2025-C24	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C24	modality	not in vocabulary: spatial-Xenium
+vannan2025-C25	region	not in vocabulary: ['lung_more_affected', 'lung']
+vannan2025-C25	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C25	modality	not in vocabulary: spatial-Xenium
+vannan2025-C26	region	not in vocabulary: ['lung']
+vannan2025-C26	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C26	modality	not in vocabulary: spatial-Xenium
+vannan2025-C27	region	not in vocabulary: ['lung']
+vannan2025-C27	cell_type	not in vocabulary: ['AT1', 'Endothelial']
+vannan2025-C27	modality	not in vocabulary: spatial-Xenium
+vannan2025-C28	region	not in vocabulary: ['lung']
+vannan2025-C28	cell_type	not in vocabulary: ['AT2']
+vannan2025-C28	modality	not in vocabulary: spatial-Xenium
+vannan2025-C29	region	not in vocabulary: ['lung']
+vannan2025-C29	cell_type	not in vocabulary: ['Transitional epithelial']
+vannan2025-C29	modality	not in vocabulary: spatial-Xenium
+vannan2025-C30	region	not in vocabulary: ['lung']
+vannan2025-C30	cell_type	not in vocabulary: ['Fibroblasts']
+vannan2025-C30	modality	not in vocabulary: spatial-Xenium
+vannan2025-C31	region	not in vocabulary: ['lung']
+vannan2025-C31	cell_type	not in vocabulary: ['Macrophages']
+vannan2025-C31	modality	not in vocabulary: spatial-Xenium
+vannan2025-C32	region	not in vocabulary: ['lung']
+vannan2025-C32	cell_type	not in vocabulary: ['Epithelial (other)', 'AT2']
+vannan2025-C32	modality	not in vocabulary: spatial-Xenium
+vannan2025-C33	region	not in vocabulary: ['lung']
+vannan2025-C33	cell_type	not in vocabulary: ['Macrophages', 'Immune (other)']
+vannan2025-C33	modality	not in vocabulary: spatial-Xenium
+choi2020-C01	source_dataset	source dataset not harmonised
+choi2020-C02	source_dataset	source dataset not harmonised
+choi2020-C03	source_dataset	source dataset not harmonised
+choi2020-C04	source_dataset	source dataset not harmonised
+choi2020-C05	source_dataset	source dataset not harmonised
+choi2020-C06	source_dataset	source dataset not harmonised
+choi2020-C07	source_dataset	source dataset not harmonised
+choi2020-C08	source_dataset	source dataset not harmonised
+choi2020-C09	source_dataset	source dataset not harmonised
+choi2020-C10	source_dataset	source dataset not harmonised
+choi2020-C11	source_dataset	source dataset not harmonised
+choi2020-C12	source_dataset	source dataset not harmonised
+choi2020-C13	source_dataset	source dataset not harmonised
+choi2020-C14	source_dataset	source dataset not harmonised
+choi2020-C15	source_dataset	source dataset not harmonised
+choi2020-C16	source_dataset	source dataset not harmonised
+choi2020-C17	source_dataset	source dataset not harmonised
+choi2020-C18	source_dataset	source dataset not harmonised
+choi2020-C19	source_dataset	source dataset not harmonised
+choi2020-C20	source_dataset	source dataset not harmonised
+choi2020-C21	source_dataset	source dataset not harmonised
+choi2020-C22	source_dataset	source dataset not harmonised
+choi2020-C23	source_dataset	source dataset not harmonised
+choi2020-C24	source_dataset	source dataset not harmonised
+choi2020-C25	source_dataset	source dataset not harmonised
+choi2020-C26	source_dataset	source dataset not harmonised
+choi2020-C27	source_dataset	source dataset not harmonised
+choi2020-C28	source_dataset	source dataset not harmonised
+choi2020-C29	source_dataset	source dataset not harmonised
+choi2020-C30	source_dataset	source dataset not harmonised
+choi2020-C31	source_dataset	source dataset not harmonised
+kobayashi2020-C01	source_dataset	source dataset not harmonised
+kobayashi2020-C02	source_dataset	source dataset not harmonised
+kobayashi2020-C03	source_dataset	source dataset not harmonised
+kobayashi2020-C04	source_dataset	source dataset not harmonised
+kobayashi2020-C05	source_dataset	source dataset not harmonised
+kobayashi2020-C06	source_dataset	source dataset not harmonised
+kobayashi2020-C07	source_dataset	source dataset not harmonised
+kobayashi2020-C08	source_dataset	source dataset not harmonised
+kobayashi2020-C09	source_dataset	source dataset not harmonised
+kobayashi2020-C10	source_dataset	source dataset not harmonised
+kobayashi2020-C11	source_dataset	source dataset not harmonised
+kobayashi2020-C12	source_dataset	source dataset not harmonised
+kobayashi2020-C13	source_dataset	source dataset not harmonised
+kobayashi2020-C14	source_dataset	source dataset not harmonised
+kobayashi2020-C15	source_dataset	source dataset not harmonised
+kobayashi2020-C16	source_dataset	source dataset not harmonised
+kobayashi2020-C17	source_dataset	source dataset not harmonised
+kobayashi2020-C18	source_dataset	source dataset not harmonised
+kobayashi2020-C19	source_dataset	source dataset not harmonised
+kobayashi2020-C20	source_dataset	source dataset not harmonised
+kobayashi2020-C21	source_dataset	source dataset not harmonised
+kobayashi2020-C22	source_dataset	source dataset not harmonised
+kobayashi2020-C23	source_dataset	source dataset not harmonised
+kobayashi2020-C24	source_dataset	source dataset not harmonised
+kobayashi2020-C25	source_dataset	source dataset not harmonised
+kobayashi2020-C26	source_dataset	source dataset not harmonised
+kobayashi2020-C27	source_dataset	source dataset not harmonised
+mayr2021-C01	source_dataset	source dataset not harmonised
+mayr2021-C02	source_dataset	source dataset not harmonised
+mayr2021-C03	source_dataset	source dataset not harmonised
+mayr2021-C04	source_dataset	source dataset not harmonised
+mayr2021-C05	source_dataset	source dataset not harmonised
+mayr2021-C06	source_dataset	source dataset not harmonised
+mayr2021-C07	source_dataset	source dataset not harmonised
+mayr2021-C08	source_dataset	source dataset not harmonised
+mayr2021-C09	source_dataset	source dataset not harmonised
+mayr2021-C10	source_dataset	source dataset not harmonised
+mayr2021-C11	source_dataset	source dataset not harmonised
+mayr2021-C12	source_dataset	source dataset not harmonised
+mayr2021-C13	source_dataset	source dataset not harmonised
+mayr2021-C14	source_dataset	source dataset not harmonised
+mayr2021-C15	source_dataset	source dataset not harmonised
+mayr2021-C16	source_dataset	source dataset not harmonised
+mayr2021-C17	source_dataset	source dataset not harmonised
+mayr2021-C18	source_dataset	source dataset not harmonised
+mayr2021-C19	source_dataset	source dataset not harmonised
+mayr2021-C20	source_dataset	source dataset not harmonised
+mayr2021-C21	source_dataset	source dataset not harmonised
+mayr2021-C22	source_dataset	source dataset not harmonised
+mayr2021-C23	source_dataset	source dataset not harmonised
+mayr2021-C24	source_dataset	source dataset not harmonised
+mayr2021-C25	source_dataset	source dataset not harmonised
+mayr2021-C26	source_dataset	source dataset not harmonised
+mayr2021-C27	source_dataset	source dataset not harmonised
+mayr2021-C28	source_dataset	source dataset not harmonised
+mayr2021-C29	source_dataset	source dataset not harmonised
+mayr2021-C30	source_dataset	source dataset not harmonised
+mayr2021-C31	source_dataset	source dataset not harmonised
+mayr2021-C32	source_dataset	source dataset not harmonised
+mayr2021-C33	source_dataset	source dataset not harmonised
+mayr2021-C34	source_dataset	source dataset not harmonised
+mayr2021-C35	source_dataset	source dataset not harmonised
+mayr2021-C36	source_dataset	source dataset not harmonised
+mayr2021-C37	source_dataset	source dataset not harmonised
+mayr2021-C38	source_dataset	source dataset not harmonised
+mayr2021-C39	source_dataset	source dataset not harmonised
+mayr2021-C40	source_dataset	source dataset not harmonised
+tsukui2020-C01	source_dataset	source dataset not harmonised
+tsukui2020-C02	source_dataset	source dataset not harmonised
+tsukui2020-C03	source_dataset	source dataset not harmonised
+tsukui2020-C04	source_dataset	source dataset not harmonised
+tsukui2020-C05	source_dataset	source dataset not harmonised
+tsukui2020-C06	source_dataset	source dataset not harmonised
+tsukui2020-C07	source_dataset	source dataset not harmonised
+tsukui2020-C08	source_dataset	source dataset not harmonised
+tsukui2020-C09	source_dataset	source dataset not harmonised
+tsukui2020-C10	source_dataset	source dataset not harmonised
+tsukui2020-C11	source_dataset	source dataset not harmonised
+tsukui2020-C12	source_dataset	source dataset not harmonised
+tsukui2020-C13	source_dataset	source dataset not harmonised
+tsukui2020-C14	source_dataset	source dataset not harmonised
+tsukui2020-C15	source_dataset	source dataset not harmonised
+tsukui2020-C16	source_dataset	source dataset not harmonised
+tsukui2020-C17	source_dataset	source dataset not harmonised
+tsukui2020-C18	source_dataset	source dataset not harmonised
+tsukui2020-C19	source_dataset	source dataset not harmonised
+tsukui2020-C20	source_dataset	source dataset not harmonised
+tsukui2020-C21	source_dataset	source dataset not harmonised
+tsukui2020-C22	source_dataset	source dataset not harmonised
+tsukui2020-C23	source_dataset	source dataset not harmonised
+tsukui2020-C24	source_dataset	source dataset not harmonised
+tsukui2020-C25	source_dataset	source dataset not harmonised
+tsukui2020-C26	source_dataset	source dataset not harmonised
+tsukui2020-C27	source_dataset	source dataset not harmonised
+tsukui2020-C28	source_dataset	source dataset not harmonised
+tsukui2020-C29	source_dataset	source dataset not harmonised
+tsukui2020-C30	source_dataset	source dataset not harmonised

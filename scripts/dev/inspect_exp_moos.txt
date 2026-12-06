@@ -1,0 +1,6 @@
+srun: job 44249473 queued and waiting for resources
+srun: job 44249473 has been allocated resources
+20354_-_MEX_files.zip 172309030
+20416_-_MEX_files.zip 353854773
+20624_-_MEX_files.zip 626479612
+20634_-_MEX_files.zip 40983928

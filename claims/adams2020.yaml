@@ -1,0 +1,616 @@
+- id: adams2020-C01
+  paper: adams2020
+  statement: Basal cells make up a larger share of epithelial cells in IPF lungs than in control lungs.
+  quote: increased proportion of airway epithelial cells
+  location: Fig. 2B, data S7, S12; Results, epithelial section
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Basal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: &id001 []
+  gene_source: data S2-S6 (markers)
+  reported_stat: IPF vs control Wilcoxon FDR P < 0.05; 32 IPF vs 28 control
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors describe a shift from alveolar to airway-type epithelial cells ('bronchiolization'). Subjects with a zero proportion are excluded from the test, which biases towards conservative estimates. Controls are donor lungs (smokers and nonsmokers).
+- id: adams2020-C02
+  paper: adams2020
+  statement: Ciliated cells make up a larger share of epithelial cells in IPF lungs than in control lungs.
+  quote: increased proportion of airway epithelial cells
+  location: Fig. 2B, data S12; Results, epithelial section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Ciliated
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: IPF vs control Wilcoxon FDR P < 0.05; 32 IPF vs 28 control
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Same sentence as the basal and goblet claims; split by cell type.
+- id: adams2020-C03
+  paper: adams2020
+  statement: Goblet cells make up a larger share of epithelial cells in IPF lungs than in control lungs.
+  quote: increased proportion of airway epithelial cells
+  location: Fig. 2B, data S12; Results, epithelial section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: Goblet
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: IPF vs control Wilcoxon FDR P < 0.05; 32 IPF vs 28 control
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Goblet mapped to Secretory; club cells are a separate class in the paper and are not named in this claim.
+- id: adams2020-C04
+  paper: adams2020
+  statement: AT1 cells make up a smaller share of epithelial cells in IPF lungs than in control lungs.
+  quote: substantial decline in alveolar epithelial cells
+  location: Fig. 2A,B, data S12; Results, epithelial section
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: AT1
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: Wilcoxon FDR P < 5 x 10^-6 (AT1 and AT2); 32 IPF vs 28 control
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Also supported by deconvolution of an independent bulk IPF RNA-seq dataset (fig. S4), not a scRNA-seq readout.
+- id: adams2020-C05
+  paper: adams2020
+  statement: AT2 cells make up a smaller share of epithelial cells in IPF lungs than in control lungs.
+  quote: substantial decline in alveolar epithelial cells
+  location: Fig. 2A,B, data S12; Results, epithelial section
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: Wilcoxon FDR P < 5 x 10^-6 (AT1 and AT2); 32 IPF vs 28 control
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Same sentence as the AT1 claim; split by cell type.
+- id: adams2020-C06
+  paper: adams2020
+  statement: Nearly every epithelial cell type shows large gene expression changes in IPF compared with control or COPD lungs.
+  quote: nearly every epithelial cell type we identified exhibited profound changes in gene expression
+  location: data S8, S10; Results, epithelial section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT1; AT2; Basal; Secretory; Ciliated; Epithelial (other)
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: IPF vs control; IPF vs COPD
+  genes: *id001
+  gene_source: data S8 (IPF vs control), S10 (IPF vs COPD); IPF Cell Atlas portal
+  reported_stat: not summarised in text
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on per-subject average expression per cell type (data S8-S10); cell types with fewer than 5 subjects in a group excluded
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Subject-averaged Wilcoxon test, described by the authors as a 'crude' method; there is no covariate adjustment.
+- id: adams2020-C07
+  paper: adams2020
+  statement: Aberrant basaloid cells form a distinct IPF-enriched epithelial population that expresses basal markers TP63, KRT17, LAMB3 and LAMC2 but not KRT5 or KRT15.
+  quote: express the basal cell markers TP63, KRT17, LAMB3, and LAMC2
+  location: Fig. 2C; Results, epithelial section
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: state_existence
+  direction: exists
+  comparison: aberrant basaloid cells vs other epithelial cells
+  genes: [TP63, KRT17, LAMB3, LAMC2, KRT5, KRT15]
+  gene_source: data S2-S6 (epithelial markers), Fig. 2C heat map
+  reported_stat: 483 aberrant basaloid cells (448 IPF, 33 COPD)
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: marker genes, Wilcoxon on subject-average expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Same cells as Habermann 2020 KRT5-/KRT17+ cells, as the field rule maps both to Transitional epithelial. Negative markers (KRT5, KRT15) are part of the definition.
+- id: adams2020-C08
+  paper: adams2020
+  statement: Aberrant basaloid cells express mesenchymal and EMT markers (VIM, CDH2, FN1, COL1A1, TNC, HMGA2) and senescence-related genes (CDKN1A, CDKN2A, CCND1, CCND2, MDM2, GDF15).
+  quote: markers of epithelial-mesenchymal transition (EMT) such as VIM, CDH2, FN1
+  location: Fig. 2C right; Results, epithelial section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: state_existence
+  direction: exists
+  comparison: aberrant basaloid cells vs other epithelial cells
+  genes: [VIM, CDH2, FN1, COL1A1, TNC, HMGA2, CDKN1A, CDKN2A, CCND1, CCND2, MDM2, GDF15]
+  gene_source: Fig. 2C right annotation; data S2-S6
+  reported_stat: not given
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: marker genes, subject-averaged expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: EMT and senescence labels are interpretations of expression only. Discussion adds loss of MIR205HG.
+- id: adams2020-C09
+  paper: adams2020
+  statement: Aberrant basaloid cells have the highest expression of established IPF-related genes (MMP7, the alpha-v beta-6 integrin subunits, EPHB2) among all profiled cell types, and high SOX9 expression and predicted activity.
+  quote: the highest normalized expression levels across all profiled cell types of established IPF-related molecules
+  location: Fig. 2C; Results, epithelial section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: state_existence
+  direction: exists
+  comparison: aberrant basaloid cells vs all other cell types
+  genes: [MMP7, ITGAV, ITGB6, EPHB2, SOX9]
+  gene_source: Fig. 2C; data S2-S6
+  reported_stat: not given
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: subject-averaged expression; pySCENIC for SOX9 regulon
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors write 'aV and b6 integrin subunits'; ITGAV and ITGB6 assumed. GDF15 is added as an IPF molecule in the Discussion.
+- id: adams2020-C10
+  paper: adams2020
+  statement: Aberrant basaloid cells are more frequent in IPF than in COPD lungs (3.5% versus 1.1% of epithelial cells; 448 of 483 cells from IPF).
+  quote: representing 3.5% of all epithelial cells in IPF compared with 1.1% in COPD
+  location: Fig. 2A,B; Results, epithelial section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: composition
+  direction: up
+  comparison: IPF vs COPD
+  genes: [TP63, KRT17, LAMB3, LAMC2]
+  gene_source: Fig. 2C; data S2-S6
+  reported_stat: chi-squared P < 2.2 x 10^-16 on cell counts; 32 IPF vs 18 COPD
+  unit_of_analysis: cells (chi-squared on pooled counts)
+  method: chi-squared test on pooled cell counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Cell-level test, so the P value overstates the evidence; a donor-level test is needed. Discussion: present in nearly every IPF lung, in some COPD lungs.'
+- id: adams2020-C11
+  paper: adams2020
+  statement: Aberrant basaloid cells are not detected in control lungs.
+  quote: No aberrant basaloid cells could be detected in control lungs
+  location: Fig. 2A,B; Results, epithelial section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: composition
+  direction: enriched
+  comparison: IPF vs control
+  genes: [TP63, KRT17, LAMB3, LAMC2]
+  gene_source: Fig. 2C; data S2-S6
+  reported_stat: 0 cells in 28 control lungs
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: cell counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'A near-absence claim: direction enriched in IPF relative to control, expected share near zero in controls. Detection depends on dataset depth and on the annotation of the state.'
+- id: adams2020-C12
+  paper: adams2020
+  statement: Aberrant basaloid cells are located in the epithelial layer covering myofibroblast foci in IPF lungs.
+  quote: these cells consistently localize to the epithelial layer covering myofibroblast foci
+  location: Fig. 2D, fig. S5; Results, epithelial section
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: spatial_colocalisation
+  direction: associated_pos
+  comparison: aberrant basaloid cells vs myofibroblast foci (IPF)
+  genes: [TP63, KRT17, HMGA2, PTGS2, CDKN1A]
+  gene_source: Fig. 2D
+  reported_stat: IHC (p63, KRT17, HMGA2, COX2, p21) in IPF lungs; n not stated in text
+  unit_of_analysis: tissue sections
+  method: immunohistochemistry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Histology; could be tested only in a spatial dataset with myofibroblast foci annotation. Direction associated_pos is proximity.
+- id: adams2020-C13
+  paper: adams2020
+  statement: Aberrant basaloid cells with a similar marker profile are present in an independent IPF dataset (Reyfman 2019, 80 cells), correlating more with the authors' basaloid cells than epithelial cell types correlate within each dataset.
+  quote: We observe greater correlation in aberrant basaloid cells between datasets
+  location: Fig. 2E, fig. S6; Results, epithelial section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: state_existence
+  direction: exists
+  comparison: Reyfman 2019 IPF lungs
+  genes: [TP63, KRT17, LAMB3, LAMC2]
+  gene_source: fig. S6
+  reported_stat: 80 aberrant basaloid cells in the Reyfman 2019 data; Spearman rho 0.81 between datasets
+  unit_of_analysis: cell-type mean profiles
+  method: reannotation and Spearman correlation of cell-type profiles
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Re-analysed public data (Reyfman 2019, GSE122960).
+- id: adams2020-C14
+  paper: adams2020
+  statement: Peribronchial vascular endothelial cells (COL15A1+ pVE) make up a larger share of vascular endothelial cells in IPF than in control lungs (median 54% versus 8.9%).
+  quote: they compose a substantially higher portion of the overall VE makeup within IPF samples
+  location: Fig. 3C, data S12; Results, endothelial section
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: peribronchial VE (pVE, COL15A1+)
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: [COL15A1]
+  gene_source: Fig. 3B; data S2-S6
+  reported_stat: IPF vs control Wilcoxon FDR P = 8.06 x 10^-5; median share 54% (IPF), 8.9% (control), 7.1% (COPD)
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Share is of all VE cells per subject. Abstract: ''ectopically expanded cell population transcriptomically identical to bronchial restricted vascular endothelial cells''.'
+- id: adams2020-C15
+  paper: adams2020
+  statement: pVE cells are a larger share of vascular endothelial cells in IPF than in COPD lungs (median 54% versus 7.1%).
+  quote: 'median percentage among all VE: 54, 8.9, and 7.1%, respectively'
+  location: Fig. 3C; Results, endothelial section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: peribronchial VE (pVE, COL15A1+)
+  claim_type: composition
+  direction: up
+  comparison: IPF vs COPD
+  genes: [COL15A1]
+  gene_source: Fig. 3B; data S2-S6
+  reported_stat: medians 54% IPF, 7.1% COPD; test for IPF vs COPD not stated in text
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: not stated in text
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Written from the 'compared to controls or COPD' statement; only the IPF vs control P value is given.
+- id: adams2020-C16
+  paper: adams2020
+  statement: COL15A1+ pVE marker genes are specific to airway vasculature and are absent from distal lung vascular endothelium in normal lung, so pVE cells in IPF are ectopic in the distal lung.
+  quote: genes specific to the pVE were not observed in distal lung VE
+  location: Fig. 3D,E, fig. S7; Results, endothelial section
+  centrality: secondary
+  modality: scRNA
+  region: airway; lung
+  cell_type: Endothelial
+  cell_state: peribronchial VE (pVE, COL15A1+)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: airway vs distal lung parenchyma (independent dataset)
+  genes: [COL15A1, PECAM1]
+  gene_source: Fig. 3E violin plots
+  reported_stat: independent airway plus parenchyma scRNA-seq dataset (ref. 20) and Human Protein Atlas IHC
+  unit_of_analysis: cells
+  method: violin plots of pVE-specific genes in reanalysed data
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Re-analysed public data. Needs a dataset with both airway and distal lung samples; region is stated as airway vs lung.
+- id: adams2020-C17
+  paper: adams2020
+  statement: Fibroblasts (CD34, FBN1, FBLN2, VIT) and myofibroblasts (MYLK, NEBL, MYO10, MYO1D, RYR2, ITGA8) are two distinct stromal populations in both IPF and control lungs.
+  quote: fibroblasts, characterized by expression of CD34, FBN1, FBLN2, and VIT
+  location: Fig. 4A; Results, fibroblast section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Myofibroblasts
+  cell_state: fibroblast; myofibroblast
+  claim_type: state_existence
+  direction: exists
+  comparison: fibroblasts vs myofibroblasts
+  genes: [CD34, FBN1, FBLN2, VIT, MYLK, NEBL, MYO10, MYO1D, RYR2, ITGA8]
+  gene_source: Fig. 4A; data S2-S6
+  reported_stat: 6,166 fibroblasts and myofibroblasts
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: curated markers, subject-averaged expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Myofibroblast here follows the authors' definition (MYLK+/ITGA8+, ACTA2-negative in controls). Smooth muscle cells and pericytes are removed first.
+- id: adams2020-C18
+  paper: adams2020
+  statement: IPF myofibroblasts are enriched for fibrillar collagens and ACTA2 compared with control myofibroblasts.
+  quote: the IPF lung contains a myofibroblast phenotype enriched with fibrillar collagens, and ACTA2
+  location: Fig. 4B-D; Results, fibroblast section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control
+  genes: [ACTA2, COL1A1, COL1A2, COL3A1]
+  gene_source: Fig. 4D heat map; data S8
+  reported_stat: not given for individual genes
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on per-subject average expression per cell type (data S8-S10); cell types with fewer than 5 subjects in a group excluded
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Collagen genes beyond ACTA2 are not named in the text; the list here (COL1A1, COL1A2, COL3A1) is the usual fibrillar set, to be confirmed against Fig. 4D / data S8.
+- id: adams2020-C19
+  paper: adams2020
+  statement: IPF fibroblasts show increased HAS1, HAS2, FBN1 and CXCL14 compared with control fibroblasts.
+  quote: a fibroblast phenotype that exhibits increased expression of HAS1, HAS2, FBN1
+  location: Fig. 4B-E; Results, fibroblast section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: invasive fibroblasts
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control
+  genes: [HAS1, HAS2, FBN1, CXCL14]
+  gene_source: Fig. 4E heat map; data S8
+  reported_stat: not given for individual genes
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on per-subject average expression per cell type (data S8-S10); cell types with fewer than 5 subjects in a group excluded
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The Discussion calls this the invasive fibroblast archetype. Marginal at the cell-type level (see the fibroblast enrichment claim).
+- id: adams2020-C20
+  paper: adams2020
+  statement: IPF-derived myofibroblasts are enriched at the far end of the myofibroblast diffusion pseudo-time axis, an IPF myofibroblast archetype continuous with control myofibroblasts.
+  quote: Cross-subject IPF enrichment analysis of these archetypes demonstrates a high level of significance in myofibroblasts
+  location: Fig. 4C,D; Results, fibroblast section
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: IPF myofibroblast archetype
+  claim_type: trajectory
+  direction: enriched
+  comparison: along the authors' myofibroblast diffusion pseudo-time (IPF vs control)
+  genes: [ACTA2, MYLK, NEBL]
+  gene_source: Fig. 4D
+  reported_stat: Wilcoxon rank-sum P = 9.45 x 10^-9; linear mixed model P < 1 x 10^-4
+  unit_of_analysis: subjects (mixed model) and cells (Wilcoxon)
+  method: Wilcoxon rank-sum; linear mixed model across subjects
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: 'Discussion: ACTA2+ myofibroblasts are one pole of a continuum, not a discrete cell type.'
+- id: adams2020-C21
+  paper: adams2020
+  statement: IPF fibroblasts are only marginally enriched at the far end of the fibroblast pseudo-time axis (invasive fibroblast archetype).
+  quote: only a marginal level of significance among fibroblasts
+  location: Fig. 4C,E; Results, fibroblast section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: invasive fibroblasts
+  claim_type: trajectory
+  direction: enriched
+  comparison: along the authors' fibroblast diffusion pseudo-time (IPF vs control)
+  genes: [HAS1, HAS2, FBN1, CXCL14]
+  gene_source: Fig. 4E
+  reported_stat: Wilcoxon rank-sum P = 0.0153; linear mixed model P = 0.0645
+  unit_of_analysis: subjects (mixed model) and cells (Wilcoxon)
+  method: Wilcoxon rank-sum; linear mixed model across subjects
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Weak by the authors' own subject-level model (P = 0.0645); treat a null in a replication as consistent.
+- id: adams2020-C22
+  paper: adams2020
+  statement: Fibroblast and myofibroblast populations are only weakly connected in phenotype space (PAGA edge confidence below 0.2), so IPF myofibroblasts do not arise from fibroblasts in these data.
+  quote: the likelihood of connective structures in phenotype space between fibroblast and myofibroblast is relatively weak
+  location: Fig. 4B; Results, fibroblast section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Myofibroblasts
+  cell_state: ''
+  claim_type: trajectory
+  direction: NA
+  comparison: fibroblast vs myofibroblast connectivity (PAGA)
+  genes: *id001
+  gene_source: Fig. 4B
+  reported_stat: edge confidence < 0.2 between, 0.3-0.6 within populations
+  unit_of_analysis: cells
+  method: PAGA
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: A no-connectivity claim; Discussion says no evidence was seen that resident or activated fibroblasts are the source of IPF myofibroblasts.
+- id: adams2020-C23
+  paper: adams2020
+  statement: Langerhans-type dendritic cells are more frequent in IPF than in control lungs (2.3-fold), but the difference does not reach significance after multiple-comparison adjustment.
+  quote: do not reach significance at the multicomparison adjusted P value threshold
+  location: Fig. 5B, data S12; Results, immune section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Dendritic cells
+  cell_state: Langerhans dendritic cells
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: 2.3-fold change; Wilcoxon FDR P = 0.078
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Non-significant by the authors' threshold; the authors report it as a trend. Rate with that in mind.
+- id: adams2020-C24
+  paper: adams2020
+  statement: Regulatory T cells are more frequent in IPF than in control lungs (1.9-fold), but the difference does not reach significance after multiple-comparison adjustment.
+  quote: do not reach significance at the multicomparison adjusted P value threshold
+  location: Fig. 5B, data S12; Results, immune section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: T cells
+  cell_state: regulatory T cells
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: data S2-S6
+  reported_stat: 1.9-fold change; Wilcoxon FDR P = 0.054
+  unit_of_analysis: subjects (per-subject proportions or averages)
+  method: Wilcoxon rank sum on nonzero per-subject proportions, FDR-adjusted (data S12)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Non-significant by the authors' threshold; reported as a trend.
+- id: adams2020-C25
+  paper: adams2020
+  statement: A profibrotic, IPF-specific macrophage archetype dominates the IPF immune landscape and is enriched in IPF compared with control lungs.
+  quote: A profibrotic macrophage archetype overshadows the IPF lung immune landscape
+  location: Fig. 5C-E; Results, immune section heading
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: profibrotic IPF macrophage archetype
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF vs control
+  genes: [SPP1, LPL, LIPA, SPARC, CTSK, MMP9]
+  gene_source: Fig. 5D,E
+  reported_stat: 124,470 classical monocytes and monocyte-derived macrophages
+  unit_of_analysis: cells (archetype position) with subject labels
+  method: diffusion pseudo-time archetype analysis (ternary)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Abstract: ''we confirm previous findings of profibrotic macrophage populations''. Enrichment is read off DPT-distance maps; no subject-level test is reported. Two single-subject-enriched archetypes were removed.'
+- id: adams2020-C26
+  paper: adams2020
+  statement: Along the profibrotic macrophage archetype, SPP1, LPL and LIPA rise early, ECM-remodelling genes (SPARC, GPC4, PALLD, CTSK, MMP9) later, and CSF1 at the terminus.
+  quote: SPP1 and cholesterol esterases lipoprotein lipase and LIPA expression steadily increasing in expression relatively early
+  location: Fig. 5D,E; Results, immune section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Monocytes
+  cell_state: profibrotic IPF macrophage archetype
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' monocyte-to-profibrotic-macrophage DPT trajectory (increasing distance)
+  genes: [SPP1, LPL, LIPA, SPARC, GPC4, PALLD, CTSK, MMP9, CSF1]
+  gene_source: Fig. 5D,E
+  reported_stat: not given
+  unit_of_analysis: cells
+  method: diffusion pseudo-time ordering
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Authors cite a previous report for this gradual shift. The CSF1 autocrine loop is speculation and not a claim.
+- id: adams2020-C27
+  paper: adams2020
+  statement: The IPF gene regulatory network is denser and more modular than the control network, with epithelial communities isolated from the rest and the densest community driven by aberrant basaloid cells.
+  quote: the major epithelial-associated communities remain largely isolated from the rest of the network
+  location: Fig. 6A-C; Results, GRN section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: IPF GRN vs control GRN
+  genes: *id001
+  gene_source: Fig. 6B,C
+  reported_stat: bigSCale network topology, top 99.3% correlation edges
+  unit_of_analysis: cells pooled by disease
+  method: bigSCale GRN inference; PageRank
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Network topology of pooled cells; there is no donor-level re-test. Network depends on cell numbers per cell type.
+- id: adams2020-C28
+  paper: adams2020
+  statement: The top 300 genes by differential PageRank centrality in the IPF versus control network are enriched for cellular ageing, senescence, response to TGFB1, epithelial tube formation and smooth muscle differentiation.
+  quote: cellular aging, senescence, response to TGFB1, epithelial tube formation, and smooth muscle cell differentiation
+  location: Fig. 6D,E; Results, GRN section
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: IPF vs control
+  genes: *id001
+  gene_source: Fig. 6D,E (top 300 influencer genes; gene list not located in text)
+  reported_stat: GO enrichment of 300 genes against all network nodes
+  unit_of_analysis: cells pooled by disease
+  method: GO gene set enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: The gene set is derived from IPF vs control network differences, so testing expression shift of the same set in the same contrast is circular; use in other datasets only. Member genes must be obtained from the supplement.

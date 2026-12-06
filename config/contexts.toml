@@ -1,0 +1,64 @@
+# Claim contexts and the store's contrast vocabulary for the lung fibrosis field (oktopy.contexts, oktopy.build_store).
+# A claim's comparison text (lower case) is matched against `rules` in order; the first match gives its contrast code
+# (claims/contrast_overrides.tsv takes precedence). Written 2026-12-03 from the comparison phrases of the 14 papers.
+
+# Lung phrasings added: 'similar', 'no increase'
+null_pattern = 'not significantly|no significant|not changed|unchanged|no difference|not (?:reduced|increased|altered|different|depleted|enriched)|comparable|did not differ|does not differ|no change|do not differ|do(?:es)? not change|no selective|\bno\b[^.;]{0,80}\b(?:changes|differs)\b|\bsimilar (?:in|between|across)\b|no increase'
+
+rules = [
+    # experiments no expression dataset of the project reproduces
+    ["organoid|in vitro|culture|plating|lineage|ablation|fl/fl|knockout|overexpression|transfer|nutlin|inhibitor|digoxin|il-1b-treated|conditioned medium|eqtl|gwas|egene|esnp|proteom|balf protein|plasma|singler|annotation|bulk|rnascope|staining|surface-marker|ctgf-gfp|precision-cut|neonatal|lps-injured|lung adenocarcinoma|mashr|sorted macrophages|atac", "not_available"],
+    ["nintedanib", "nintedanib_vs_bleo"],
+    ["aged vs young bleomycin", "aged_vs_young_bleo"],
+    ["aged vs young pbs", "aged_vs_young_control"],
+    # continuous measures the datasets lack
+    ["percent pathology|ashcroft|ipf stage|dlco|lung function|fvc|upper lobe|less affected|more affected|non-fibrotic region|fibroblastic foci|early \\(asymptomatic", "not_available"],
+    # mouse time courses -> the day after injury as a continuous stage
+    ["along the bleomycin time course|bleomycin time course|bleomycin time points|along the time course|along rna-velocity latent time|day 28 vs day 14|week 4 vs week 2", "injury_day"],
+    # trajectories and within-sample comparisons
+    ["pseudotime|pseudo-time|trajector|velocity|slingshot|monocle|\\bdpt\\b|paga", "within"],
+    # mouse bleomycin phases
+    ["bleomycin[^;]*day (?:3|5|6|7)\\b(?! and day 14)|days 3-14", "bleo_early_vs_control"],
+    ["bleomycin[^;]*day (?:3[6-9]|[4-9]\\d)\\b", "bleo_late_vs_control"],
+    ["bleomycin", "bleo_fibrotic_vs_control"],
+    # human
+    ["ipf vs other fibrosis", "IPF_vs_ILDother"],
+    ["^ipf vs copd", "IPF_vs_COPD"],
+    ["^ipf[^;]*vs (?:healthy |normal |control|donor)|^ipf lower lobe vs control|^ipf \\(upper and lower lobe\\) vs control", "IPF_vs_control"],
+    ["^pf vs|fibrotic lung vs donor|^ild vs control|ild vs unaffected|^pf vs unaffected|fibrotic \\(ipf and scleroderma\\) vs normal|^ipf and scleroderma vs normal|lung fibrosis[^;]* vs healthy|^ild or ards vs control|fibrotic vs donor", "ILD_vs_control"],
+    ["within|vs other|vs all other|marker|cluster|subcluster|subset|neighbo|niche|vs basal|\\bc1\\b|datps? vs|krt8\\+ adi vs|pats|krt5-/krt17\\+|vs at1|vs aec|aberrant basaloid cells vs|secretory subtypes|pairwise|vs fibroblasts|fibroblasts vs|vs vasculature|vs airway|across col1a1|cell-type expression|gene-gene|correlation|across individuals|reference signatures|macrophages vs|transitional at2 vs|activated|alveolar vs|scgb3a2\\+ vs|mhc-ii\\+ club|has1hi|cthrc1\\+|spp1hi|pat2 vs|normal lung|pf lung macrophages|reyfman 2019 ipf lungs|donor and fibrotic lung|ligands to|human basaloid signature|published cdc42", "within"],
+]
+
+# a claim cell type -> the cell classes tested ("All": the pseudobulk of all cells)
+[cell_class_expand]
+All = ["ALL"]
+
+# a claim region -> the harmonised dataset regions it covers. Graded fibrosis regions map to whole `lung` (indirect:
+# no dataset of the first pass keeps graded regions apart; natri2024 sums them per donor).
+[region_map]
+lung = ["lung"]
+lung_more_affected = ["lung"]
+lung_less_affected = ["lung"]
+airway = ["airway"]
+BAL = ["BAL"]
+blood = ["blood"]
+
+# contrast code -> [kind, case group, reference group] (the store's vocab_contrasts table)
+[contrast_labels]
+IPF_vs_control = ["case_control", "IPF", "control"]
+ILD_vs_control = ["case_control", "fibrotic ILD (IPF and other)", "control"]
+ILDother_vs_control = ["case_control", "fibrotic ILD other than IPF", "control"]
+IPF_vs_COPD = ["case_control", "IPF", "COPD"]
+IPF_vs_ILDother = ["case_control", "IPF", "other fibrotic ILD"]
+bleo_fibrotic_vs_control = ["case_control", "bleomycin, days 10-28 (mouse)", "control (mouse)"]
+bleo_early_vs_control = ["stage", "bleomycin, days 1-9 (mouse)", "control (mouse)"]
+bleo_late_vs_control = ["stage", "bleomycin, after day 28 (mouse)", "control (mouse)"]
+nintedanib_vs_bleo = ["case_control", "bleomycin + nintedanib (mouse)", "bleomycin (mouse)"]
+aged_vs_young_bleo = ["covariate", "aged mice, bleomycin", "young mice, bleomycin"]
+aged_vs_young_control = ["covariate", "aged mice, control", "young mice, control"]
+silica_vs_control = ["case_control", "silica (mouse)", "control (mouse)"]
+I73T_vs_control = ["case_control", "Sftpc I73T induced (mouse)", "oil control (mouse)"]
+injury_day = ["continuous", "later after bleomycin", "earlier / control"]
+within = ["within", "", ""]
+not_available = ["not_available", "", ""]
+"" = ["unassigned", "", ""]

@@ -1,0 +1,945 @@
+- id: mayr2021-C01
+  paper: mayr2021
+  statement: KRT17 is upregulated in alveolar epithelial cells of ILD versus control lungs across the integrated cohorts, consistent with aberrant basaloid cells.
+  quote: The upregulated KRT17 gene (Fig 2F) in alveolar epithelial cells
+  location: Fig 2F; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT1; AT2
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - KRT17
+  gene_source: Dataset EV4a (DE per cell type)
+  reported_stat: box plots per cohort (Chicago 9 vs 8, Nashville 20 vs 10, Munich 3 vs 11); full model P in Dataset EV4a
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. "Alveolar epithelial cells" is the authors'' compartment label; mapped to AT1 and AT2, though KRT17 is a basaloid marker. Authors mark this as corroboration of Adams 2020 and Habermann 2020.'
+- id: mayr2021-C02
+  paper: mayr2021
+  statement: CDKN2A (p16) is highly expressed in alveolar epithelial cells of ILD lungs, in line with a senescence signature of aberrant basaloid cells.
+  quote: including high expression of CDKN2A (encoding for p16; Fig 2F)
+  location: Fig 2F; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT1; AT2
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - CDKN2A
+  gene_source: Dataset EV4a
+  reported_stat: box plot per cohort; P in Dataset EV4a
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. Direction is implied by "high expression" in the fibrosis-specific cells and the figure, not stated as up vs control in text.'
+- id: mayr2021-C03
+  paper: mayr2021
+  statement: DIO2 and CXCL14 are increased in fibroblasts of ILD versus control lungs.
+  quote: in fibroblasts (Fig 2G) the expression levels of DIO2
+  location: Fig 2G; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - DIO2
+  - CXCL14
+  gene_source: Dataset EV4a
+  reported_stat: box plots per cohort; P in Dataset EV4a
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. Confirmatory of Yu 2017 (DIO2), Jia 2017 and Rodriguez 2018 (CXCL14).'
+- id: mayr2021-C04
+  paper: mayr2021
+  statement: In ILD lungs the normal alveolar macrophage phenotype with high FABP4 is replaced by an ILD-associated activated alveolar macrophage state with high SPP1.
+  quote: the normal alveolar macrophage phenotype that is marked by high FABP4 expression is replaced
+  location: Fig 2H; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: activated AM (SPP1-high)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: ILD vs control
+  genes:
+  - SPP1
+  - FABP4
+  gene_source: Dataset EV4a; Dataset EV2 (signatures)
+  reported_stat: box plots per cohort; P in Dataset EV4a
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. Macrophage-level DE gives SPP1 up and FABP4 down; the "activated AM" label is the authors'' own. See separate SPP1 / FABP4 gene claims.'
+- id: mayr2021-C05
+  paper: mayr2021
+  statement: SPP1 is upregulated in macrophages of ILD versus control lungs.
+  quote: an ILD‐associated cell state that features high expression of SPP1
+  location: Fig 2H; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: activated AM
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - SPP1
+  gene_source: Dataset EV4a
+  reported_stat: box plot per cohort; P in Dataset EV4a
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. Also reported by Morse 2019.'
+- id: mayr2021-C06
+  paper: mayr2021
+  statement: FABP4 is downregulated in macrophages of ILD versus control lungs.
+  quote: the normal alveolar macrophage phenotype that is marked by high FABP4 expression is replaced
+  location: Fig 2H; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: alveolar macrophages
+  claim_type: de_gene
+  direction: down
+  comparison: ILD vs control
+  genes:
+  - FABP4
+  gene_source: Dataset EV4a
+  reported_stat: box plot per cohort (not stated numerically)
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. Direction inferred from "replaced"; the macrophage panel is Fig 2H.'
+- id: mayr2021-C07
+  paper: mayr2021
+  statement: CCL7 is expressed at higher levels in the ILD-associated activated macrophages than in control macrophages.
+  quote: These cells also express higher levels of the CCR2 ligand CCL7
+  location: Fig 2H; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: activated AM
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - CCL7
+  gene_source: Dataset EV4a
+  reported_stat: box plot per cohort
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. '
+- id: mayr2021-C08
+  paper: mayr2021
+  statement: 'Cell type frequencies distinguish ILD from control samples: a random forest on cell type proportions predicts disease status with mean 83% five-fold accuracy.'
+  quote: This model achieved a mean accuracy of 83% derived from fivefold cross‐validation
+  location: Fig 3C; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: ILD vs control
+  genes: []
+  gene_source: text
+  reported_stat: 83% mean accuracy, 5-fold CV vs permuted labels
+  unit_of_analysis: samples (61 individuals)
+  method: random forest on cell type proportions
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Multivariate classifier, not a per-cell-type test; the per-cell-type shifts it relies on are the AT1, AT2 and aberrant basaloid claims. Large cohort/protocol variance in frequencies noted by the authors (Appendix Fig S2C).'
+- id: mayr2021-C09
+  paper: mayr2021
+  statement: AT1 cells are decreased in ILD versus control lungs.
+  quote: the decrease of AT1 and AT2 cells was important for the predictions
+  location: Fig 3D; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT1
+  cell_state: ''
+  claim_type: composition
+  direction: depleted
+  comparison: ILD vs control
+  genes: []
+  gene_source: Dataset EV2 (cell type signatures)
+  reported_stat: importance score in random forest; no per-type test reported
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: random forest feature importance
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Direction from "decrease"; split from AT2. Frequencies depend on isolation protocol (authors).'
+- id: mayr2021-C10
+  paper: mayr2021
+  statement: AT2 cells are decreased in ILD versus control lungs.
+  quote: the decrease of AT1 and AT2 cells was important for the predictions
+  location: Fig 3D; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: composition
+  direction: depleted
+  comparison: ILD vs control
+  genes: []
+  gene_source: Dataset EV2 (cell type signatures)
+  reported_stat: importance score in random forest; no per-type test reported
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: random forest feature importance
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Direction from "decrease"; split from AT1.'
+- id: mayr2021-C11
+  paper: mayr2021
+  statement: Aberrant basaloid cells are the most informative cell state for separating ILD from control, i.e. a highly disease-specific state enriched in ILD.
+  quote: the top importance score in the model was achieved by the recently discovered aberrant basaloid
+  location: Fig 3D; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: composition
+  direction: enriched
+  comparison: ILD vs control
+  genes:
+  - KRT17
+  - SOX4
+  - SFN
+  - SPRR1A
+  - TNC
+  gene_source: Dataset EV2 (signatures); genes named in text are examples
+  reported_stat: top random-forest importance score
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: random forest feature importance
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Direction (enriched in ILD) is implied by "disease-specific"; marker genes of the basaloid state in the text are KRT17, SFN, SPRR1A, SOX4, TNC from Fig 8K.'
+- id: mayr2021-C12
+  paper: mayr2021
+  statement: In staged IPF lung (micro-CT/histology, GSE124685), the myofibroblast signature is already clearly upregulated in the earliest IPF stage and remains up in later stages.
+  quote: the myofibroblast signature (Fig 3F) that was clearly upregulated early in progression
+  location: Fig 3E,F; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: ''
+  claim_type: pathology_association
+  direction: up
+  comparison: IPF stage 1 vs control, and along IPF stages 1 to 3 (increasing fibrotic remodelling)
+  genes: []
+  gene_source: Dataset EV2 (cell type signatures)
+  reported_stat: KS-based signed -log10 P score; 10 IPF and 6 control samples
+  unit_of_analysis: bulk samples (patients)
+  method: signature enrichment (Kolmogorov-Smirnov) on bulk RNA-seq of McDonough 2019 stages
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: IPF histopathological stage (micro-CT alveolar surface density, collagen content) or a graded fibrosis measure
+  notes: Authors re-analysed public bulk RNA-seq (GSE124685, McDonough et al.) with their scRNA-derived signatures; there is no scRNA modality here. Region coded lung; stages are graded biopsies. The "myofibroblast" label is the authors'.
+- id: mayr2021-C13
+  paper: mayr2021
+  statement: The aberrant basaloid cell signature is already elevated in early IPF stage 1 compared with controls, and peaks together with activated fibroblast states at IPF-1.
+  quote: activated fibroblast states peaked already at the IPF‐1 stage
+  location: Fig 3E; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant basaloid cells
+  claim_type: pathology_association
+  direction: up
+  comparison: IPF stage 1 vs control, and along IPF stages 1 to 3
+  genes: []
+  gene_source: Dataset EV2 (cell type signatures)
+  reported_stat: KS-based signed -log10 P score; 10 IPF and 6 control samples
+  unit_of_analysis: bulk samples (patients)
+  method: signature enrichment on bulk RNA-seq (GSE124685)
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: IPF histopathological stage or graded fibrosis measure
+  notes: Re-analysed public bulk data. Peak at IPF-1 means early rise, not monotone increase.
+- id: mayr2021-C14
+  paper: mayr2021
+  statement: Plasma cell signatures increase gradually from IPF stage 1 to stage 3.
+  quote: such as the plasma cells, showed a gradual increase from IPF1 to IPF3
+  location: Fig 3F; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Plasma cells
+  cell_state: ''
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: along IPF stages 1 to 3 (increasing fibrotic remodelling; higher = more advanced)
+  genes: []
+  gene_source: Dataset EV2
+  reported_stat: KS-based signed -log10 P score
+  unit_of_analysis: bulk samples (patients)
+  method: signature enrichment on bulk RNA-seq (GSE124685)
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: IPF histopathological stage or graded fibrosis measure
+  notes: Re-analysed public bulk data.
+- id: mayr2021-C15
+  paper: mayr2021
+  statement: The ciliated cell signature (airway cell frequency) increases only from IPF stage 2 onwards, not at stage 1.
+  quote: the increase in ciliated cell frequency was observed only from IPF stage 2 onwards
+  location: Fig 3F; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Ciliated
+  cell_state: ''
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: along IPF stages 1 to 3 (higher = more advanced); no increase at stage 1
+  genes: []
+  gene_source: Dataset EV2
+  reported_stat: KS-based signed -log10 P score
+  unit_of_analysis: bulk samples (patients)
+  method: signature enrichment on bulk RNA-seq (GSE124685)
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: IPF histopathological stage or graded fibrosis measure
+  notes: Re-analysed public bulk data; interpreted as bronchiolisation of the distal lung. A stage-specific threshold claim; the sign along stages is positive.
+- id: mayr2021-C16
+  paper: mayr2021
+  statement: B and T lymphocyte signatures are already increased in early IPF stage 1 compared with controls.
+  quote: several immune cell types, including B and T lymphocytes, were increased already in IPF‐1
+  location: Fig 3E; Results "An integrated single-cell atlas of human lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: B cells; T cells
+  cell_state: ''
+  claim_type: pathology_association
+  direction: up
+  comparison: IPF stage 1 vs control
+  genes: []
+  gene_source: Dataset EV2
+  reported_stat: KS-based signed -log10 P score
+  unit_of_analysis: bulk samples (patients)
+  method: signature enrichment on bulk RNA-seq (GSE124685)
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: IPF histopathological stage or graded fibrosis measure
+  notes: Re-analysed public bulk data; two cell classes in one claim.
+- id: mayr2021-C17
+  paper: mayr2021
+  statement: BALF proteins that correlate with plasma LDH define a lung injury signature, similar to the BALF proteome of mouse bleomycin lung injury (including tenascin-C).
+  quote: the pLDH correlation revealed protein changes in human patient BALF proteomes that were highly similar
+  location: Appendix Fig S6F,G; Results "Human lung bronchoalveolar lavage fluid proteomes reflect changes in disease activity"
+  centrality: secondary
+  modality: imaging
+  region: BAL
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: along plasma LDH; human BALF vs mouse bleomycin BALF proteome
+  genes:
+  - TNC
+  gene_source: Dataset EV8
+  reported_stat: Pearson correlation of 1,513 BALF proteins with 33 clinical measures; 124 patients
+  unit_of_analysis: patients
+  method: Pearson correlation, 1D annotation enrichment
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: BALF mass-spectrometry proteomics; no RNA readout. Modality set to imaging as no proteomic code exists in the vocabulary.
+- id: mayr2021-C18
+  paper: mayr2021
+  statement: Proteins specific to pro-fibrogenic cell types (fibroblast subsets, pericytes, plasma cells, mesothelial cells) are higher in BALF of COP, NSIP, HP/EAA and IPF patients than in non-ILD controls.
+  quote: including fibroblast subsets, pericytes, plasma cells, and mesothelial cells were strongly increased
+  location: Fig 5A; Results "Correspondence of fluid proteins with cell state and frequency changes in the lung"
+  centrality: main
+  modality: imaging
+  region: BAL
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: COP, NSIP, HP/EAA, IPF vs non-ILD (BALF protein)
+  genes: []
+  gene_source: Dataset EV6, EV2
+  reported_stat: IPF n=16, HP/EAA n=8, COP n=11, NSIP n=10, non-ILD n=29
+  unit_of_analysis: patients
+  method: signature enrichment of BALF protein z-scores
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: BALF proteomics; not testable with RNA data. Sarcoidosis and RB-ILD are similar to non-ILD controls for this signature.
+- id: mayr2021-C19
+  paper: mayr2021
+  statement: Myofibroblast-specific proteins in BALF tend to be negatively correlated with lung function (DLCO).
+  quote: myofibroblast‐specific proteins quantified in patient BALF tended to be negatively correlated with lung function (DLCO)
+  location: Fig 5C; Results "Correspondence of fluid proteins with cell state and frequency changes in the lung"
+  centrality: secondary
+  modality: imaging
+  region: BAL
+  cell_type: Myofibroblasts
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_neg
+  comparison: along DLCO (higher DLCO = better lung function)
+  genes: []
+  gene_source: Dataset EV6, EV2
+  reported_stat: ECDF of Pearson correlations vs background; 124 patients
+  unit_of_analysis: patients
+  method: Pearson correlation, signature enrichment
+  testable_with: not_testable
+  test_template: not_testable
+  requires: BALF proteomics
+  notes: BALF proteomics. The authors say "tended to".
+- id: mayr2021-C20
+  paper: mayr2021
+  statement: Across cell types, the greatest correspondence between BALF protein associations with meta lung function and cell-type RNA changes in ILD occurs in club and basal cells and the alveolar epithelium.
+  quote: the greatest correspondence between protein signatures associated with meta lung function and expression changes
+  location: Fig 5E; Results "Correspondence of fluid proteins with cell state and frequency changes in the lung"
+  centrality: secondary
+  modality: imaging
+  region: BAL; lung
+  cell_type: Secretory; Basal; AT1; AT2
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: BALF protein association with meta lung function vs ILD RNA t-values per cell type
+  genes: []
+  gene_source: Dataset EV9, EV4a
+  reported_stat: correlation of t-values across 1,513 proteins
+  unit_of_analysis: proteins
+  method: correlation of regression t-values
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Cross-modal (proteome vs RNA) analysis; needs BALF proteomics. "Club" mapped to Secretory.
+- id: mayr2021-C21
+  paper: mayr2021
+  statement: A random forest trained on BALF proteins correlated with lung function predicts lower lung function (DLCO) in ILD than control scRNA cohorts and declining lung function along IPF histopathological stages.
+  quote: correctly predicted the direction of lung function changes in the three single‐cell RNA‐seq cohorts
+  location: Fig 5G-I; Results "Correspondence of fluid proteins with cell state and frequency changes in the lung"
+  centrality: headline
+  modality: scRNA
+  region: BAL; lung
+  cell_type: All
+  cell_state: ''
+  claim_type: clinical_association
+  direction: NA
+  comparison: predicted DLCO, ILD vs control; along IPF stages
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: box plots in 3 cohorts and GSE124685 (10 IPF, 6 control)
+  unit_of_analysis: samples
+  method: random forest trained on BALF proteome, applied to in silico bulk RNA
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Model transfer from BALF proteomics; cannot be re-tested from RNA alone without the trained model.
+- id: mayr2021-C22
+  paper: mayr2021
+  statement: SFN and TNC mRNA are upregulated in ILD versus control in basal cells and alveolar epithelial cells, inversely to their BALF protein association with lung function.
+  quote: upregulation of the corresponding gene in ILD for several cell types, including KRT5+ basal cells
+  location: Fig 6A-D, Fig 6H-J; Results "Correspondence of fluid proteins with cell state and frequency changes in the lung"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Basal; AT1; AT2
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - SFN
+  - TNC
+  gene_source: Dataset EV4a (cell type DE)
+  reported_stat: box plots per cohort (Fig 6C basal, Fig 6D alveolar epithelial)
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. The genes shown in Fig 6C,D are not named in the legend; SFN and TNC are the validated examples (Fig 6G-J). Immunofluorescence confirmation (KRT5+ basal cells, KRT8+ cells) is not coded separately.'
+- id: mayr2021-C23
+  paper: mayr2021
+  statement: The pericyte compartment contains an activated PDGFRB+ pericyte state, mainly found in ILD, in which CFHR1 is expressed, and CFHR1 is detectable only in COL1A2+ stromal cells.
+  quote: limited to an activated PDGFRB+ pericyte state that was mainly found in ILD patients
+  location: Fig 7B, Appendix Fig S7; Results "A disease associated pericyte state in ILD"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: ILD vs control
+  genes:
+  - CFHR1
+  - SSTR2
+  - PDGFRB
+  gene_source: Fig 7C,E; Dataset EV EV4 (pericyte DE)
+  reported_stat: UMAP; no per-donor test in the text
+  unit_of_analysis: cells (UMAP); diffxpy for DE
+  method: clustering, diffxpy within pericytes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. The state is "mainly found in ILD" and not a separate cluster; the text calls the pericyte DE "relatively low number of pericytes".'
+- id: mayr2021-C24
+  paper: mayr2021
+  statement: CFHR1 and SSTR2 are upregulated in pericytes of ILD versus control lungs; CFHR1 is a top regulated gene.
+  quote: within the pericyte population indeed identified CFHR1 as a top regulated gene
+  location: Fig 7C; Results "A disease associated pericyte state in ILD"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: de_gene
+  direction: up
+  comparison: ILD vs control
+  genes:
+  - CFHR1
+  - SSTR2
+  gene_source: Fig 7C volcano; underlying table in Expanded View
+  reported_stat: diffxpy volcano; P and fold change in figure
+  unit_of_analysis: cells
+  method: diffxpy within pericytes (low cell count)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. SSTR2 upregulation is stated as "observed upregulation" with Schniering 2019. diffxpy is a cell-level test, not donor-level.'
+- id: mayr2021-C25
+  paper: mayr2021
+  statement: Within pericytes, genes upregulated in ILD are enriched for chemokine activity, G-protein-coupled receptor and complement regulatory categories.
+  quote: significantly enriched for several gene categories
+  location: Fig 7D; Results "A disease associated pericyte state in ILD"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: ILD vs control
+  genes:
+  - CFHR1
+  - CXCL2
+  - CXCL3
+  - SSTR2
+  gene_source: Fig 7C,D; member genes in Expanded View tables (not read)
+  reported_stat: GO / UniProt keyword enrichment of pericyte DEGs
+  unit_of_analysis: genes
+  method: GO and UniProt keyword enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Gene categories, not named gene sets; member genes needed. The quote ends at the category list.'
+- id: mayr2021-C26
+  paper: mayr2021
+  statement: In pericytes, SSTR2 expression correlates with a gene program including CFHR1, CFH, CXCL2/3, CD36 and YAP1.
+  quote: strongly associated with SSTR2 in pericytes, including CFHR1, CFH, CXCL2/3, CD36, and YAP1
+  location: Fig 7E; Results "A disease associated pericyte state in ILD"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: state_existence
+  direction: associated_pos
+  comparison: gene-gene correlation with SSTR2 within pericytes
+  genes:
+  - SSTR2
+  - CFHR1
+  - CFH
+  - CXCL2
+  - CXCL3
+  - CD36
+  - YAP1
+  gene_source: Fig 7E
+  reported_stat: Pearson correlation across meta-cell cluster averages
+  unit_of_analysis: meta-cells (aggregated cells)
+  method: gene-gene correlation on Louvain meta-cell averages
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Co-expression claim; sign of correlation is positive among listed genes.'
+- id: mayr2021-C27
+  paper: mayr2021
+  statement: SSTR2 and CFHR1 increase and PDGFRB decreases along the pericyte state-change pseudotime in ILD.
+  quote: gradual upregulation of SSTR2 and CFHR1 with their correlating genes
+  location: Fig 7K-M; Results "A disease associated pericyte state in ILD"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' pericyte pseudotime (SSTR2/CFHR1 up, PDGFRB down; higher = more activated)
+  genes:
+  - SSTR2
+  - CFHR1
+  - PDGFRB
+  gene_source: Fig 7M
+  reported_stat: smoothed expression along diffusion pseudotime
+  unit_of_analysis: cells
+  method: diffusion map + DPT (Scanpy)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. '
+- id: mayr2021-C28
+  paper: mayr2021
+  statement: 'The SSTR2+/CFHR1+ pericyte state tracks the severity of fibrotic remodelling: SSTR2 immunohistochemistry signal is strongly associated with higher Ashcroft scores in ILD and control tissue.'
+  quote: The SSTR2 levels were strongly associated with high Ashcroft scores
+  location: Fig 7H; Results "A disease associated pericyte state in ILD"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: along Ashcroft fibrosis score (higher = more fibrotic)
+  genes:
+  - SSTR2
+  - CFHR1
+  gene_source: Fig 7H
+  reported_stat: 474 tissue regions in 79 sections (ILD 53, control 26 patients); statistic in figure
+  unit_of_analysis: tissue regions / sections
+  method: SSTR2 IHC quantification vs Ashcroft score
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: fibrosis severity or more vs less fibrotic regions
+  notes: Evidence is IHC protein, not RNA. Testable at RNA level only as SSTR2 or CFHR1 pericyte expression along fibrosis severity (e.g. more vs less fibrotic regions); the match to the protein readout is indirect.
+- id: mayr2021-C29
+  paper: mayr2021
+  statement: SSTR2+/PDGFRB+/DES- pericytes surround remodelled vessels in ILD and are absent in control lungs.
+  quote: SSTR2+/PDGFRB+/DES− pericytes were found around remodeled vessels
+  location: Fig 7F,G; Results "A disease associated pericyte state in ILD"
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Pericytes
+  cell_state: SSTR2+/CFHR1+ activated pericytes
+  claim_type: spatial_colocalisation
+  direction: NA
+  comparison: ILD vs control lung sections
+  genes:
+  - SSTR2
+  - PDGFRB
+  - DES
+  gene_source: text
+  reported_stat: IF in IPF n=3, control n=3
+  unit_of_analysis: tissue sections (patients)
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Immunostaining only; the RNA counterpart is in the SSTR2/CFHR1 pericyte DE claim.
+- id: mayr2021-C30
+  paper: mayr2021
+  statement: CRTAC1 is specifically expressed in lymphatic endothelium, club cells and, most prominently, AT2 cells.
+  quote: expression of CRTAC1 in lung lymphatic endothelium, airway club cells, and most prominently
+  location: Fig 8B; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Secretory; Lymphatic endothelial
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: cell-type expression of CRTAC1
+  genes:
+  - CRTAC1
+  gene_source: Fig 8B, Appendix Fig S7B
+  reported_stat: UMAP expression, 3 cohorts
+  unit_of_analysis: cells
+  method: descriptive
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. "Club" mapped to Secretory.'
+- id: mayr2021-C31
+  paper: mayr2021
+  statement: CRTAC1 mRNA is downregulated in alveolar epithelial cells of ILD versus control lungs in all three scRNA cohorts.
+  quote: CRTAC1 in alveolar epithelial cells was consistently downregulated in ILD samples
+  location: Fig 8D; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: AT2; AT1
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: ILD vs control
+  genes:
+  - CRTAC1
+  gene_source: Dataset EV4a
+  reported_stat: box plots per cohort (Chicago 9 vs 8, Nashville 20 vs 10, Munich 3 vs 11)
+  unit_of_analysis: samples (donor-level regression of per-sample detection probability)
+  method: multivariate regression on per-sample detection probability, covariates age, gender, cohort, UMI, cell number
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Cell-type-specific regression of square-root-transformed detection probability (fraction of cells with >1 count) per sample on ILD status, with covariates total UMI, number of cells, study, age and gender. "Alveolar epithelial cells" is the authors'' compartment (AT2 predominantly expresses CRTAC1).'
+- id: mayr2021-C32
+  paper: mayr2021
+  statement: CRTAC1 mRNA is downregulated in bulk lung of ILD patients compared with healthy controls and COPD patients (LTRC, GSE47460).
+  quote: a highly significant downregulation of CRTAC1 mRNA in the lung of ILD patients
+  location: Fig 8E; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: ILD vs control and ILD vs COPD (bulk lung)
+  genes:
+  - CRTAC1
+  gene_source: text; Fig 8E
+  reported_stat: P < 0.0001, one-way ANOVA; control n=91, ILD n=194, COPD n=144
+  unit_of_analysis: patients (bulk)
+  method: one-way ANOVA on bulk expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Re-analysed public bulk microarray data (LTRC, GSE47460), not scRNA; modality field set to scRNA for lack of a bulk value in the vocabulary. The quote continues "compared to healthy controls and COPD patients".
+- id: mayr2021-C33
+  paper: mayr2021
+  statement: Within AT2 cells, CRTAC1 expression is positively correlated with surfactant and cholesterol-biosynthesis genes and negatively with immune/inflammatory, extracellular matrix and intermediate filament genes, reproducibly across the three cohorts.
+  quote: enriched for immune and inflammatory processes, as well as extracellular matrix and intermediate filament genes
+  location: Fig 8F,G; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: de_pathway
+  direction: associated_pos
+  comparison: gene-gene correlation with CRTAC1 within SFTPC+ AT2 cells (surfactant and cholesterol genes positive; immune, ECM negative)
+  genes:
+  - CRTAC1
+  - SFTPC
+  gene_source: Fig 8F,G; Expanded View tables (not read)
+  reported_stat: Pearson correlation across meta-cell cluster averages, reproduced in each cohort
+  unit_of_analysis: meta-cells (aggregated cells)
+  method: gene-gene correlation + enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. Two directions in one claim; gene sets are categories, member genes not listed in text.'
+- id: mayr2021-C34
+  paper: mayr2021
+  statement: Within AT2 cells, the transcription factor CEBPD is positively correlated with CRTAC1 and SOX4 is the most strongly anti-correlated regulator, with NUPR1 activity predicted high in CRTAC1-low AT2 cells.
+  quote: anti‐correlated transcriptional regulator to the CRTAC1‐associated gene programs in AT2 cells
+  location: Fig 8H,I; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: state_existence
+  direction: NA
+  comparison: gene-gene correlation with CRTAC1 within AT2 cells (CEBPD positive, SOX4 negative)
+  genes:
+  - CRTAC1
+  - CEBPD
+  - SOX4
+  - NUPR1
+  - ETV5
+  gene_source: Fig 8H,I
+  reported_stat: correlations in Fig 8H; IPA upstream regulator analysis (Fig 8I)
+  unit_of_analysis: meta-cells (aggregated cells)
+  method: gene-gene correlation, IPA upstream regulators
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. ETV5 predicted as a regulator of the CRTAC1-correlated program by IPA.'
+- id: mayr2021-C35
+  paper: mayr2021
+  statement: Along the AT2-to-aberrant-basaloid pseudotime in ILD, CRTAC1 is downregulated early, already in SFTPC+ AT2 cells.
+  quote: the downregulation of CRTAC1 occurs in an early stage of this differentiation process
+  location: Fig 8J,K; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial
+  cell_state: AT2 to aberrant basaloid trajectory
+  claim_type: trajectory
+  direction: associated_neg
+  comparison: along the authors' pseudotime from SFTPC+ AT2 to SFTPC-/SOX4+ aberrant basaloid cells (higher = closer to basaloid)
+  genes:
+  - CRTAC1
+  - SFTPC
+  gene_source: Fig 8K
+  reported_stat: smoothed expression across pseudotime bins; all three cohorts
+  unit_of_analysis: cells
+  method: diffusion pseudotime (Scanpy dpt)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. '
+- id: mayr2021-C36
+  paper: mayr2021
+  statement: Along the AT2-to-aberrant-basaloid pseudotime in ILD, aberrant basaloid markers (SOX4, SFN, TNC, SPRR1A) rise from SFTPC+ AT2 cells and peak in SFTPC-/SOX4+ basaloid cells.
+  quote: gradual increase of aberrant basaloid cell markers starting already in still SFTPC+ AT2 cells
+  location: Fig 8J,K; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial
+  cell_state: AT2 to aberrant basaloid trajectory
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' pseudotime from SFTPC+ AT2 to SFTPC-/SOX4+ aberrant basaloid cells (higher = closer to basaloid)
+  genes:
+  - SOX4
+  - SFN
+  - TNC
+  - SPRR1A
+  gene_source: Fig 8K
+  reported_stat: smoothed expression across pseudotime bins
+  unit_of_analysis: cells
+  method: diffusion pseudotime (Scanpy dpt)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: '3 integrated scRNA cohorts: Munich (Drop-seq, ILD n=3, controls n=11; IPF 2 + EAA 1; controls tumour-free resection tissue), Chicago (ILD n=9, controls n=8; Reyfman), Nashville (ILD n=20, controls n=10); total 61 individuals (ILD 32, control 29), 233,638 cells. '
+- id: mayr2021-C37
+  paper: mayr2021
+  statement: In mouse AT2 cells after bleomycin injury, the trajectory toward the Krt8+ alveolar differentiation intermediate shows upregulation of Sox4, Sfn, Krt8, Fn1, Tnc and Sprr1a, similar to the human trajectory.
+  quote: upregulation of Sox4, Sfn, Krt8, Fn1, Tnc, and Sprr1a as observed in the human trajectory
+  location: Fig 8L,M; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' mouse AT2 to Krt8+ ADI pseudotime (higher = closer to ADI)
+  genes:
+  - Sox4
+  - Sfn
+  - Krt8
+  - Fn1
+  - Tnc
+  - Sprr1a
+  gene_source: Fig 8M
+  reported_stat: smoothed expression along pseudotime
+  unit_of_analysis: cells
+  method: diffusion pseudotime on Strunz 2020 mouse data
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; bleomycin i.t. (Strunz et al. 2020 data, re-analysed); CRTAC1 itself is human-specific per the authors.
+- id: mayr2021-C38
+  paper: mayr2021
+  statement: 'CRTAC1 protein in BALF and plasma is positively associated with lung function and reports AT2 cell health: it is the BALF protein with the strongest positive association with meta lung function, and positively correlates with FVC% in two plasma cohorts.'
+  quote: As expected, CRTAC1 showed a positive correlation with lung function in both patient cohorts
+  location: Fig 4E, Fig 8A, Fig 8O,P; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: headline
+  modality: imaging
+  region: BAL; blood
+  cell_type: AT2
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along lung function (FVC% or meta lung function; higher = better function)
+  genes:
+  - CRTAC1
+  gene_source: Dataset EV6, EV9, EV11
+  reported_stat: BALF n=124; plasma Munich n=30, Hannover n=81, controls n=30; statistics in figure
+  unit_of_analysis: patients
+  method: multivariate linear regression (age, gender) and correlation
+  testable_with: not_testable
+  test_template: not_testable
+  requires: BALF or plasma proteomics
+  notes: Protein-level claim (mass spectrometry). The RNA counterpart (CRTAC1 down in alveolar epithelium of ILD) is a separate claim.
+- id: mayr2021-C39
+  paper: mayr2021
+  statement: BALF CFHR1 is negatively correlated with lung function.
+  quote: significant negative correlation with lung function was the Complement factor H‐related protein 1 (CFHR1)
+  location: Fig 7A; Results "A disease associated pericyte state in ILD"
+  centrality: main
+  modality: imaging
+  region: BAL
+  cell_type: Pericytes
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_neg
+  comparison: along meta lung function (higher = better function)
+  genes:
+  - CFHR1
+  gene_source: Dataset EV9
+  reported_stat: scatter plot; BALF n=124
+  unit_of_analysis: patients
+  method: multivariate regression on BALF proteome
+  testable_with: not_testable
+  test_template: not_testable
+  requires: BALF proteomics
+  notes: BALF protein; not testable with RNA.
+- id: mayr2021-C40
+  paper: mayr2021
+  statement: In plasma, proteins likely derived from lung fibroblast subsets and plasma cells increase gradually from controls through mild to severe ILD, while proteins from endothelial cells, alveolar macrophages, AT2 cells and mDC2 decrease.
+  quote: a gradual increase of proteins potentially derived from lung fibroblast subsets and plasma cells
+  location: Fig 8Q; Results "CRTAC1 is a novel peripheral protein biomarker of AT2 cell health status in the lung"
+  centrality: secondary
+  modality: imaging
+  region: blood
+  cell_type: All
+  cell_state: ''
+  claim_type: clinical_association
+  direction: NA
+  comparison: mild vs severe ILD (by FVC%) vs healthy control, plasma proteome
+  genes: []
+  gene_source: Dataset EV2, EV11
+  reported_stat: signature enrichment scores
+  unit_of_analysis: patients
+  method: signature enrichment of plasma protein correlations
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Plasma proteomics; not testable with RNA data. Several cell classes with different directions in one figure.

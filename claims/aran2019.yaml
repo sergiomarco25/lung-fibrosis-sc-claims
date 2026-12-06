@@ -1,0 +1,515 @@
+# claims of aran2019 (extracted 2026-12-03). Format: claims/SCHEMA.md, config/schema.toml
+- id: aran2019-C01
+  paper: aran2019
+  statement: SingleR annotates single-cell transcriptomes by correlating them iteratively with reference bulk datasets of pure cell types, improving cell-type annotation over manual or marker-based methods.
+  quote: SingleR assigns cellular identity for single cell transcriptomes by comparison to reference datasets
+  location: Fig. 1a; Introduction; Results "Reference datasets enhance annotation of scRNA-seq"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: reference-based vs marker-based annotation
+  genes: []
+  gene_source: text
+  reported_stat: method description; validated in published datasets (Supplementary Information 2)
+  unit_of_analysis: cells
+  method: Spearman correlation to ImmGen, Blueprint and Encode references, iterated on variable genes
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Method claim about a computational tool, not a biological finding; not testable in the project's datasets.
+- id: aran2019-C02
+  paper: aran2019
+  statement: Applied to published bone marrow-derived GM-CSF cultures, SingleR identified 33 of the 48 cells labelled as BMDCs as macrophages, distinguishing macrophages from dendritic cells.
+  quote: SingleR identified 33 of the 48 cells thought in the study
+  location: Fig. 1b; Supplementary Information 2
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Dendritic cells
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: SingleR label vs the original study label
+  genes: []
+  gene_source: text
+  reported_stat: 33 of 48 cells
+  unit_of_analysis: cells
+  method: SingleR with ImmGen reference
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: SingleR method validation; not testable.
+- id: aran2019-C03
+  paper: aran2019
+  statement: SingleR with Blueprint and Encode references distinguishes cellular subtypes such as memory and naive B and T cells in human PBMC data, and performs similarly across more than 50 public scRNA-seq datasets.
+  quote: SingleR differentiated cellular subtypes such as memory and naïve B and T cells
+  location: Fig. 1c; Supplementary Fig. 1; Supplementary Information 2
+  centrality: secondary
+  modality: scRNA
+  region: blood
+  cell_type: T cells; B cells
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: SingleR label vs marker-based and reference-based approaches
+  genes: []
+  gene_source: text
+  reported_stat: not quantified in the text; >50 public datasets in Supplementary Information 2
+  unit_of_analysis: cells
+  method: SingleR with Blueprint and Encode references
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human PBMC; SingleR method validation; not testable.
+- id: aran2019-C04
+  paper: aran2019
+  statement: Lung macrophages are more numerous in bleomycin-injured mouse lung at day 14 than in steady-state lung.
+  quote: The number of lung macrophages was higher in the bleomycin-treated condition than at steady state
+  location: Fig. 2a,b; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: bleomycin day 14 vs steady-state
+  genes: []
+  gene_source: text
+  reported_stat: 3 bleomycin vs 6 steady-state mice; no test given
+  unit_of_analysis: cells (pooled, tSNE)
+  method: SingleR annotation on pooled cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. Counts of cells, not per-mouse proportions; no statistics stated.'
+- id: aran2019-C05
+  paper: aran2019
+  statement: Lung macrophages form a continuum between alveolar and interstitial macrophage identity, with annotation scores strongest at the two poles of the macrophage cluster.
+  quote: a gradient of cellular identity in the macrophage cluster between alveolar and interstitial macrophage
+  location: Fig. 2c,d; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: alveolar-interstitial macrophage continuum
+  claim_type: state_existence
+  direction: exists
+  comparison: alveolar vs interstitial macrophage reference signatures
+  genes: []
+  gene_source: reference datasets GSE94135 (Gibbings), GSE49932 (Altboum); DeconRNA-seq on AM and IM3 samples
+  reported_stat: SingleR scores and deconvolution proportions per cell
+  unit_of_analysis: cells
+  method: SingleR scores; DeconRNA-seq similarity analysis
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. A continuum claim; test would be an AM-IM gradient in macrophages.'
+- id: aran2019-C06
+  paper: aran2019
+  statement: Hierarchical clustering of SingleR scores splits lung macrophages into three subclusters, C1 (alveolar macrophages, equally present in steady-state and bleomycin lung), C2 and C3.
+  quote: This analysis identified three distinct subclusters (C1, C2 and C3)
+  location: Fig. 3a; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C1 (alveolar macrophages); C2; C3
+  claim_type: state_existence
+  direction: exists
+  comparison: C1 vs C2 vs C3 macrophage subclusters
+  genes: []
+  gene_source: Supplementary Table 2 (C1-C3 differentially expressed genes)
+  reported_stat: three clusters in pooled bleomycin and steady-state macrophages
+  unit_of_analysis: cells
+  method: Ward hierarchical clustering on SingleR scores across ImmGen cell types
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. C1 matches alveolar macrophages of the lung-specific references; C3 is called interstitial in the Discussion. All three are present in both conditions; C1 equally present in both.'
+- id: aran2019-C07
+  paper: aran2019
+  statement: Macrophage clusters C2 and C3 are enriched in bleomycin-injured lung and C1 (alveolar macrophages) is equally present in steady-state and injured lung.
+  quote: Clusters C2 and C3 were enriched in cells isolated from mice with bleomycin-induced fibrosis
+  location: Fig. 3a; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2 and C3 (profibrotic monocyte-derived macrophages)
+  claim_type: composition
+  direction: up
+  comparison: bleomycin day 14 vs steady-state
+  genes: []
+  gene_source: Supplementary Table 2
+  reported_stat: C2, C3 enriched in bleomycin cells; C1 equal in both; no test given
+  unit_of_analysis: cells (pooled)
+  method: cluster composition by condition
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. The C1 equal-presence part is a no-difference statement (C1 not changed by bleomycin). Cell counts rather than per-mouse proportions.'
+- id: aran2019-C08
+  paper: aran2019
+  statement: Clusters C2 and C3 express Cx3cr1, Ccr2, Mafb and MHC class II genes, consistent with a monocytic origin, unlike alveolar macrophage cluster C1.
+  quote: expressed Cx3cr1, Ccr2, Mafb and MHCII genes, consistent with monocytic origin
+  location: Fig. 3b; Supplementary Table 2; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3
+  claim_type: state_existence
+  direction: up
+  comparison: C2 and C3 vs C1
+  genes:
+  - Cx3cr1
+  - Ccr2
+  - Mafb
+  - H2-Aa
+  - H2-Ab1
+  gene_source: Supplementary Table 2 (C1 vs C3 DEGs; Seurat v2.2 defaults)
+  reported_stat: Seurat differential expression C1 vs C3, Fig. 3b heatmap
+  unit_of_analysis: cells
+  method: Seurat v2.2 differential expression (default Wilcoxon)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. H2-Aa/H2-Ab1 listed as examples of MHCII genes; the paper names MHCII generically in this sentence.'
+- id: aran2019-C09
+  paper: aran2019
+  statement: 'Cluster C2 is a transitional macrophage state intermediate in gene expression between alveolar macrophage cluster C1 and interstitial-like cluster C3: 45% of C2 cells express at least a third of C1 genes and of C3 genes, and C1 has higher alveolar macrophage genes than C2, which has more than C3.'
+  quote: cluster C2 was intermediate in gene expression between C1 and C3
+  location: Fig. 3c; Supplementary Fig. 5; Abstract and Results
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2 (transitional macrophage)
+  claim_type: state_existence
+  direction: exists
+  comparison: C2 vs C1 and C3 macrophage clusters
+  genes: []
+  gene_source: Supplementary Table 2 (C1-C3 genes); human orthologues in Supplementary Table 3
+  reported_stat: 45% of C2 cells vs 7.3% of C1 and 4.7% of C3 cells co-express >=33% of C1 and C3 genes
+  unit_of_analysis: cells
+  method: co-expression of cluster-defining gene fractions; comparison with published AM/IM datasets
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. Headline transitional macrophage. Test is a macrophage population with intermediate AM/IM-monocytic scores.'
+- id: aran2019-C10
+  paper: aran2019
+  statement: Between 2 and 4 weeks after bleomycin, SiglecF+CD11c+MHCII-high cells (corresponding to C2) lose expression of C2/C3 genes and move toward a steady-state alveolar macrophage profile (cluster C1).
+  quote: transition toward a steady-state alveolar macrophage profile
+  location: Fig. 3d; Supplementary Fig. 6a; Results "SingleR identifies a transitional macrophage in fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2 (SiglecF+CD11c+MHCIIhi)
+  claim_type: trajectory
+  direction: down
+  comparison: week 4 vs week 2 after bleomycin (C2/C3 gene score in sorted macrophages)
+  genes: []
+  gene_source: Supplementary Table 2 (C3 genes); bulk RNA-seq GSE111690
+  reported_stat: bulk RNA-seq of sorted SiglecF+CD11c+ MHCIIhi (wk2, wk4) and MHCIIlo; Fig. 3d heatmap
+  unit_of_analysis: mice (bulk RNA-seq of sorted cells)
+  method: heatmap of C3 genes in bulk RNA-seq
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; bleomycin i.t. (male 129S1); bulk RNA-seq of sorted cells (not single-cell); tagged scRNA because the signature derives from scRNA. Direction is the fall of the C2/C3 signature from wk2 to wk4. The 'directionality of the transitional state' is inferred, not lineage-traced.
+- id: aran2019-C11
+  paper: aran2019
+  statement: In the epithelial telomere dysfunction model (SPC-CreERT2 / Trf1fl/fl), whole-lung expression of C2 and C3 macrophage genes progressively increases, peaking at 9 months, compared with Trf1fl/fl controls.
+  quote: progressive increase in the expression of genes characteristic of clusters C2 and C3
+  location: Fig. 4a; Results "Cluster C2 and C3 markers are found in alternate lung fibrosis models"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3 gene signature
+  claim_type: de_pathway
+  direction: up
+  comparison: SPC-CreERT2/Trf1fl/fl at 3 and 9 months after tamoxifen vs Trf1fl/fl control at 9 months
+  genes: []
+  gene_source: Supplementary Table 2 (C3 genes); microarray GSE111690 or GSE114005 (to verify which)
+  reported_stat: n=3 mice per condition; microarray heatmap of mean values
+  unit_of_analysis: mice (whole-lung microarray)
+  method: heatmap of C3 genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; non-bleomycin model (telomere dysfunction), whole-lung bulk microarray, so cell-type origin is inferred; tagged scRNA because the gene sets come from scRNA clusters.
+- id: aran2019-C12
+  paper: aran2019
+  statement: In human lung fibrosis, genes of alveolar macrophage cluster C1 (human orthologues) have significantly lower ssGSEA scores than in healthy lungs.
+  quote: a significant decrease in the expression of genes associated with alveolar macrophages (cluster C1)
+  location: Fig. 4b; Results "Cluster C2 and C3 markers are found in alternate lung fibrosis models"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C1 (alveolar macrophages)
+  claim_type: de_pathway
+  direction: down
+  comparison: lung fibrosis (idiopathic interstitial pneumonia) vs healthy control
+  genes: []
+  gene_source: Supplementary Table 3 (human orthologues of C1 genes)
+  reported_stat: ssGSEA score; 167 patients vs 50 controls (GSE32537 microarray); Wilcoxon rank-sum two-sided
+  unit_of_analysis: donors (bulk lung microarray)
+  method: ssGSEA, two-sided Wilcoxon rank-sum
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: human; re-analysed public microarray (Yang et al., GSE32537), bulk tissue so composition and expression are not separated. Patients are idiopathic interstitial pneumonia; text says IPF/lung fibrosis.
+- id: aran2019-C13
+  paper: aran2019
+  statement: In human lung fibrosis, the 15 MHC class II genes (a C2/C3 macrophage marker set) have significantly higher ssGSEA scores than in healthy lungs.
+  quote: a significant increase in the expression of MHC II genes (cluster C2 and C3)
+  location: Fig. 4b; Results "Cluster C2 and C3 markers are found in alternate lung fibrosis models"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3
+  claim_type: de_pathway
+  direction: up
+  comparison: lung fibrosis (idiopathic interstitial pneumonia) vs healthy control
+  genes:
+  - HLA-DMA
+  - HLA-DMB
+  - HLA-DOA
+  - HLA-DOB
+  - HLA-DPA1
+  - HLA-DPB1
+  - HLA-DPB2
+  - HLA-DQA1
+  - HLA-DQA2
+  - HLA-DQB1
+  - HLA-DQB2
+  - HLA-DRA
+  - HLA-DRB1
+  - HLA-DRB5
+  - HLA-DRB6
+  gene_source: text (Methods list the 15 MHC II genes)
+  reported_stat: ssGSEA score; 167 patients vs 50 controls (GSE32537); two-sided Wilcoxon rank-sum
+  unit_of_analysis: donors (bulk lung microarray)
+  method: ssGSEA, two-sided Wilcoxon rank-sum
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: human; re-analysed public microarray. MHC II is not macrophage-specific (also in epithelial, endothelial and dendritic cells), so a bulk change is weak evidence for macrophage change.
+- id: aran2019-C14
+  paper: aran2019
+  statement: MAFB, a marker of clusters C2 and C3, is expressed in CD68+ macrophages from IPF lungs but not from healthy control lungs.
+  quote: MAFB, a marker detected specifically in clusters C2 and C3
+  location: Fig. 4c; Results "Cluster C2 and C3 markers are found in alternate lung fibrosis models"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs healthy control
+  genes:
+  - MAFB
+  gene_source: text
+  reported_stat: representative immunofluorescence images; quantitation not stated
+  unit_of_analysis: patients (representative images)
+  method: immunofluorescence of CD68 and MAFB
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: human; the authors' readout is protein by immunofluorescence. Marked testable because MAFB mRNA in macrophages can be compared IPF vs control in a human scRNA dataset; the project's test is an RNA analogue.
+- id: aran2019-C15
+  paper: aran2019
+  statement: Human CX3CR1 mRNA is higher in lung fibrosis than in healthy controls.
+  quote: Human CX3CR1 mRNA was also more highly expressed in lung microarray samples
+  location: Fig. 5c; Results "Cluster C2 macrophages localize to the fibrotic niche"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3
+  claim_type: de_gene
+  direction: up
+  comparison: lung fibrosis vs healthy control
+  genes:
+  - CX3CR1
+  gene_source: text
+  reported_stat: 167 fibrosis vs 50 control microarray samples (GSE32537)
+  unit_of_analysis: donors (bulk lung microarray)
+  method: microarray expression comparison
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: human; re-analysed public bulk microarray. Cell-type attribution (macrophages) is the authors' inference from C2/C3 markers.
+- id: aran2019-C16
+  paper: aran2019
+  statement: After bleomycin, the share of Cx3cr1-lineage (TdTomato+) lung cells rises from about 6% at baseline to 23% at day 7 and 38% at day 14, and these cells increasingly acquire SiglecF.
+  quote: an increase in the percentage of TdTomato+ cells among total lung live cells
+  location: Fig. 5a; Supplementary Fig. 6b; Results "Cluster C2 macrophages localize to the fibrotic niche"
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3 (Cx3cr1+)
+  claim_type: composition
+  direction: up
+  comparison: bleomycin day 7 and day 14 vs baseline
+  genes:
+  - Cx3cr1
+  - Siglecf
+  gene_source: text
+  reported_stat: n=3 mice per group; 6% baseline, 23% d7, 38% d14 of live lung cells
+  unit_of_analysis: mice (flow cytometry)
+  method: flow cytometry of Cx3cr1-CreERT2 / Rosa26-TdTomato mice
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; flow cytometry with a lineage reporter; no RNA readout. The share of C2/C3 macrophages rising is claim C07.
+- id: aran2019-C17
+  paper: aran2019
+  statement: Cx3cr1-lineage TdTomato+SiglecF+ macrophages localize in direct contact with clusters of Pdgfrb+ fibroblasts in the fibrotic lung at day 14, whereas TdTomato-SiglecF+ alveolar macrophages are absent where fibroblasts accumulate.
+  quote: TdTomato+SiglecF+ macrophages were detected in direct contact with clusters of fibroblasts
+  location: Fig. 5b; Results "Cluster C2 macrophages localize to the fibrotic niche"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Macrophages; Fibroblasts
+  cell_state: C2 (Cx3cr1+SiglecF+)
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: Cx3cr1+SiglecF+ macrophages near fibroblast clusters vs elsewhere, bleomycin day 14
+  genes:
+  - Cx3cr1
+  - Siglecf
+  - Pdgfrb
+  gene_source: text
+  reported_stat: representative immunofluorescence, n=3 mice, 5 images per mouse
+  unit_of_analysis: mice (images)
+  method: immunofluorescence of reporter mice
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: mouse; the authors' evidence is imaging; the project could test it in spatial transcriptomics of fibrotic lung, by neighbourhood enrichment of transitional macrophages near fibroblasts.
+- id: aran2019-C18
+  paper: aran2019
+  statement: Pdgfa is uniquely expressed in the fibrosis-associated macrophage clusters C2 and C3, and is higher in sorted SiglecF+CD11c+MHCII-high (C2) macrophages than in MHCII-low (C1) cells at two weeks.
+  quote: Pdgfa was uniquely expressed in the fibrosis-associated clusters C2 and C3
+  location: Fig. 6a; Results "CX3CR1-expressing macrophages drive lung fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: C2; C3
+  claim_type: state_existence
+  direction: up
+  comparison: C2 and C3 vs C1 macrophages
+  genes:
+  - Pdgfa
+  gene_source: text; Supplementary Table 2
+  reported_stat: Wald test 2-sided P; scRNA n=3 bleomycin and 6 healthy mice; bulk RNA-seq n=2 baseline, n=3 other conditions
+  unit_of_analysis: cells (scRNA); mice (bulk RNA-seq)
+  method: Wald test (scRNA and bulk RNA-seq)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. The profibrotic mechanism (Pdgf-aa as the mitogen) is claim C19.'
+- id: aran2019-C19
+  paper: aran2019
+  statement: Conditioned medium from MHCII-high (C2-like) lung macrophages enhances 3T3 fibroblast gap closure, and Pdgf-aa blockade or co-culture of Cx3cr1+ macrophages with Pdgf-aa blockade reduces fibroblast migration and proliferation.
+  quote: Antibody blockade of Pdgf-aa inhibited the enhanced gap closure
+  location: Fig. 6c,d; Results "CX3CR1-expressing macrophages drive lung fibrosis"
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Macrophages; Fibroblasts
+  cell_state: C2
+  claim_type: other
+  direction: NA
+  comparison: MHCIIhi vs MHCIIlo macrophage conditioned medium; anti-Pdgf-aa vs control
+  genes:
+  - Pdgfa
+  gene_source: text
+  reported_stat: in vitro gap closure and EdU assays; n not stated in text
+  unit_of_analysis: culture wells
+  method: 3T3 fibroblast gap closure and EdU assays
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: in vitro functional assay with a cell line; no dataset readout.
+- id: aran2019-C20
+  paper: aran2019
+  statement: Pdgfra+ and Pdgfrb+ fibroblast numbers, macrophage numbers and lung collagen are significantly lower in bleomycin-injured Cx3cr1-CreERT2 / DTA mice (CX3CR1+ cells deleted days 8-21) than in wild-type controls, so CX3CR1+ macrophages are required for fibroblast expansion and fibrosis.
+  quote: CX3CR1+ macrophages were required for the expansion of the fibroblast compartment
+  location: Fig. 7a,b; Supplementary Fig. 7; Results "CX3CR1-expressing macrophages drive lung fibrosis"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Macrophages; Fibroblasts
+  cell_state: C2; C3 (Cx3cr1+)
+  claim_type: other
+  direction: down
+  comparison: Cx3cr1-CreERT2/DTA vs wild-type mice at day 21 after bleomycin
+  genes: []
+  gene_source: text
+  reported_stat: n=3 mice per group for immunofluorescence; hydroxyproline n=10 and 7 and 7 mice per group
+  unit_of_analysis: mice
+  method: immunofluorescence counts and hydroxyproline assay
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; genetic cell ablation, functional claim; the paper's title claim of profibrotic role rests on this. No RNA readout.
+- id: aran2019-C21
+  paper: aran2019
+  statement: Among fibroblast clusters A, B and C, cluster A shows the highest expression of cell cycle genes and is mostly made up of cells from bleomycin-treated mice, indicating proliferating fibroblasts after injury.
+  quote: Cluster A showed the highest expression of cell cycle genes
+  location: Fig. 6e; Results "CX3CR1-expressing macrophages drive lung fibrosis"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster A (cycling fibroblasts)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin day 14 vs steady-state
+  genes: []
+  gene_source: gene set analysis of cell cycle genes (ref 36); not listed in text
+  reported_stat: gene set analysis of cell cycle genes; 3 bleomycin vs 6 control mice
+  unit_of_analysis: cells (pooled)
+  method: gene set analysis (cell cycle genes) on SingleR-annotated fibroblast clusters
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin i.t. (adult male, 10-12 weeks), whole-lung Drop-seq, day 14 vs steady state: 3 bleomycin and 6 steady-state mice, 8,366 cells after filtering. Authors note Pdgfra was not detected in the scRNA-seq data.'
+- id: aran2019-C22
+  paper: aran2019
+  statement: In IPF explant lungs with regional heterogeneity, PDGF-AA+ macrophages are associated with fibrotic rather than non-fibrotic regions.
+  quote: PDGF-AA+ macrophages were associated with the fibrotic rather than non-fibrotic regions
+  location: Fig. 7c; Results "CX3CR1-expressing macrophages drive lung fibrosis"
+  centrality: secondary
+  modality: imaging
+  region: lung_more_affected
+  cell_type: Macrophages
+  cell_state: PDGF-AA+ macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic vs non-fibrotic regions within IPF lungs
+  genes:
+  - PDGFA
+  gene_source: text
+  reported_stat: three IPF explants, representative immunofluorescence
+  unit_of_analysis: explants
+  method: immunofluorescence
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: paired more vs less fibrotic regions of the same lung
+  notes: human; protein readout in 3 explants. Testable as PDGFA mRNA in macrophages of more vs less fibrotic regions (region pair in a dataset such as natri2024); that is the project's RNA analogue, not the authors' assay.

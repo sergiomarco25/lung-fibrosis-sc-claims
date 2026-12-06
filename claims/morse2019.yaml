@@ -1,0 +1,906 @@
+- id: morse2019-C01
+  paper: morse2019
+  statement: Normal lung contains a FABP4hi macrophage population (cluster 0) with high FABP4 and INHBA and relatively low SPP1, MERTK, LGMN and SIGLEC10.
+  quote: expressed high levels of FABP4 and INHBA, and relatively low levels of SPP1, MERTK
+  location: Fig. 1A-D; Results "Macrophage subpopulations in normal lungs"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4hi macrophages
+  claim_type: state_existence
+  direction: exists
+  comparison: normal lung
+  genes:
+  - FABP4
+  - INHBA
+  - SPP1
+  - MERTK
+  - LGMN
+  - SIGLEC10
+  gene_source: text; Table S2, S3
+  reported_stat: 7 normal lungs, 24,220 cells
+  unit_of_analysis: cells
+  method: t-SNE/Seurat clustering; marker dot plots
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Abstract: three discrete macrophage subpopulations in normal and fibrotic lungs. Also recovered in the IPF+control clustering (cluster 0).'
+- id: morse2019-C02
+  paper: morse2019
+  statement: Normal lung contains an SPP1hi macrophage population (cluster 1) with relatively high SPP1, MERTK, LGMN and SIGLEC10 and low FABP4 and INHBA.
+  quote: expressed relatively high levels of SPP1, as well as MERTK, LGMN and SIGLEC10
+  location: Fig. 1A-D; Results "Macrophage subpopulations in normal lungs"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages (SPP1/MERTK)
+  claim_type: state_existence
+  direction: exists
+  comparison: normal lung
+  genes:
+  - SPP1
+  - MERTK
+  - LGMN
+  - SIGLEC10
+  - FABP4
+  - INHBA
+  gene_source: text; Table S2, S3
+  reported_stat: 7 normal lungs, 24,220 cells
+  unit_of_analysis: cells
+  method: t-SNE/Seurat clustering; marker dot plots
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Key claim: SPP1hi macrophages are present in healthy lungs (contrast with Reyfman 2019). IF of MERTK better identifies this subset than SPP1 (SPP1 also stains matrix).'
+- id: morse2019-C03
+  paper: morse2019
+  statement: Normal lung contains an FCN1hi monocyte/macrophage population (cluster 3) with monocyte markers (CD14, IL1B, INSIG1, OSM, IL1R2, THBS1) and little FABP4, INHBA, MERTK or SPP1.
+  quote: expressed relatively high levels of FCN1, as well as several marker genes
+  location: Fig. 1A-D; Results "Macrophage subpopulations in normal lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Monocytes
+  cell_state: FCN1hi monocyte/macrophages
+  claim_type: state_existence
+  direction: exists
+  comparison: normal lung
+  genes:
+  - FCN1
+  - CD14
+  - IL1B
+  - INSIG1
+  - OSM
+  - IL1R2
+  - THBS1
+  gene_source: text
+  reported_stat: 7 normal lungs, 24,220 cells
+  unit_of_analysis: cells
+  method: t-SNE/Seurat clustering
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors say 'monocyte/macrophage'; discussion argues they are interstitial rather than blood monocytes (lungs were perfused ex vivo).
+- id: morse2019-C04
+  paper: morse2019
+  statement: Alveolar macrophages in normal lavage are composed primarily of FABP4hi macrophages, with only minor SPP1hi and FCN1hi populations.
+  quote: alveolar macrophages were composed primarily of FABP4hi macrophages
+  location: Fig. 1F; Results 'Normal alveolar macrophages are composed primarily of FABP4hi macrophages'
+  centrality: main
+  modality: scRNA
+  region: BAL
+  cell_type: Macrophages
+  cell_state: FABP4hi macrophages
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: 'within normal BAL: FABP4hi vs SPP1hi/FCN1hi'
+  genes:
+  - FABP4
+  - INHBA
+  - SPP1
+  - MERTK
+  - FCN1
+  gene_source: text; Fig. S7-S11
+  reported_stat: 1 normal BAL (plus a second BAL with brushing)
+  unit_of_analysis: cells (n = 1-2 subjects)
+  method: clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: n = 1 (two) subjects. Authors infer SPP1hi macrophages are largely interstitial because they are rare in BAL.
+- id: morse2019-C05
+  paper: morse2019
+  statement: In IPF lower lobes, fibroblasts make up a larger share of cells than in normal lungs (2.0% to 9.0%).
+  quote: IPF lower lobes showed increased fibroblasts, and basal, ciliated, goblet and club cells
+  location: Fig. 3A,B; Abstract; Results 'Increased and decreased proportions of cell types changed in a graded fashion ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes: []
+  gene_source: text
+  reported_stat: 2.0% of cells in controls vs 9.0% in lower lobe; *p<0.05 in Fig. 3; 3 IPF patients (upper and lower lobe each) vs 3 controls
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated in text (* p<0.05 on Fig. 3)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Absolute shares are skewed by digestion (loss of mesenchymal and alveolar epithelial cells), relative changes judged accurate by authors.'
+- id: morse2019-C06
+  paper: morse2019
+  statement: Basal cells (TP63+, KRT5+) are strongly increased as a share of cells in IPF lungs, most in lower lobes.
+  quote: Ciliated, goblet, club and basal cells showed large increases in proportion of total cells
+  location: Fig. 3B; Results 'Increased and decreased proportions ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Basal
+  cell_state: p63+ basal cells
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes:
+  - TP63
+  - KRT5
+  gene_source: text
+  reported_stat: 3 vs 3 (per sample proportions)
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated (* p<0.05 on Fig. 3)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C07
+  paper: morse2019
+  statement: Ciliated cells (FOXJ1+) are strongly increased as a share of cells in IPF lungs, most in lower lobes.
+  quote: Ciliated, goblet, club and basal cells showed large increases in proportion of total cells
+  location: Fig. 3B; Results 'Increased and decreased proportions ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Ciliated
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes:
+  - FOXJ1
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated (* p<0.05 on Fig. 3)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C08
+  paper: morse2019
+  statement: Goblet cells (MUC5AC/MUC5B+) are strongly increased as a share of cells in IPF lungs, most in lower lobes.
+  quote: Ciliated, goblet, club and basal cells showed large increases in proportion of total cells
+  location: Fig. 3B; Results 'Increased and decreased proportions ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: goblet cells
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes:
+  - MUC5AC
+  - MUC5B
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated (* p<0.05 on Fig. 3)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Goblet mapped to Secretory.'
+- id: morse2019-C09
+  paper: morse2019
+  statement: Club cells are strongly increased as a share of cells in IPF lungs, most in lower lobes.
+  quote: Ciliated, goblet, club and basal cells showed large increases in proportion of total cells
+  location: Fig. 3B; Results 'Increased and decreased proportions ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: club cells
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes: []
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated (* p<0.05 on Fig. 3)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Club mapped to Secretory; markers not listed in the text.'
+- id: morse2019-C10
+  paper: morse2019
+  statement: AT1 (AGER) and AT2 (SFTPC) cells decline in IPF lower lobes, though not reaching statistical significance.
+  quote: AGER-expressing AT1 and SFTPC-expressing AT2 cells declined in fibrotic lower lobes
+  location: Fig. 3B; Abstract; Results 'Increased and decreased proportions ...'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: AT1; AT2
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: IPF lower lobe vs control lung
+  genes:
+  - AGER
+  - SFTPC
+  gene_source: text
+  reported_stat: not significant per authors; 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not significant
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. The abstract states decreased alveolar epithelial cells; the Results state it did not reach significance. Digestion also depletes AT cells.'
+- id: morse2019-C11
+  paper: morse2019
+  statement: FABP4hi macrophages decrease in share in a graded fashion from control to IPF upper to IPF lower lobes.
+  quote: Several inflammatory cell populations decreased in this graded fashion, including FABP4hi and FCN1hi macrophages
+  location: Fig. 3A,B, 4B; Results 'Increased and decreased proportions ...'; Discussion
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4hi macrophages
+  claim_type: composition
+  direction: down
+  comparison: IPF lower lobe vs control lung; graded control > upper > lower
+  genes:
+  - FABP4
+  - INHBA
+  gene_source: text
+  reported_stat: 3 vs 3 (+ upper lobes)
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Discussion: FABP4hi macrophages (the primary alveolar cell) dramatically decreased in lower lobes, yet proliferate.'
+- id: morse2019-C12
+  paper: morse2019
+  statement: FCN1hi monocyte/macrophages decrease in share in a graded fashion from control to IPF upper to IPF lower lobes.
+  quote: Several inflammatory cell populations decreased in this graded fashion, including FABP4hi and FCN1hi macrophages
+  location: Fig. 3A,B; Results 'Increased and decreased proportions ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Monocytes
+  cell_state: FCN1hi monocyte/macrophages
+  claim_type: composition
+  direction: down
+  comparison: IPF lower lobe vs control lung; graded control > upper > lower
+  genes:
+  - FCN1
+  - IL1B
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C13
+  paper: morse2019
+  statement: NK cells decrease in share in a graded fashion from control to IPF upper to IPF lower lobes.
+  quote: including FABP4hi and FCN1hi macrophages, and NK cells
+  location: Fig. 3A; Results 'Increased and decreased proportions ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: NK cells
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: IPF lower lobe vs control lung; graded control > upper > lower
+  genes: []
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C14
+  paper: morse2019
+  statement: SPP1hi macrophages trend toward a modestly higher share of cells in IPF lower lobes than in control lungs.
+  quote: SPP1hi macrophages trended toward modestly increased proportion in IPF lower lobes
+  location: Fig. 3A,B, 4B; Results 'Increased and decreased proportions ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs control lung
+  genes:
+  - SPP1
+  - MERTK
+  gene_source: text
+  reported_stat: trend, not significant; 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Authors call it a trend; the headline is the SPP1 upregulation and proliferation rather than a large expansion.'
+- id: morse2019-C15
+  paper: morse2019
+  statement: SPP1hi macrophages are more numerous in IPF lower lobes than in control or IPF upper lobes, which have mainly FABP4hi macrophages.
+  quote: IPF lower lobes showed higher numbers of SPP1-expressing cells compared to control or upper lobe
+  location: Fig. 4A,B; Results 'Macrophage subpopulations in IPF lungs'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: composition
+  direction: up
+  comparison: IPF lower lobe vs IPF upper lobe
+  genes:
+  - SPP1
+  - MERTK
+  - FABP4
+  gene_source: text
+  reported_stat: 3 IPF patients paired lower vs upper
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Paired lobes within patients.'
+- id: morse2019-C16
+  paper: morse2019
+  statement: IPF upper lobes resemble control lungs in macrophage composition (few SPP1hi, many FABP4hi macrophages).
+  quote: IPF upper lobes showed relatively few SPP1hi, macrophages, and many FABP4hi macrophages
+  location: Fig. 4A,B; Results 'Macrophage subpopulations in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: IPF upper lobe vs control lung
+  genes:
+  - SPP1
+  - FABP4
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Null-type claim: upper lobe macrophage composition similar to control.'
+- id: morse2019-C17
+  paper: morse2019
+  statement: T cells, B cells and plasma cells show little difference in share between normal, IPF upper and IPF lower lobes.
+  quote: The proportion of T cells, B cells and plasma cells showed little difference
+  location: Fig. 3A; Results 'Increased and decreased proportions ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: T cells; B cells; Plasma cells
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: IPF lower lobe vs control lung; control vs upper vs lower
+  genes: []
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C18
+  paper: morse2019
+  statement: Pericytes, endothelial cells and lymphatic endothelial cells show little difference in cell numbers between IPF and control lungs.
+  quote: Pericytes, endothelial cells and lymphatic endothelial cells showed little difference in cells numbers
+  location: Fig. 3A,B; Results 'Increased and decreased proportions ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes; Endothelial; Lymphatic endothelial
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: IPF vs control lung
+  genes: []
+  gene_source: text
+  reported_stat: 3 vs 3
+  unit_of_analysis: donor samples (per-sample proportion of total cells)
+  method: not stated
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C19
+  paper: morse2019
+  statement: SPP1 is strongly upregulated in SPP1hi macrophages of IPF lower lobes compared with control SPP1hi macrophages (7.56-fold).
+  quote: SPP1hi macrophages in fibrotic lower lobes showed highly upregulated SPP1 and MERTK expression
+  location: Abstract; Fig. 5B; Results 'Genes upregulated in SPP1 macrophages in IPF lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: IPF lower lobe vs control lung (SPP1hi macrophages)
+  genes:
+  - SPP1
+  gene_source: Table S7 (ranked DE of SPP1hi macrophages), Table S6A/B (per cluster)
+  reported_stat: 7.56-fold
+  unit_of_analysis: cells (3 vs 3 subjects)
+  method: fold change of average expression between groups; selection of genes more highly expressed in this cluster than other cell types to limit ambient RNA
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Also graded across control < upper < lower. No cell-level test statistics in text.'
+- id: morse2019-C20
+  paper: morse2019
+  statement: MERTK is strongly upregulated in SPP1hi macrophages of IPF lower lobes compared with control SPP1hi macrophages (4.96-fold).
+  quote: SPP1hi macrophages in fibrotic lower lobes showed highly upregulated SPP1 and MERTK expression
+  location: Abstract; Results 'Genes upregulated in SPP1 macrophages in IPF lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: IPF lower lobe vs control lung (SPP1hi macrophages)
+  genes:
+  - MERTK
+  gene_source: Table S7
+  reported_stat: 4.96-fold
+  unit_of_analysis: cells (3 vs 3 subjects)
+  method: fold change of average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Title claim about SPP1/MERTK-expressing macrophages.'
+- id: morse2019-C21
+  paper: morse2019
+  statement: Further genes are upregulated in SPP1hi macrophages of IPF lower lobes versus control, including LEP, KCNJ5, HS3ST2, SIGLEC15, ATP6V0D2, LGMN and MMP9.
+  quote: most highly upregulated genes in lower lobe IPF compared to control lungs included LEP
+  location: Results 'Genes upregulated in SPP1 macrophages in IPF lungs'; Fig. S24
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: IPF lower lobe vs control lung (SPP1hi macrophages)
+  genes:
+  - LEP
+  - KCNJ5
+  - HS3ST2
+  - SIGLEC15
+  - ATP6V0D2
+  - LGMN
+  - MMP9
+  gene_source: Table S7, Table S8
+  reported_stat: LEP nd (no denominator), KCNJ5 15.76x, HS3ST2 15.58x, SPP1 7.56x, SIGLEC15 7.43x, ATP6V0D2 7.12x, LGMN 6.07x, MERTK 4.96x, MMP9 3.81x
+  unit_of_analysis: cells
+  method: fold change
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. LEP has no denominator (zero in controls). LEP, HS3ST2, SPP1, SIGLEC15, LGMN, MERTK, MMP9 stated most specific to IPF SPP1hi and proliferating macrophages.'
+- id: morse2019-C22
+  paper: morse2019
+  statement: Genes upregulated in IPF SPP1hi macrophages show a graded increase from control to IPF upper lobe to IPF lower lobe, suggesting a continuum along disease progression.
+  quote: showed a graded increase in gene expression comparing control macrophages to upper lobe IPF macrophages
+  location: Results 'Genes upregulated in SPP1 macrophages in IPF lungs'; Table S8
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: along control -> IPF upper lobe -> IPF lower lobe (increasing fibrosis)
+  genes: []
+  gene_source: Table S8
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: rank of fold change across three groups
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: graded fibrosis (control < less < more fibrotic region)
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity. Needs a dataset with graded severity (e.g. natri2024 MF vs LF).'
+- id: morse2019-C23
+  paper: morse2019
+  statement: IPF fibroblasts show highly upregulated matrix genes (TNN, COL10A1, COMP, POSTN, COL1A1) compared with control fibroblasts.
+  quote: IPF fibroblasts showed many highly upregulated matrix genes
+  location: Fig. 5B; Results 'Gene regulation in IPF fibroblasts'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control lung (fibroblasts)
+  genes:
+  - TNN
+  - COL10A1
+  - COMP
+  - POSTN
+  - COL1A1
+  gene_source: Table S6A,B
+  reported_stat: TNN nd, COL10A1 612x, COMP 17x, POSTN 470x, COL1A1 170x
+  unit_of_analysis: cells
+  method: fold change of average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Fold changes against low control fibroblast numbers (2.0% of cells); lobes pooled or lower lobe not specified. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C24
+  paper: morse2019
+  statement: Wnt-related genes SFRP4 and SFRP2 are upregulated in IPF fibroblasts compared with control fibroblasts.
+  quote: SFRP4 (5.1-fold) and SFRP2 (8.8-fold)
+  location: Fig. 5B; Results 'Gene regulation in IPF fibroblasts'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control lung (fibroblasts)
+  genes:
+  - SFRP4
+  - SFRP2
+  gene_source: Table S6A,B
+  reported_stat: SFRP4 5.1x, SFRP2 8.8x
+  unit_of_analysis: cells
+  method: fold change
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C25
+  paper: morse2019
+  statement: MRC1 is modestly downregulated in all macrophage cell types in IPF compared with controls.
+  quote: MRC1 was modestly down-regulated in all macrophage cell types
+  location: Fig. S25; Results 'Genes upregulated in SPP1 macrophages in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: IPF vs control lung
+  genes:
+  - MRC1
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Used to question an M2 polarisation of IPF macrophages. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C26
+  paper: morse2019
+  statement: TGM2 is modestly upregulated in all IPF macrophage subsets compared with controls.
+  quote: TGM2 was modestly upregulated in all IPF macrophage subsets
+  location: Fig. S25; Results 'Genes upregulated in SPP1 macrophages in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control lung
+  genes:
+  - TGM2
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Much higher in non-macrophage cells. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C27
+  paper: morse2019
+  statement: SPP1hi macrophages are rarely proliferating in healthy lungs (0.072%) but proliferate far more in IPF upper (2.01%) and lower lobes (3.50%).
+  quote: Low-level local proliferation of SPP1hi macrophages in normal lungs was strikingly increased in IPF lungs
+  location: Abstract; Fig. 6; Table S4; Results 'Proliferating cells in IPF lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF lower lobe vs control lung (proliferating fraction of SPP1hi macrophages)
+  genes:
+  - MKI67
+  - KIAA0101
+  - PCLAF
+  - BIRC5
+  - UBE2C
+  gene_source: text; Table S4 (proliferating cell counts by cluster and group)
+  reported_stat: 0.072% (control), 2.01% (upper), 3.50% (lower) of SPP1hi macrophages
+  unit_of_analysis: cells
+  method: fraction of cells in the proliferating cluster 15 (G2/M)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Proliferation inferred from G2/M cluster, cell-level percentages without a test. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C28
+  paper: morse2019
+  statement: FABP4hi macrophages also show increased proliferation in IPF lungs, with a similar percentage of proliferating cells in upper and lower lobes after adjusting for their paucity.
+  quote: Both FAPB4hi and SPP1hi macrophage subsets increased their rate of proliferation in IPF lungs
+  location: Discussion; Table S4; Results 'Proliferating cells in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4hi macrophages
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF (upper and lower lobe) vs control lung (proliferating fraction of FABP4hi macrophages)
+  genes:
+  - MKI67
+  - KIAA0101
+  - PCLAF
+  - BIRC5
+  - UBE2C
+  gene_source: Table S4
+  reported_stat: 10.59% (upper) vs 16.95% (lower) of FABP4hi macrophages
+  unit_of_analysis: cells
+  method: fraction in proliferating cluster
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Quote keeps the authors' spelling FAPB4hi. Authors speculate proliferating FABP4hi cells die or transition to SPP1hi.
+- id: morse2019-C29
+  paper: morse2019
+  statement: KRT5+ basal cells show increased proliferation in IPF (0%, 1.49%, 4.64% of basal cells proliferating in control, upper and lower lobes) with upregulated TP63.
+  quote: KRT5+ basal cells showed a clear trend toward increased proliferation
+  location: Fig. S28; Table S4; Results 'Proliferating cells in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Basal
+  cell_state: p63+ basal cells
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF lower lobe vs control lung (proliferating fraction of basal cells)
+  genes:
+  - KRT5
+  - TP63
+  - MKI67
+  - KIAA0101
+  gene_source: Table S4
+  reported_stat: 0 (0%), 1 (1.49%), 33 (4.64%) cells
+  unit_of_analysis: cells
+  method: fraction in proliferating cluster
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Trend only; counts of cells. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C30
+  paper: morse2019
+  statement: CSF1 is strongly upregulated in mast cells of IPF lungs compared with controls.
+  quote: was strongly upregulated in IPF mast cells
+  location: Fig. S25; Results 'Proliferating cells in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Mast cells
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: IPF vs control lung
+  genes:
+  - CSF1
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Offered as a possible driver of macrophage proliferation. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C31
+  paper: morse2019
+  statement: SPP1hi macrophages are the most common proliferating macrophage in IPF lower lobes (2.8% of macrophages versus 1.7% FABP4hi and 0.3% FCN1hi).
+  quote: representing the most common proliferating macrophage in IPF lower lobes
+  location: Table S4; Results 'Proliferating cells in IPF lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: SPP1hi vs FABP4hi vs FCN1hi proliferating macrophages within IPF lower lobes
+  genes:
+  - MKI67
+  - KIAA0101
+  - SPP1
+  - FABP4
+  - FCN1
+  gene_source: Table S4
+  reported_stat: 2.8% vs 1.7% vs 0.3% of total macrophages
+  unit_of_analysis: cells
+  method: percentages of proliferating cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C32
+  paper: morse2019
+  statement: Graphical (causal) modelling of differentially expressed genes finds the densest connections between SPP1 macrophages and fibroblasts in IPF.
+  quote: most densely connected gene groups were between SPP1 macrophages and fibroblasts
+  location: Fig. S29; Table S9; Results 'Connectivity maps of cell subtypes'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Fibroblasts
+  cell_state: SPP1hi macrophages
+  claim_type: communication
+  direction: associated_pos
+  comparison: SPP1hi macrophages vs fibroblasts in IPF
+  genes:
+  - SPP1
+  - MERTK
+  gene_source: Table S9; Fig. S29
+  reported_stat: ''
+  unit_of_analysis: genes / cell types (network)
+  method: graphical modelling of DE genes
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: Causal interpretation is the authors'. Test would be ligand-receptor strength between SPP1hi macrophages and fibroblasts.
+- id: morse2019-C33
+  paper: morse2019
+  statement: GO processes of extracellular matrix organisation are upregulated in IPF macrophages compared with control macrophages.
+  quote: showing upregulated expression of genes associated with extracellular matrix organization
+  location: Table S10; Results 'Connectivity maps of cell subtypes'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: IPF vs control lung (macrophages)
+  genes: []
+  gene_source: Table S10
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: GO enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Pathway only named; member genes from Table S10. Sampling: right upper lobe (authors: early disease) and lower lobe (late fibrotic disease) of IPF explants vs normal lungs from rejected donors; coded region ''lung'', not graded severity.'
+- id: morse2019-C34
+  paper: morse2019
+  statement: FABP4hi macrophages express lipid metabolism genes more highly, SPP1hi macrophages stress-response genes, and FCN1hi macrophages immune-response genes, than the other macrophage subsets.
+  quote: FABP4hi macrophages expressed genes involved in lipid metabolism more highly
+  location: Table S10; Results 'Connectivity maps of cell subtypes'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: FABP4hi / SPP1hi / FCN1hi macrophages
+  claim_type: de_pathway
+  direction: up
+  comparison: each macrophage subset vs the others
+  genes: []
+  gene_source: Table S10
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: GO enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Three statements bundled; FABP4hi lipid-metabolism is the quoted one. Member genes from Table S10.
+- id: morse2019-C35
+  paper: morse2019
+  statement: 'SPP1hi macrophages are not a new population arising in IPF: they are present in normal lungs, and re-clustering of the earlier Reyfman data shows the same three macrophage populations in normal lungs.'
+  quote: SPP1hi macrophages do not arise as a new macrophage population in IPF
+  location: Discussion; Fig. 1
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: SPP1hi macrophages
+  claim_type: state_existence
+  direction: exists
+  comparison: normal lung (vs IPF)
+  genes:
+  - SPP1
+  - MERTK
+  - FABP4
+  - FCN1
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: clustering; re-analysis of the previous scRNA-seq study (reference 26, Reyfman 2019)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Contrasts with Reyfman 2019 (profibrotic macrophages exclusively in fibrosis). Re-analysis of public data (Reyfman 2019 normal lungs). Direct conflict with reyfman2019 first claim, so mark for cross-paper test.
+- id: morse2019-C36
+  paper: morse2019
+  statement: SPP1 protein/osteopontin deposition and MERTK-positive macrophages are far higher in IPF lower lobes than upper lobes, concentrated around and within fibroblastic foci.
+  quote: SPP1 stained much more highly in IPF lower lobe than upper lobe
+  location: Fig. 4D, 5A, S21-S23; Results 'Macrophage subpopulations in IPF lungs'
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: up
+  comparison: IPF lower lobe vs IPF upper lobe
+  genes:
+  - SPP1
+  - MERTK
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: tissue sections
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Protein staining and matrix deposition; localisation to fibroblastic foci needs spatial data. RNA-level SPP1/MERTK differences covered above.
+- id: morse2019-C37
+  paper: morse2019
+  statement: Proliferating IPF macrophages (EdU-labelled explant cells, KIAA0101+) co-stain with CD163 and MERTK/SPP1 in lower lobes and FABP4 in upper lobes.
+  quote: KIAA0101/PCLAF cells co-expressed SPP1 in lower lobes and FABP4 in the upper lobes
+  location: Fig. 6D-F; Results 'Proliferating cells in IPF lungs'
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: IPF lower lobe vs IPF upper lobe
+  genes:
+  - KIAA0101
+  - SPP1
+  - FABP4
+  - MERTK
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: tissue sections / explant culture
+  method: immunofluorescence, EdU incorporation
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Protein co-staining and in vitro EdU; the RNA readout (proliferating cluster composition) is covered by the proliferation claims.

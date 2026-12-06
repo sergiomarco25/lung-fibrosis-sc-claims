@@ -1,0 +1,116 @@
+== habermann metadata
+                        orig.ident  nCount_RNA  nFeature_RNA Diagnosis Sample_Name Sample_Source   Status  percent.mt  nCount_SCT  nFeature_SCT  seurat_clusters  population      celltype
+F00431_AGAGCTTGTAGAGGAA     F00431       15703          4231       IPF     TILD001           NTI  Disease    5.483029        8331          3526                8  Epithelial  MUC5AC+ High
+F01380_GATCTAGTCTTGCCGT     F01380       18128          3411       IPF     TILD028           NTI  Disease    4.082083        7728          2333               20  Epithelial  MUC5AC+ High
+F01391_AGTCTTTAGGTTACCT     F01391       41380          6802       IPF     VUILD65    Vanderbilt  Disease    3.339778        7891          3155               20  Epithelial  MUC5AC+ High
+['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'Diagnosis', 'Sample_Name', 'Sample_Source', 'Status', 'percent.mt', 'nCount_SCT', 'nFeature_SCT', 'seurat_clusters', 'population', 'celltype']
+orig.ident {'ILD59-2': 8808, 'HD67': 7612, 'ILD61-2': 7216, 'ILD58': 6785, 'ILD59-1': 6334, 'ILD60-2': 5939, 'HD68': 5815, 'F01173': 3371, 'F01172': 3031, 'ILD62-2': 2857, 'HD66': 2802, 'ILD55': 2749, 'ILD62-1': 2656, 'F01174': 2647, 'F01392': 2608, 'HD65': 2552, 'ILD60-1': 2524, 'F01379': 2378, 'F01375': 2337, 'F01157': 2218, 'F01394': 2195, 'F00431': 2128, 'ILD63': 2124, 'F01380': 2015, 'ILD57': 1809, 'F01386': 1722, 'F01302': 1675, 'F01376': 1669, 'F01303': 1638, 'F01214': 1584, 'HD70': 1509, 'F01390': 1419, 'F01385': 1360, 'F01366': 1284, 'ILD61-1': 1192, 'F01365': 1191, 'ILD53': 1116, 'F01367': 1019, 'F00409': 800, 'F01391': 582, 'F00208': 425, 'F00202': 376, 'F00207': 325}
+Diagnosis {'IPF': 57682, 'Control': 31644, 'NSIP': 8638, 'cHP': 7535, 'Sarcoidosis': 4891, 'ILD': 4006}
+Sample_Name {'VUILD59': 15142, 'VUILD60': 8463, 'VUILD61': 8408, 'VUHD67': 7612, 'VUILD58': 6785, 'TILD015': 6402, 'VUHD68': 5815, 'VUILD62': 5513, 'TILD028': 4393, 'TILD019': 4006, 'THD0005': 3494, 'TILD006': 3313, 'VUILD65': 3190, 'TILD030': 3082, 'VUHD66': 2802, 'VUILD55': 2749, 'THD0002': 2647, 'VUHD65': 2552, 'THD0001': 2218, 'VUHD071': 2195, 'TILD001': 2128, 'VUILD63': 2124, 'VUILD57': 1809, 'TILD010': 1584, 'VUHD70': 1509, 'VUILD64': 1419, 'VUILD53': 1116, 'VUHD69': 800, 'VUILD54': 750, 'VUILD48': 376}
+Sample_Source {'Vanderbilt': 81129, 'NTI': 24908, 'DNA': 8359}
+Status {'Disease': 82752, 'Control': 31644}
+seurat_clusters {0: 11205, 1: 9481, 2: 8428, 3: 7495, 4: 6648, 5: 6402, 6: 5842, 7: 5602, 8: 5275, 9: 5222, 11: 4101, 12: 4060, 10: 4027, 13: 3669, 14: 3350, 16: 2429, 18: 2386, 19: 2295, 15: 2013, 20: 1954, 21: 1781, 22: 1543, 23: 1224, 24: 1162, 25: 1135, 27: 896, 17: 841, 28: 837, 29: 766, 30: 762, 26: 604, 31: 507, 34: 230, 35: 176, 38: 48}
+population {'Immune': 61393, 'Epithelial': 37325, 'Endothelial': 10446, 'Mesenchymal': 5232}
+celltype {'Macrophages': 38928, 'Ciliated': 14671, 'AT2': 9311, 'Endothelial Cells': 9243, 'Monocytes': 6765, 'T Cells': 6703, 'SCGB3A2+': 3220, 'MUC5B+': 2433, 'NK Cells': 2322, 'cDCs': 2132, 'Basal': 2058, 'Myofibroblasts': 1712, 'Proliferating Macrophages': 1563, 'SCGB3A2+ SCGB1A1+': 1410, 'Smooth Muscle Cells': 1394, 'Differentiating Ciliated': 1362, 'PLIN2+ Fibroblasts': 1287, 'Lymphatic Endothelial Cells': 1203, 'Transitional AT2': 1160, 'B Cells': 997, 'AT1': 771, 'Mast Cells': 701, 'Plasma Cells': 604, 'Proliferating T Cells': 490, 'KRT5-/KRT17+': 485, 'Fibroblasts': 427, 'Proliferating Epithelial Cells': 341, 'Mesothelial Cells': 233, 'pDCs': 188, 'HAS1 High Fibroblasts': 179, 'MUC5AC+ High': 103}
+Diagnosis   Control   ILD   IPF  NSIP  Sarcoidosis   cHP
+orig.ident                                              
+F00202            0     0     0   376            0     0
+F00207            0     0     0     0            0   325
+F00208            0     0     0     0            0   425
+F00409          800     0     0     0            0     0
+F00431            0     0  2128     0            0     0
+F01157         2218     0     0     0            0     0
+F01172            0     0  3031     0            0     0
+F01173            0     0  3371     0            0     0
+F01174         2647     0     0     0            0     0
+F01214            0     0  1584     0            0     0
+F01302            0     0  1675     0            0     0
+F01303            0     0  1638     0            0     0
+F01365         1191     0     0     0            0     0
+F01366         1284     0     0     0            0     0
+F01367         1019     0     0     0            0     0
+F01375            0  2337     0     0            0     0
+F01376            0  1669     0     0            0     0
+F01379            0     0  2378     0            0     0
+F01380            0     0  2015     0            0     0
+F01385            0     0     0     0         1360     0
+F01386            0     0     0     0         1722     0
+F01390            0     0  1419     0            0     0
+F01391            0     0   582     0            0     0
+F01392            0     0  2608     0            0     0
+F01394         2195     0     0     0            0     0
+HD65           2552     0     0     0            0     0
+HD66           2802     0     0     0            0     0
+HD67           7612     0     0     0            0     0
+HD68           5815     0     0     0            0     0
+HD70           1509     0     0     0            0     0
+ILD53             0     0  1116     0            0     0
+ILD55             0     0     0  2749            0     0
+ILD57             0     0     0     0         1809     0
+ILD58             0     0     0     0            0  6785
+ILD59-1           0     0  6334     0            0     0
+ILD59-2           0     0  8808     0            0     0
+ILD60-1           0     0  2524     0            0     0
+ILD60-2           0     0  5939     0            0     0
+ILD61-1           0     0  1192     0            0     0
+ILD61-2           0     0  7216     0            0     0
+ILD62-1           0     0     0  2656            0     0
+ILD62-2           0     0     0  2857            0     0
+ILD63             0     0  2124     0            0     0
+    F01157_AAACCTGAGCATCATC
+    F01157_AAACCTGGTGAACCTT
+    F01157_AAACCTGTCATCGCTC
+    F01157_AAACCTGTCATGCTCC
+    RP11-34P13.3
+    FAM138A
+    OR4F5
+    RP11-34P13.7
+== derooij metadata
+Empty DataFrame
+Columns: []
+Index: [LUNG01_HC_AAACCCAAGATTGGGC_1;LUNG01;Non-COV1;control;immune;CD4_EM, LUNG01_HC_AAACGCTAGAACTGAT_1;LUNG01;Non-COV1;control;immune;CD4_naive, LUNG01_HC_AAACGCTAGGGATCGT_1;LUNG01;Non-COV1;control;immune;CD8_EMRA]
+   counts header n fields 176541 "",LUNG01_HC_AAACCCAAGATTGGGC_1,LUNG01_HC_AAACGCTAGAACTGAT_1,LUNG01_HC_AAACGCTAGGGATCGT_1,LUNG01_HC_AAACGCTAGTAAGCAT_1,LUNG01_HC_AAACGCTTCCGAGTGC_1,LUNG01_HC_AAAGGATCACTCAGAT_1,LUNG01_HC_AACAAGAAGAAATTCG_1,LUNG01_HC_AACAAGATCGTAATGC_1,LUNG01_HC_AACACACGTACTAGCT_1,LUNG01_HC_AACACACGTCTCGGAC_1,LUNG01_
+   row2 AL627309.1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+== jaeger
+    BR001__AAACCTGGTGTGACGA
+    BR001__AAACCTGGTTCCGTCT
+    BR001__AAACGGGCAGGTGCCT
+    BR001__AAACGGGCATACGCCG
+    BR001__AAACGGGCATCCAACA
+    TSPAN6
+    TNMD
+    DPM1
+    %%MatrixMarket matrix coordinate integer general
+    35180 17339 66030548
+    1 1 6
+    3 1 1
+   n barcodes 17339 {'BR004__': 2767, 'BR001__': 1871, 'BR008__': 1610, 'BR013__': 1488, 'BR012__': 1425, 'BR014__': 1317, 'BR002__': 1238, 'BR007__': 1086, 'BR006__': 850, 'BR010__': 789, 'BR005__': 728, 'BR003__': 584, 'BR011__': 572, 'BR015__': 549, 'BR009__': 465}
+== angeleslopez
+   nlines 13322 first fields 	AAACCAATCACACAAAACTACTCA-1	AAAGTAGCAAAGGGATACTACTCA-1	AAATCGATCCCATTGAACTACTCA-1	AACCAAATCCGGATAGACTACTCA-1	AACCAACAGTTGCAAAACTACTCA-1	AACCATAAGAGAGCAAACTACTCA-1	AACCTGCTCATCACATACTACTCA-1	AACTAACCATCTATGCACTACTCA-1	AACTCGCTCGGTACGAACTACTCA-1	AACTGGCCAAGGCTTAACTACTCA-1	AACTGGCCAATGGATTACTACTCA-1	AA
+    NOC2L	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	2	0	0	0	0	0	1	
+    KLHL17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+   ncols 730 1
+== serezani
+   shape [36616  4135] types {'Gene Expression': 36601, 'Antibody Capture': 15} nbc 4135
+   ab: [np.str_('CD3_totalSeqC'), np.str_('CD8_totalSeqC'), np.str_('CD56_totalSeqC'), np.str_('CD4_totalSeqC'), np.str_('CD25_totalSeqC'), np.str_('CD45RO_totalSeqC'), np.str_('PD1_totalSeqC'), np.str_('CD103_totalSeqC'), np.str_('CCR7_totalSeqC'), np.str_('CTLA4_totalSeqC'), np.str_('LAG3_totalSeqC'), np.str_('HLADR_totalSeqC'), np.str_('CD57_totalSeqC'), np.str_('CD28_totalSeqC'), np.str_('KLRG1_totalSeqC')]
+   shape [36616  2567] types {'Gene Expression': 36601, 'Antibody Capture': 15} nbc 2567
+   ab: [np.str_('CD3_totalSeqC'), np.str_('CD8_totalSeqC'), np.str_('CD56_totalSeqC'), np.str_('CD4_totalSeqC'), np.str_('CD25_totalSeqC'), np.str_('CD45RO_totalSeqC'), np.str_('PD1_totalSeqC'), np.str_('CD103_totalSeqC'), np.str_('CCR7_totalSeqC'), np.str_('CTLA4_totalSeqC'), np.str_('LAG3_totalSeqC'), np.str_('HLADR_totalSeqC'), np.str_('CD57_totalSeqC'), np.str_('CD28_totalSeqC'), np.str_('KLRG1_totalSeqC')]
+== valenzi
+GSM6598817_SC45raw_feature_bc_matrix.h5
+   shape [ 33538 737280] types {'Gene Expression': 33538} nbc 737280
+GSM6598828_SC313raw_feature_bc_matrix.h5
+   shape [ 33538 737280] types {'Gene Expression': 33538} nbc 737280
+== zhou
+GSM7829618_SC14raw_feature_bc_matrix.h5
+   shape [ 36601 193132] types {'Gene Expression': 36601} nbc 193132
+GSM7829619_SC31Draw_feature_bc_matrix.h5
+   shape [ 36601 289953] types {'Gene Expression': 36601} nbc 289953
+GSM7829619_SC31raw_feature_bc_matrix.h5
+   shape [ 36601 304813] types {'Gene Expression': 36601} nbc 304813
+GSM7829626_SC313raw_feature_bc_matrix.h5
+   shape [ 36601 235055] types {'Gene Expression': 36601} nbc 235055
+GSM7829627_SC315raw_feature_bc_matrix.h5
+   shape [ 36601 390336] types {'Gene Expression': 36601} nbc 390336
+GSM7829631_SC401raw_feature_bc_matrix.h5
+   shape [ 36603 704768] types {'Gene Expression': 36601, 'Antibody Capture': 2} nbc 704768
+   ab: [np.str_('2021-041-CORE'), np.str_('2021-042-CORE')]

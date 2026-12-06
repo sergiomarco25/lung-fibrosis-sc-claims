@@ -1,0 +1,16 @@
+claim_id	term	reason
+reyfman2019-C03	SPP1 up in alveolar macrophages, fibrotic vs donor	claim rests on genes named in the text; the claim's genes field is used (one gene); confirmed in table E3 (SPP1 is the top up gene in macrophages); replacing it with the whole E3 list would test a different claim
+reyfman2019-C04	CHI3L1 up in alveolar macrophages, fibrotic vs donor	claim rests on genes named in the text; the claim's genes field is used (one gene); confirmed in table E3 (up)
+reyfman2019-C05	CHI3L1 up in AT2 cells, fibrotic vs donor	claim rests on genes named in the text; the claim's genes field is used (one gene); confirmed in table E3 (up)
+reyfman2019-C06	IL1RN, MMP9, MARCKS, PLA2G7 in alveolar macrophages, fibrotic vs donor	claim rests on genes named in the text; the claim's genes field is used (four genes); IL1RN, MARCKS, PLA2G7 are up in table E3, MMP9 is not listed there
+reyfman2019-C08	CTD Pulmonary Fibrosis gene set (GSEA of fibrotic vs donor DE in macrophages, NES 1.24)	external gene set (ctdbase.org); its members are not in the paper or supplement
+reyfman2019-C09	CTD Pulmonary Fibrosis gene set (GSEA of fibrotic vs donor DE in AT2 cells, NES 1.30)	external gene set (ctdbase.org); its members are not in the paper or supplement
+reyfman2019-C10	CTD Pulmonary Fibrosis gene set (GSEA of fibrotic vs donor DE in fibroblasts, NES 1.49)	external gene set (ctdbase.org); its members are not in the paper or supplement
+reyfman2019-C11	CTD Pulmonary Fibrosis set and GO processes in bulk RNA-seq (whole lung, sorted AT2 and AM)	bulk RNA-seq DE (table E4) and an external gene set; bulk tables are not single-cell signatures
+reyfman2019-C13	Notch ligands and Notch target genes in AT2 and club cells	genes are only in the Fig. 4A dot plot, not in the supplement
+reyfman2019-C14	Notch target genes in endothelial cells	genes are only in the Fig. 4A dot plot, not in the supplement
+reyfman2019-C15	EMT-related genes in fibroblasts	genes are only in the Fig. 4A dot plot, not in the supplement
+reyfman2019-C16	AXIN2 in epithelial cells, fibrotic vs donor	claim rests on genes named in the text; the claim's genes field is used (one gene); AXIN2 is not in table E3
+reyfman2019-C19	replicative-senescence gene set (1,311 genes, reference 46) in epithelial cells	external gene list (reference 46); not in the paper or supplement
+reyfman2019-C20	replicative-senescence score in epithelial cluster 3	external gene list (reference 46); not in the paper or supplement. The cluster-3 markers (E8) define the state and are linked to C21/C22, but the claim tests the senescence score, not the markers
+reyfman2019-C26	AXIN2+ AT2 progenitor signature (Zacharias et al. 2018, 500 genes)	external signature (reference 41), not in the supplement; table E9 is a mouse AT2 clustering whose clusters are not an AXIN2+ state

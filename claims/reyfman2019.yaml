@@ -1,0 +1,666 @@
+- id: reyfman2019-C01
+  paper: reyfman2019
+  statement: A profibrotic alveolar macrophage population (clusters 1 and 2 of the combined macrophage re-clustering, expressing CHI3L1, SPP1, MMP9, MARCKS, IL1RN, PLA2G7) is present almost exclusively in lungs of patients with pulmonary fibrosis and is rare or absent in donor lungs.
+  quote: a distinct, novel population of profibrotic alveolar macrophages exclusively in patients with fibrosis
+  location: Abstract; Fig. 5A-C; Results "Single-Cell RNA-Seq Reveals Novel Subpopulations of Alveolar Macrophages and Alveolar Epithelial Cells during Pulmonary Fibrosis"; Alveolar Macrophages
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: profibrotic alveolar macrophages (clusters 1, 2)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - CHI3L1
+  - SPP1
+  - MMP9
+  - MARCKS
+  - IL1RN
+  - PLA2G7
+  gene_source: Table E6 (macrophage cluster markers), online supplement; nupulmonary.org/resources
+  reported_stat: 4 macrophage clusters; clusters 1 and 2 originate largely from fibrotic lungs; 8 donors vs 8 fibrosis
+  unit_of_analysis: cells for clustering; donor origin shown per cluster (Fig. 5C)
+  method: Seurat clustering of macrophages from per-subject annotation; markers by Wilcoxon
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Fibrotic group is mixed aetiology (4 IPF, 2 SSc-ILD, 1 polymyositis, 1 chronic HP). Authors call them alveolar macrophages; the cluster is monocyte-derived / SPP1+ in later literature. Cluster 0 also contains some macrophages from fibrosis lungs. Donor 6 (infected, abnormal histology) also showed an inflammatory macrophage subset.
+- id: reyfman2019-C02
+  paper: reyfman2019
+  statement: Macrophage cluster 0, nearly all of the donor-lung alveolar macrophages and a share of those from fibrotic lungs, shows the homeostatic tissue-resident profile with higher PPARG, MRC1 and MARCO and lower APOE and MAFB.
+  quote: Cluster 0 contained almost all of the alveolar macrophages from the donor lungs
+  location: Fig. 5A-D; Results "Single-Cell RNA-Seq Reveals Novel Subpopulations of Alveolar Macrophages and Alveolar Epithelial Cells during Pulmonary Fibrosis"; Alveolar Macrophages
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: cluster 0 (homeostatic tissue-resident alveolar macrophages)
+  claim_type: state_existence
+  direction: exists
+  comparison: homeostatic cluster 0 vs profibrotic clusters
+  genes:
+  - PPARG
+  - MRC1
+  - MARCO
+  - APOE
+  - MAFB
+  gene_source: text; Table E6
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Seurat clustering; feature plots
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Signature direction: higher PPARG/MRC1/MARCO, lower APOE/MAFB than the other macrophage clusters. Table E7 lists GO terms for all four clusters.'
+- id: reyfman2019-C03
+  paper: reyfman2019
+  statement: Alveolar macrophages of fibrotic lungs express more SPP1 than those of donor lungs.
+  quote: SPP1 expression was increased specifically in alveolar macrophages during fibrosis
+  location: Fig. 2J, 5D,F, 7; Results 'In Situ RNA Hybridization ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - SPP1
+  gene_source: text; Table E3
+  reported_stat: Wilcoxon on cells; also higher in sorted bulk AMs and by RNAscope/IHC
+  unit_of_analysis: cells
+  method: Wilcoxon rank sum (Seurat) on cells, fibrotic vs normal
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Single-cell DE at cell level, 8 vs 8 donors. Also confirmed by RNAscope (Fig. 7C,D) and IHC (Fig. 5E), which are not RNA-seq tests.
+- id: reyfman2019-C04
+  paper: reyfman2019
+  statement: CHI3L1 is increased in alveolar macrophages of fibrotic lungs compared with donor lungs.
+  quote: CHI3L1 was increased in both alveolar macrophages and alveolar type II cells
+  location: Fig. 2J, 5D,F; Results 'In Situ RNA Hybridization ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - CHI3L1
+  gene_source: text; Table E3
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Wilcoxon rank sum (Seurat) on cells, fibrotic vs normal
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Confirmed by RNAscope and IHC. Paired claim for AT2 is the next one.
+- id: reyfman2019-C05
+  paper: reyfman2019
+  statement: CHI3L1 is increased in alveolar type II cells of fibrotic lungs compared with donor lungs.
+  quote: CHI3L1 was increased in both alveolar macrophages and alveolar type II cells
+  location: Fig. 6D,E; Results 'In Situ RNA Hybridization ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - CHI3L1
+  gene_source: text; Table E3
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Wilcoxon rank sum (Seurat) on cells, fibrotic vs normal
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Confirmed by RNAscope (Fig. 7A,B, SFTPC+ cells).
+- id: reyfman2019-C06
+  paper: reyfman2019
+  statement: Other profibrotic genes (IL1RN, MMP9, MARCKS, PLA2G7) are differentially expressed in alveolar macrophages of fibrotic versus normal lungs in single-cell and bulk data.
+  quote: differentially expressed in alveolar macrophages between fibrotic compared with normal lungs
+  location: Fig. 5D-F; Results 'Alveolar Macrophages' (IHC selection)
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - IL1RN
+  - MMP9
+  - MARCKS
+  - PLA2G7
+  gene_source: Table E3 (single cell), Table E4 (bulk)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Wilcoxon rank sum (Seurat) on cells, fibrotic vs normal
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Direction taken as up from the heatmaps/IHC (profibrotic genes stained in fibrosis macrophages); the sentence itself says differentially expressed. Genes chosen for IHC.
+- id: reyfman2019-C07
+  paper: reyfman2019
+  statement: Genes upregulated in fibrotic-lung macrophages are enriched for fibrosis-related GO processes (exocytosis, secretion, cell migration, extracellular matrix organisation); cluster 1 versus cluster 0 shows the same split.
+  quote: cluster 1 was enriched for processes associated with fibrosis
+  location: Fig. 2D; Results 'Alveolar Macrophages'; Table E7
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: profibrotic cluster 1
+  claim_type: de_pathway
+  direction: up
+  comparison: macrophage cluster 1 vs cluster 0; fibrotic vs donor
+  genes: []
+  gene_source: Table E7 (GO per cluster), Table E3 (DE genes)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: GOrilla GO Biological Process enrichment of upregulated genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Pathway names only in the text; member genes need Table E3/E7 or standard GO sets.
+- id: reyfman2019-C08
+  paper: reyfman2019
+  statement: Fibrotic-versus-donor differential expression in macrophages is enriched for the Comparative Toxicogenomics Database Pulmonary Fibrosis gene set (NES 1.24).
+  quote: All three cell populations showed significant enrichment for genes in this dataset
+  location: Fig. 2G; Results 'Single-Cell RNA-Seq Analysis Reveals Fibrosis-associated Transcriptomic Changes ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: CTD Pulmonary Fibrosis gene set (public, ctdbase.org; list not in paper)
+  reported_stat: NES 1.24, FDR q < 0.01
+  unit_of_analysis: cells (genes ranked by log difference in mean expression)
+  method: GSEA preranked on cell-level mean expression difference
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: One claim per cell type; all three share the quoted sentence. Gene set is curated from literature, so direction is weakly informative of fibrosis.
+- id: reyfman2019-C09
+  paper: reyfman2019
+  statement: Fibrotic-versus-donor differential expression in alveolar type II cells is enriched for the Comparative Toxicogenomics Database Pulmonary Fibrosis gene set (NES 1.30).
+  quote: All three cell populations showed significant enrichment for genes in this dataset
+  location: Fig. 2H; Results 'Single-Cell RNA-Seq Analysis Reveals Fibrosis-associated Transcriptomic Changes ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: CTD Pulmonary Fibrosis gene set (public, ctdbase.org; list not in paper)
+  reported_stat: NES 1.30, FDR q < 0.01
+  unit_of_analysis: cells (genes ranked by log difference in mean expression)
+  method: GSEA preranked on cell-level mean expression difference
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: One claim per cell type; all three share the quoted sentence. Gene set is curated from literature, so direction is weakly informative of fibrosis.
+- id: reyfman2019-C10
+  paper: reyfman2019
+  statement: Fibrotic-versus-donor differential expression in fibroblasts is enriched for the Comparative Toxicogenomics Database Pulmonary Fibrosis gene set (NES 1.49).
+  quote: All three cell populations showed significant enrichment for genes in this dataset
+  location: Fig. 2I; Results 'Single-Cell RNA-Seq Analysis Reveals Fibrosis-associated Transcriptomic Changes ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: CTD Pulmonary Fibrosis gene set (public, ctdbase.org; list not in paper)
+  reported_stat: NES 1.49, FDR q < 0.01
+  unit_of_analysis: cells (genes ranked by log difference in mean expression)
+  method: GSEA preranked on cell-level mean expression difference
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: One claim per cell type; all three share the quoted sentence. Gene set is curated from literature, so direction is weakly informative of fibrosis.
+- id: reyfman2019-C11
+  paper: reyfman2019
+  statement: Bulk RNA-seq of whole lung and of flow-sorted AT2 cells and alveolar macrophages from fibrotic versus donor lungs is also enriched for the CTD Pulmonary Fibrosis gene set and fibrosis-relevant GO processes.
+  quote: significantly enriched for Gene Ontology processes relevant to pulmonary fibrosis
+  location: Fig. 3G-O; Results (bulk RNA-Seq paragraph)
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: enriched
+  comparison: fibrotic vs donor lung (bulk; 8 fibrosis vs 14 donors)
+  genes: []
+  gene_source: Table E4 (bulk DE genes)
+  reported_stat: 3,817 / 4,891 / 1,238 DE genes in whole lung / AT2 / AM
+  unit_of_analysis: samples (donors)
+  method: DESeq2, then GSEA on -log(P)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Bulk RNA-seq of whole lung (cell_type All) and sorted AT2/AM, separate cohort of 22 subjects; not in GSE122960 single-cell data. Testable only in bulk datasets.
+- id: reyfman2019-C12
+  paper: reyfman2019
+  statement: Single-cell and bulk fold changes (fibrotic vs donor) agree in alveolar type II cells (r = 0.43) and alveolar macrophages (r = 0.59).
+  quote: significant positive correlation between donor and fibrosis log fold change
+  location: Fig. E4A,B; Results (bulk RNA-Seq paragraph)
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Macrophages
+  cell_state: ''
+  claim_type: other
+  direction: associated_pos
+  comparison: single-cell vs bulk log fold change, fibrotic vs donor
+  genes: []
+  gene_source: Fig. E4
+  reported_stat: r = 0.43 (AT2), 0.59 (AM); P < 2.2e-16
+  unit_of_analysis: genes
+  method: Pearson correlation after filtering |logFC| < 0.05
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Methods concordance check against the authors' own bulk data; no matching public data.
+- id: reyfman2019-C13
+  paper: reyfman2019
+  statement: Notch ligands and Notch target genes are upregulated in alveolar type II cells and club cells of fibrotic lungs.
+  quote: upregulation of Notch ligands and Notch target gene expression in alveolar type II cells
+  location: Fig. 4A; Results 'Localization of Known Pulmonary Fibrosis-associated Signaling Pathways ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Secretory
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: Fig. 4A (dot plot of selected Notch genes)
+  reported_stat: ''
+  unit_of_analysis: cells (dot plot)
+  method: expression dot plot, donor vs fibrosis
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Genes not listed in the text; read from Fig. 4A. Club cells mapped to Secretory.
+- id: reyfman2019-C14
+  paper: reyfman2019
+  statement: Notch target gene expression is downregulated in endothelial cells of fibrotic lungs.
+  quote: downregulation of Notch target gene expression in endothelial cells
+  location: Fig. 4A; Results 'Localization of Known Pulmonary Fibrosis-associated Signaling Pathways ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: Fig. 4A
+  reported_stat: ''
+  unit_of_analysis: cells (dot plot)
+  method: expression dot plot
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Genes read from Fig. 4A.
+- id: reyfman2019-C15
+  paper: reyfman2019
+  statement: Several epithelial-to-mesenchymal-transition-related genes are upregulated in fibroblasts of fibrotic lungs.
+  quote: Several genes related to epithelial to mesenchymal transition were upregulated in fibroblasts during fibrosis
+  location: Fig. 4A; Results 'Localization of Known Pulmonary Fibrosis-associated Signaling Pathways ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: Fig. 4A
+  reported_stat: ''
+  unit_of_analysis: cells (dot plot)
+  method: expression dot plot
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Genes read from Fig. 4A.
+- id: reyfman2019-C16
+  paper: reyfman2019
+  statement: The Wnt target AXIN2 is detected in a minority of epithelial cells and increases only modestly in fibrotic lungs.
+  quote: showed only modest increases during fibrosis
+  location: Fig. 4A,B; Results 'Localization of Known Pulmonary Fibrosis-associated Signaling Pathways ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT1; AT2; Ciliated; Secretory; Basal
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - AXIN2
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: expression dot plot
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Authors stress the increase is modest; effect likely small. 'Epithelial cells' here are the five classes listed in the Fig. 4A legend.
+- id: reyfman2019-C17
+  paper: reyfman2019
+  statement: Cells expressing Wnt ligands (WNT7B, WNT5A) are largely distinct from cells expressing the Wnt target AXIN2, with single Wnt ligand per cell, so Wnt secretion and response are restricted to non-overlapping epithelial cells.
+  quote: Wnt secretion and response are largely restricted to distinct nonoverlapping cells in the human lung
+  location: Fig. 8A-G; Results 'Wnt Secretion and Response Are Restricted ...'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Secretory; Epithelial (other)
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: NA
+  comparison: within donor and fibrotic lung epithelial cells (WNT7B/WNT5A vs AXIN2 co-detection)
+  genes:
+  - WNT7B
+  - WNT5A
+  - WNT7A
+  - AXIN2
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells; RNAscope fields
+  method: single-cell co-detection counts; RNAscope
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Claim is about mutual exclusivity of detection (co-expression), which no template tests; sparse 10x data. Mouse confirmation too.
+- id: reyfman2019-C18
+  paper: reyfman2019
+  statement: A cluster of airway basal (stem) cells expressing KRT5, TP63 and SOX2 exists in normal and fibrotic lungs.
+  quote: rare cell populations including airway stem cells and senescent cells emerging during pulmonary fibrosis
+  location: Fig. 9A; Abstract; Results 'Single-Cell RNA-Seq Identifies Rare Cell Populations in Human Lung'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Basal
+  cell_state: airway basal stem cells
+  claim_type: state_existence
+  direction: exists
+  comparison: donor and fibrotic lung
+  genes:
+  - KRT5
+  - TP63
+  - SOX2
+  - ITGA6
+  - NGF
+  - MYC
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: marker expression (dot plot)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: The abstract phrase says emerging during fibrosis; the Results and Discussion state a TP63/KRT5 basal population exists in normal and fibrotic lung (not fibrosis-specific). ITGA6, NGF, MYC variable.
+- id: reyfman2019-C19
+  paper: reyfman2019
+  statement: An epithelial senescence-associated gene score (1,311 replicative-senescence genes) is higher in epithelial cells of fibrotic lungs than donor lungs.
+  quote: This score was significantly higher in fibrotic compared with normal lungs
+  location: Fig. 9B,C; Results 'Single-Cell RNA-Seq Identifies Rare Cell Populations in Human Lung'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Basal; Secretory; Ciliated; AT1
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: reference 46 (replicative senescence gene list, 1,311 genes); not in paper
+  reported_stat: P = 0.0001 (Student's t test, n = 8 per group)
+  unit_of_analysis: donors (n = 8 per group stated)
+  method: per-cell senescence score, t test
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Legend says n = 8 per group but the distribution is of cells; unit of the test is unclear. No distinct senescent cluster was found; the canonical genes CDKN2A, GLB1, SERPINE1, IL6 did not define one.
+- id: reyfman2019-C20
+  paper: reyfman2019
+  statement: The senescence score is highest in the alveolar type II cell cluster that originates almost exclusively from fibrotic lungs.
+  quote: this senescence score was highest in the population of alveolar type II cells
+  location: Fig. 9D; Results 'Single-Cell RNA-Seq Identifies Rare Cell Populations in Human Lung'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: epithelial cluster 3 (fibrosis-specific AT2)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: epithelial cluster 3 vs other epithelial clusters
+  genes: []
+  gene_source: reference 46 gene list
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: score distribution by cluster
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Depends on the cluster 3 definition (next claims).
+- id: reyfman2019-C21
+  paper: reyfman2019
+  statement: A cluster of SFTPC+ alveolar type II cells (epithelial cluster 3) is found almost exclusively in fibrotic lungs.
+  quote: cluster 3 almost exclusively contained cells from fibrotic lungs
+  location: Fig. 6A-C; Results, Epithelial Cells; Table E8
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: epithelial cluster 3 (AT2, DMBT1/SERPINA1/CHI3L1)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - SFTPC
+  - LAMP3
+  gene_source: Table E8 (epithelial cluster markers)
+  reported_stat: six epithelial clusters; 8 vs 8
+  unit_of_analysis: cells for clustering; donor origin in Fig. 6C
+  method: Seurat clustering of epithelial cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Cluster 0 holds cells from both groups. Expression of the cluster 3 genes is variable among patients (Fig. 6E).
+- id: reyfman2019-C22
+  paper: reyfman2019
+  statement: The fibrosis-specific alveolar type II cluster is marked by increased DMBT1, SERPINA1 and CHI3L1.
+  quote: increased expression of genes previously reported to be associated with pulmonary fibrosis
+  location: Fig. 6D,E; Results, Epithelial Cells
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: epithelial cluster 3 (AT2, DMBT1/SERPINA1/CHI3L1)
+  claim_type: state_existence
+  direction: exists
+  comparison: epithelial cluster 3 vs other AT2 clusters
+  genes:
+  - DMBT1
+  - SERPINA1
+  - CHI3L1
+  gene_source: text; Table E8
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: cluster marker genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Also noted for regulation of immune response.
+- id: reyfman2019-C23
+  paper: reyfman2019
+  statement: Ciliated and alveolar type I cells from fibrotic lungs cluster together with those from normal lungs, so no fibrosis-specific ciliated or AT1 subpopulation is seen.
+  quote: alveolar type I cells from fibrotic lungs clustered with cells from normal lungs
+  location: Fig. 6A-C; Results, Epithelial Cells
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT1; Ciliated
+  cell_state: ''
+  claim_type: state_enrichment
+  direction: NA
+  comparison: fibrotic lung vs donor lung
+  genes: []
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Seurat clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Null pattern: no fibrosis-specific cluster in these two classes.'
+- id: reyfman2019-C24
+  paper: reyfman2019
+  statement: 'Most fibrotic lungs, but seven of eight donor lungs, show heterogeneity among macrophages: fibrotic lungs have clusters enriched for profibrotic genes such as CHI3L1 or SPP1, whereas donor macrophages are homogeneous (PPARG, FABP4).'
+  quote: We observed heterogeneity within macrophages in most of the fibrotic lungs
+  location: Fig. E7D; Results 'In Situ RNA Hybridization ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: profibrotic macrophage cluster
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - CHI3L1
+  - SPP1
+  - PPARG
+  - FABP4
+  gene_source: Fig. E5, E7
+  reported_stat: 7 of 8 donors homogeneous; exception Donor 6 (CCL3/CCL4+ inflammatory subset, Klebsiella-positive)
+  unit_of_analysis: donors
+  method: per-subject clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Per-subject clustering, so the test is naturally at donor level. Donor 6 abnormal histology.
+- id: reyfman2019-C25
+  paper: reyfman2019
+  statement: Within fibrotic lungs, macrophage clustering does not differ between IPF and other causes of fibrosis.
+  quote: did not see differences in clustering in patients with IPF compared with other causes
+  location: Fig. E7A,B; Results 'Alveolar Macrophages'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: profibrotic macrophage clusters
+  claim_type: state_enrichment
+  direction: NA
+  comparison: IPF vs other fibrosis (SSc-ILD, PM, HP)
+  genes: []
+  gene_source: text
+  reported_stat: 4 IPF vs 4 other fibrosis
+  unit_of_analysis: donors
+  method: visual clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: aetiology within fibrotic ILD
+  notes: No-difference claim; authors acknowledge small numbers.
+- id: reyfman2019-C26
+  paper: reyfman2019
+  statement: 'Alveolar type II cells of normal mouse and human lungs form a relatively homogeneous population: no AXIN2/Axin2-high progenitor-like subcluster is found.'
+  quote: alveolar type II cells in normal mouse and human lungs represent a relatively homogenous population
+  location: Fig. E10A-F; Results 'Single-Cell RNA-Seq Identifies Rare Cell Populations ...'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: AXIN2+ AT2 progenitor-like
+  claim_type: state_existence
+  direction: NA
+  comparison: within normal lung AT2 cells
+  genes:
+  - AXIN2
+  - TM4SF1
+  gene_source: Zacharias et al. 2018 AXIN2+ AT2 signature (500 genes, ref 41)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: unbiased clustering; AddModuleScore with 500-gene module
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Null claim: no AXIN2+ AT2 subpopulation. Mouse and human; mouse not in scope for human data. Discussion also: no distinct transcriptional signature of AXIN2-positive cells.'
+- id: reyfman2019-C27
+  paper: reyfman2019
+  statement: CHI3L1- and SPP1-positive alveolar macrophages and CHI3L1-positive AT2 cells appear in fibrotic lungs, and two distinct alveolar macrophage populations coexist in the same anatomic niche.
+  quote: two distinct populations of alveolar macrophages coexist in the same anatomic niche
+  location: Fig. 7A-H; Results 'In Situ RNA Hybridization with Amplification ...'
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: exists
+  comparison: fibrotic vs donor lung (RNAscope)
+  genes:
+  - CHI3L1
+  - SPP1
+  - CD68
+  - SFTPC
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: tissue sections (Donor 1, IPF 1, IPF 4)
+  method: RNAscope with CD68/SFTPC markers
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: RNAscope on 3 subjects; spatial niche coexistence needs spatial data. The expression change itself is covered by the SPP1 and CHI3L1 DE claims.
+- id: reyfman2019-C28
+  paper: reyfman2019
+  statement: Fibrotic-lung alveolar macrophages express profibrotic proteins (CHI3L1, MARCKS, IL1RN, PLA2G7, MMP9, SPP1) only in a subpopulation, while donor alveolar macrophages do not stain.
+  quote: alveolar macrophages from normal lungs did not stain for these markers
+  location: Fig. 5E; Results 'Alveolar Macrophages'
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: fibrotic lung vs donor lung
+  genes:
+  - CHI3L1
+  - MARCKS
+  - IL1RN
+  - PLA2G7
+  - MMP9
+  - SPP1
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: tissue sections
+  method: immunohistochemistry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Protein staining; RNA-level equivalents are covered by the DE and state claims.

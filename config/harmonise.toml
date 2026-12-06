@@ -1,0 +1,85 @@
+# Harmonisation: the common schema of every harmonised dataset and the rules that label cell classes from marker
+# genes (oktopy.harmonise). Lung fibrosis field, human and mouse (decisions 2026-12-03).
+#
+# A loader (src/lfclaims/build/<dataset>.py) returns an AnnData with raw integer counts in X (cells x genes, gene
+# symbols as var_names: human symbols for human data, mouse symbols for mouse data) and the `obs` columns below
+# (values it cannot fill: NaN / "unknown"), plus AUTHOR_TO_CLASS mapping its author cell labels to `cell_classes`.
+# `donor` is the animal for mouse data; `stage` is days after injury (mouse), NaN for human; `pmi` is NaN (no
+# post-mortem interval in surgical or explant lung).
+
+obs = ["dataset", "donor", "sample", "region", "disease", "disease_raw", "sex", "age", "pmi", "stage",
+       "author_cell_type", "cell_class"]
+# species (human / mouse), age_group (mouse: young / aged), smoking (human, where released)
+donor_extras = ["species", "age_group", "smoking"]
+regions = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL", "blood"]
+# human: control / IPF / ILD_other / COPD; mouse: control / bleomycin / bleomycin_nintedanib / silica / Sftpc_I73T (config/contrasts.toml; silica and Sftpc_I73T added 2026-12-03 with the expanded set)
+diseases = ["control", "IPF", "ILD_other", "COPD", "bleomycin", "bleomycin_nintedanib", "silica", "Sftpc_I73T", "other"]
+cell_classes = ["AT1", "AT2", "Transitional epithelial", "Basal", "Secretory", "Ciliated", "Fibroblasts", "Myofibroblasts", "Smooth muscle", "Pericytes", "Mesothelial", "Endothelial", "Lymphatic endothelial", "Macrophages", "Monocytes", "Dendritic cells", "Mast cells", "Neutrophils", "T cells", "NK cells", "B cells", "Plasma cells", "Epithelial (other)", "Immune (other)", "Unknown"]
+# Sorted releases (obs `enrichment` = "sorted"; 2026-12-03): serezani2026 CD3+ T cells, mayr2024 and tsukui2024
+# mesenchyme, liang2022 epithelium. Their cells enter the pseudobulk only for these classes.
+sorted_classes = ["T cells", "Fibroblasts", "Myofibroblasts", "Smooth muscle", "Pericytes", "AT1", "AT2",
+                  "Transitional epithelial", "Basal", "Secretory", "Ciliated"]
+
+# Canonical markers of each class, human symbols then the mouse form of the same genes (a class needs >= 2 detected
+# genes, so each species finds its own). Transitional epithelial = aberrant basaloid / KRT8+ ADI / DATP / PATS.
+[markers]
+"AT1" = ["AGER", "RTKN2", "EMP2", "CLIC5", "HOPX", "Ager", "Rtkn2", "Emp2", "Clic5", "Hopx"]
+"AT2" = ["SFTPC", "SFTPA1", "LAMP3", "ABCA3", "NAPSA", "SLC34A2", "LPCAT1", "Sftpc", "Sftpa1", "Lamp3", "Abca3", "Napsa", "Slc34a2", "Lpcat1"]
+"Transitional epithelial" = ["KRT17", "KRT8", "CLDN4", "SPRR1A", "LGALS3", "Krt17", "Krt8", "Cldn4", "Sprr1a", "Lgals3"]
+"Basal" = ["KRT5", "TP63", "KRT15", "Krt5", "Tp63", "Krt15"]
+"Secretory" = ["SCGB1A1", "SCGB3A1", "SCGB3A2", "MUC5B", "BPIFB1", "Scgb1a1", "Scgb3a1", "Scgb3a2", "Muc5b", "Bpifb1"]
+"Ciliated" = ["FOXJ1", "TPPP3", "CAPS", "DNAH5", "Foxj1", "Tppp3", "Caps", "Dnah5"]
+"Fibroblasts" = ["COL1A2", "DCN", "LUM", "PDGFRA", "Col1a2", "Dcn", "Lum", "Pdgfra"]
+"Myofibroblasts" = ["CTHRC1", "POSTN", "ACTA2", "COL3A1", "Cthrc1", "Postn", "Acta2", "Col3a1"]
+"Smooth muscle" = ["MYH11", "DES", "CNN1", "ACTG2", "Myh11", "Des", "Cnn1", "Actg2"]
+"Pericytes" = ["PDGFRB", "RGS5", "HIGD1B", "KCNJ8", "Pdgfrb", "Rgs5", "Higd1b", "Kcnj8"]
+"Mesothelial" = ["MSLN", "UPK3B", "WT1", "Msln", "Upk3b", "Wt1"]
+"Endothelial" = ["PECAM1", "CLDN5", "VWF", "CDH5", "Pecam1", "Cldn5", "Vwf", "Cdh5"]
+"Lymphatic endothelial" = ["PROX1", "CCL21", "MMRN1", "PDPN", "Prox1", "Ccl21", "Mmrn1", "Pdpn"]
+"Macrophages" = ["CD68", "C1QA", "C1QB", "MARCO", "MRC1", "Cd68", "C1qa", "C1qb", "Marco", "Mrc1"]
+"Monocytes" = ["CD14", "FCN1", "S100A8", "VCAN", "LYZ", "Cd14", "S100a8", "Vcan", "Ly6c2", "Plac8", "Ccr2"]
+"Dendritic cells" = ["CD1C", "FCER1A", "CLEC9A", "CCR7", "CLEC10A", "Cd1c", "Fcer1a", "Clec9a", "Ccr7", "Clec10a"]
+"Mast cells" = ["TPSAB1", "CPA3", "KIT", "MS4A2", "Tpsab1", "Cpa3", "Kit", "Ms4a2", "Mcpt4"]
+"Neutrophils" = ["CSF3R", "CXCR2", "FCGR3B", "RETNLG", "Csf3r", "Cxcr2", "Fcgr3b", "Retnlg"]
+"T cells" = ["CD3E", "CD3D", "CD2", "TRAC", "Cd3e", "Cd3d", "Cd2", "Trac"]
+"NK cells" = ["NKG7", "GNLY", "KLRD1", "NCR1", "Nkg7", "Gnly", "Klrd1", "Ncr1"]
+"B cells" = ["MS4A1", "CD79A", "CD19", "CD79B", "Ms4a1", "Cd79a", "Cd19", "Cd79b"]
+"Plasma cells" = ["JCHAIN", "MZB1", "XBP1", "Jchain", "Mzb1", "Xbp1"]
+
+# One-step class call (no neuron subtypes in this field)
+[labelling]
+neuron_subtypes = []
+pan_neuronal = ""
+subtype_min_z = 0.5
+min_raw = 0.1
+precedence = {}
+
+[labelling.require_detect]
+# Classes whose markers ambient RNA fakes in droplet data (Scgb1a1, S100a8, Krt8 in mouse lung): a cluster takes them
+# only when a specific marker is detected in enough of its cells (decision 2026-12-03, after aran2019 came out 33%
+# Secretory and 30% Monocytes by markers)
+"Secretory" = { genes = ["SCGB1A1", "SCGB3A2", "Scgb1a1", "Scgb3a2"], min_fraction = 0.5 }
+"Transitional epithelial" = { genes = ["KRT17", "Cldn4", "Sprr1a"], min_fraction = 0.4 }
+"Monocytes" = { genes = ["FCN1", "VCAN", "Ly6c2", "Plac8"], min_fraction = 0.4 }
+"Neutrophils" = { genes = ["CSF3R", "FCGR3B", "Csf3r", "Retnlg"], min_fraction = 0.4 }
+"Mast cells" = { genes = ["CPA3", "TPSAB1", "Cpa3", "Mcpt4"], min_fraction = 0.3 }
+
+# Classes a marker cluster may take only in these regions (added 2026-12-03 with the blood and BAL sets: in blood,
+# platelets were called Lymphatic endothelial (MMRN1) and CD16+/CD14+ monocytes Macrophages). Tissue lineages stay in
+# lung tissue and airway; BAL keeps airway epithelium (ciliated, secretory, basal cells are real in lavage). Clusters
+# with no allowed class become Unknown. Datasets labelled by authors' labels are not affected.
+[labelling.region_only]
+"AT1" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"AT2" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"Transitional epithelial" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"Basal" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"Secretory" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"Ciliated" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]
+"Fibroblasts" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Myofibroblasts" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Smooth muscle" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Pericytes" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Mesothelial" = ["lung", "lung_more_affected", "lung_less_affected"]
+"Endothelial" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Lymphatic endothelial" = ["lung", "lung_more_affected", "lung_less_affected", "airway"]
+"Macrophages" = ["lung", "lung_more_affected", "lung_less_affected", "airway", "BAL"]

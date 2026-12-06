@@ -1,0 +1,877 @@
+# claims of strunz2020 (extracted 2026-12-03). Format: claims/SCHEMA.md, config/schema.toml
+- id: strunz2020-C01
+  paper: strunz2020
+  statement: T cells expand in whole mouse lung early after bleomycin injury, at day 3, relative to PBS controls.
+  quote: expansion of T cells early after injury at day 3
+  location: Fig. 1b; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: T cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS at day 3
+  genes: []
+  gene_source: text
+  reported_stat: relative frequency per mouse, bleomycin n=4 per time point vs PBS n=7; no test reported in text
+  unit_of_analysis: mice (cell frequencies per mouse)
+  method: boxplots of per-mouse relative frequencies
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Time point is the unit; later time points of this cell type not stated.
+- id: strunz2020-C02
+  paper: strunz2020
+  statement: Ly6c2+ monocytes are recruited from blood into mouse lung within the first weeks after bleomycin injury, so their share is higher than in PBS lungs.
+  quote: recruitment of Ly6c2+ monocytes from blood within the first weeks after injury
+  location: Fig. 1f; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Monocytes
+  cell_state: Ly6c2+ monocytes
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS, days 3-14 (first weeks)
+  genes:
+  - Ly6c2
+  gene_source: text
+  reported_stat: relative frequency per mouse, bleomycin n=4 per time point vs PBS n=7
+  unit_of_analysis: mice
+  method: boxplots of per-mouse relative frequencies
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Exact peak day not stated in text (see Fig. 1f).
+- id: strunz2020-C03
+  paper: strunz2020
+  statement: Arg1+ M2-like macrophages appear after bleomycin injury and peak in frequency at day 10.
+  quote: appearance of Arg1; +M2-macrophages peaking at day 10
+  location: Fig. 1c; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: Arg1+ M2-macrophages
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS, peak at day 10
+  genes:
+  - Arg1
+  gene_source: text
+  reported_stat: relative frequency per mouse, n=4 per time point vs 7 PBS; bulk deconvolution also enriched M2 macrophage markers at d14 (Fig. 2f,g)
+  unit_of_analysis: mice
+  method: boxplots of per-mouse relative frequencies
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Quote is verbatim including the stray semicolon from the source text.
+- id: strunz2020-C04
+  paper: strunz2020
+  statement: Acta2+ myofibroblasts form transiently after bleomycin injury, increasing in share relative to PBS lungs.
+  quote: transient formation of Acta2+ myofibroblasts
+  location: Fig. 1d; Supplementary Fig. 3; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: Acta2+ myofibroblasts
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS along the time course (peak around the fibrogenic phase)
+  genes:
+  - Acta2
+  gene_source: text
+  reported_stat: relative frequency per mouse, n=4 per time point vs 7 PBS
+  unit_of_analysis: mice
+  method: boxplots of per-mouse relative frequencies
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Authors call these myofibroblasts; peak day not stated in the text.
+- id: strunz2020-C05
+  paper: strunz2020
+  statement: An Mfge8+ resolution macrophage state appears in whole mouse lung and peaks in frequency at day 28 after bleomycin.
+  quote: appearance of a Mfge8+ resolution macrophage state peaking at day 28
+  location: Fig. 1e; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: Mfge8+ resolution macrophages
+  claim_type: composition
+  direction: up
+  comparison: bleomycin day 28 vs PBS
+  genes:
+  - Mfge8
+  gene_source: text
+  reported_stat: relative frequency per mouse, n=4 per time point vs 7 PBS
+  unit_of_analysis: mice
+  method: boxplots of per-mouse relative frequencies
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). '
+- id: strunz2020-C06
+  paper: strunz2020
+  statement: Across the whole-lung bleomycin time course, 6660 genes change significantly after injury in at least one of the resolved cell types.
+  quote: 6660 genes showed significant changes after injury in at least one cell type
+  location: Supplementary Data 2; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: bleomycin time points vs PBS, per cell type
+  genes: []
+  gene_source: Supplementary Data 2 (also theislab/LungInjuryRegeneration webtool)
+  reported_stat: 6660 genes, FDR < 0.1
+  unit_of_analysis: not stated in text (see Methods)
+  method: differential expression per cell type, FDR < 0.1
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Summary count only; gene-level claims need Supplementary Data 2. Direction NA because both up and down genes are included.
+- id: strunz2020-C07
+  paper: strunz2020
+  statement: Mouse alveolar epithelium contains an injury-induced Krt8+ transitional state (Krt8+ alveolar differentiation intermediate, ADI) with a distinct gene set that does not express AT1 or AT2 canonical markers highly and lies between AT2 and AT1 cells.
+  quote: marked by high expression of Keratin-8 (Krt8) and a highly distinct set of genes
+  location: Fig. 3a-e; Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI (Krt8+ alveolar differentiation intermediate)
+  claim_type: state_existence
+  direction: exists
+  comparison: Krt8+ ADI vs other alveolar epithelial states (AT2, activated AT2, AT1)
+  genes:
+  - Krt8
+  gene_source: Fig. 3e (top 50 DEGs); full ADI signature in Supplementary Data 3 and the authors' GitHub (theislab/LungInjuryRegeneration)
+  reported_stat: four alveolar clusters in whole-lung data; ADI cluster defined by top 50 DEGs
+  unit_of_analysis: cells (clusters)
+  method: subclustering of alveolar epithelium, marker genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Called ADI after RNA velocity placed it between activated AT2 and AT1. Same state is called DATP/PATS by other groups; the project maps all to Transitional epithelial.
+- id: strunz2020-C08
+  paper: strunz2020
+  statement: The Krt8+ ADI state expands after bleomycin injury, peaking in frequency in the fibrogenic phase (around days 10-14), and is absent or rare in PBS lungs.
+  quote: peaks in frequency during the fibrogenic phase of tissue repair
+  location: Fig. 3b; Fig. 4d; Introduction last paragraph and Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS, peak around days 10-14
+  genes:
+  - Krt8
+  gene_source: Supplementary Data 3 / GitHub (ADI markers)
+  reported_stat: cluster enriched in injured vs control in scRNA-seq; no per-mouse test given in the text
+  unit_of_analysis: cells in clusters; mice in the replicate plots
+  method: cluster frequency across time points
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Alveolar Krt8 immunostaining peak d10-14 (Fig. 3f,g) and mass spec (Fig. 3h) support this but are protein assays.
+- id: strunz2020-C09
+  paper: strunz2020
+  statement: In the epithelial-sorted high-resolution data, cells move towards the Krt8+ ADI state from day 2 after bleomycin and Krt8+ ADI cells remain present until about day 36, with return to baseline later.
+  quote: A continued presence of Krt8+ ADI cells was then seen until day 36
+  location: Fig. 4d; Supplementary Fig. 7; Results "A sky dive into epithelial cell transitions after injury"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: composition
+  direction: up
+  comparison: along the bleomycin time course (days 2-36 vs baseline and days 54)
+  genes:
+  - Krt8
+  gene_source: Supplementary Data 3 / GitHub (ADI markers)
+  reported_stat: density plots per time point, two mice per time point
+  unit_of_analysis: cells per time point (two mice each)
+  method: UMAP density per time point
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Only the time window is claimed; the tested direction is the increase after injury relative to baseline.
+- id: strunz2020-C10
+  paper: strunz2020
+  statement: Krt8 protein appears transiently in the alveolar space after bleomycin (peak around days 10-14, absent in uninjured and day 56 lungs except airways), seen by immunostaining, mass spectrometry and flow cytometry.
+  quote: transient de novo expression in lung parenchyma
+  location: Fig. 3f-i; Supplementary Fig. 5a
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: other
+  direction: up
+  comparison: bleomycin days 10-14 vs PBS and day 56
+  genes:
+  - Krt8
+  gene_source: text
+  reported_stat: Krt8 immunofluorescence n=4 per time point; MS log2 ratio n=3-7 vs 4 PBS; flow n=5 PBS vs 7 d10
+  unit_of_analysis: mice
+  method: immunofluorescence, mass spectrometry, flow cytometry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Protein and imaging readouts. The RNA-level appearance of the Krt8+ state is claim C08 (composition) and C07 (state).
+- id: strunz2020-C11
+  paper: strunz2020
+  statement: Activated AT2 cells in injured lung form a separate state marked by injury-induced genes such as Lcn2 and Il33, distinct from resting Sftpc+ AT2 cells.
+  quote: an activated AT2 state marked by injury-induced genes, such as Lcn2 and Il33
+  location: Fig. 3d,e; Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: activated AT2
+  claim_type: state_existence
+  direction: exists
+  comparison: activated AT2 vs resting AT2 (bleomycin vs PBS)
+  genes:
+  - Lcn2
+  - Il33
+  - Sftpc
+  gene_source: Fig. 3e; Supplementary Data 3
+  reported_stat: cluster markers
+  unit_of_analysis: cells (clusters)
+  method: subclustering and marker genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). '
+- id: strunz2020-C12
+  paper: strunz2020
+  statement: Krt8+ ADI cells are derived from activated AT2 cells and give rise to AT1 cells, as inferred from RNA velocity of alveolar epithelial cells after bleomycin.
+  quote: alveolar Krt8 high cells were derived from activated AT2 cells
+  location: Fig. 3c,d; Fig. 8a; Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT2; AT1
+  cell_state: Krt8+ ADI
+  claim_type: trajectory
+  direction: exists
+  comparison: along the authors' AT2 -> Krt8+ ADI -> AT1 RNA-velocity trajectory
+  genes:
+  - Krt8
+  - Sftpc
+  - Ager
+  gene_source: Supplementary Data 5 (1150 trajectory genes)
+  reported_stat: scVelo vectors; Ager unspliced/spliced ratio lower at d0, d36, d56 (100 cells) than other time points (1193 cells), Wilcoxon P < 1e-46
+  unit_of_analysis: cells
+  method: scVelo RNA velocity, pseudotime
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Cell-level statistics. Also whole-lung Fig. 3c. Direction field is exists (a trajectory claim); the contexts step decides which datasets carry a matching ordering.
+- id: strunz2020-C13
+  paper: strunz2020
+  statement: Krt8+ ADI cells have squamous, flattened morphology with lower sphericity than AT2 cells, and AT2 cells with upregulated Krt8 after injury are also flatter.
+  quote: Krt8+ cells showed a significantly reduced sphericity factor
+  location: Fig. 3j,k
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: other
+  direction: NA
+  comparison: Krt8+ cells vs AT2 cells in bleomycin lung (precision-cut slices)
+  genes:
+  - Krt8
+  - Sftpc
+  - Pdpn
+  gene_source: text
+  reported_stat: 21 cells per condition, PBS n=2, Bleo n=2; one-way ANOVA Dunnett p=0.0376, p<0.0001
+  unit_of_analysis: cells
+  method: one-way ANOVA with Dunnett post test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Morphology from confocal imaging; no RNA readout.
+- id: strunz2020-C14
+  paper: strunz2020
+  statement: Alveolar Krt8 expression is also increased in two other mouse injury models (neonatal hypoxia/hyperoxia with influenza A, and adult hyperoxia), so the Krt8+ ADI state is not specific to bleomycin.
+  quote: Alveolar Krt8 expression was increased in a model of neonatal hypoxia and hyperoxia
+  location: Supplementary Fig. 6a,b; Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: other
+  direction: up
+  comparison: injured vs control lungs in neonatal hypoxia/hyperoxia + influenza and adult hyperoxia models
+  genes:
+  - Krt8
+  gene_source: text
+  reported_stat: not given in text (supplementary figure)
+  unit_of_analysis: not stated
+  method: immunostaining
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; other injury models (non-bleomycin), immunostaining only. Not testable with bleomycin datasets; a dataset from hyperoxia or influenza lungs could test Krt8+ state signature.
+- id: strunz2020-C15
+  paper: strunz2020
+  statement: Krt8+ ADI cells are a specific source of profibrotic factors, with higher expression of Areg, Hbegf, Itgb6, Ctgf, Edn1 and Lgals3 than other alveolar epithelial states.
+  quote: Alveolar Krt8+ cells featured high expression of pro-fibrogenic proteins
+  location: Fig. 4f,g; Fig. 8g; Supplementary Fig. 5b-e; Results "Unique squamous Krt8+ cells in alveolar regeneration" and Discussion
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: state_existence
+  direction: up
+  comparison: Krt8+ ADI vs other alveolar epithelial cell states
+  genes:
+  - Areg
+  - Hbegf
+  - Itgb6
+  - Ctgf
+  - Edn1
+  - Lgals3
+  gene_source: text; Supplementary Data 3 (ADI markers)
+  reported_stat: Areg, Hbegf, Itgb6 validated at protein level by flow cytometry and immunostaining; others RNA only
+  unit_of_analysis: cells
+  method: cluster marker genes; flow cytometry; immunostaining
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Ctgf, Edn1, Lgals3 are named in the Discussion as sources; Areg, Hbegf, Itgb6 in the Results.
+- id: strunz2020-C16
+  paper: strunz2020
+  statement: Krt8+ ADI cells score high for epithelial-mesenchymal transition, MYC and oxidative phosphorylation hallmark gene sets compared with other epithelial cells.
+  quote: high scores for genes involved in epithelial–mesenchymal transition (EMT)
+  location: Fig. 4e,f; Results "A sky dive into epithelial cell transitions after injury"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: de_pathway
+  direction: up
+  comparison: Krt8+ ADI vs all other epithelial cell states
+  genes: []
+  gene_source: MSigDB Hallmark sets (EMT, MYC targets, oxidative phosphorylation), scoring in Fig. 4e
+  reported_stat: single-cell signature scores; enrichment terms significant in Fig. 4f
+  unit_of_analysis: cells
+  method: signature scoring; pathway enrichment of ADI signature
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Hallmark set members are public; the ADI signature itself is in Supplementary Data 3. Authors stress no real EMT to fibroblasts occurs (Discussion).
+- id: strunz2020-C17
+  paper: strunz2020
+  statement: Krt8+ ADI cells show p53 pathway and TNFA-via-NFkB activation and transcriptional features of cellular senescence compared with other epithelial cells.
+  quote: feature p53 and NFkB activation and display transcriptional features of cellular senescence
+  location: Fig. 4e,f; Abstract
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: de_pathway
+  direction: up
+  comparison: Krt8+ ADI vs all other epithelial cell states
+  genes:
+  - Trp53inp1
+  - Nupr1
+  - Atf4
+  gene_source: MSigDB Hallmark p53 and TNFA_SIGNALING_VIA_NFKB; senescence set as in Fig. 4e; Supplementary Data 3
+  reported_stat: single-cell signature scores; wound healing, angiogenesis and p53 terms significantly enriched (Fig. 4f)
+  unit_of_analysis: cells
+  method: signature scoring; pathway enrichment of ADI signature
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Gene names listed are regulators the authors tie to this programme (Fig. 6h, 8g), not the full gene set.
+- id: strunz2020-C18
+  paper: strunz2020
+  statement: The Krt8+ ADI state has its largest number of receptor-ligand pairs with fibroblasts, macrophages and capillary endothelial cells, a distinct communication network with mesenchyme and macrophages.
+  quote: the Krt8+ ADI show their largest number of receptor-ligand pairs with fibroblasts, macrophages
+  location: Fig. 4g; Supplementary Data 6; Results "A sky dive into epithelial cell transitions after injury"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; Fibroblasts; Macrophages; Endothelial
+  cell_state: Krt8+ ADI
+  claim_type: communication
+  direction: enriched
+  comparison: Krt8+ ADI vs other epithelial states, as senders/receivers with other cell types
+  genes: []
+  gene_source: Supplementary Data 6 (receptor-ligand pairs)
+  reported_stat: counts of receptor-ligand pairs between marker genes; no statistical test
+  unit_of_analysis: cell-type marker sets
+  method: receptor-ligand pair counting on cell-type markers
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Text refers to Fig. 4f but the network is Fig. 4g.
+- id: strunz2020-C19
+  paper: strunz2020
+  statement: Krt8+ ADI cells specifically express Edn1 (not AT1), signalling to capillary endothelial cells via Ednrb, and express Plaur (not AT1), binding endothelial Serpine1; AT1 cells instead express Vegfa and Sema3e ligands for endothelial Flt1 and Nrp1/2.
+  quote: the capillary ECs received signals via the endothelin-receptor (Ednrb)
+  location: Fig. 4h,i; Results "A sky dive into epithelial cell transitions after injury"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT1; Endothelial
+  cell_state: Krt8+ ADI
+  claim_type: communication
+  direction: NA
+  comparison: Krt8+ ADI vs AT1 in the endothelial-cell connectome
+  genes:
+  - Edn1
+  - Ednrb
+  - Plaur
+  - Serpine1
+  - Vegfa
+  - Sema3e
+  - Flt1
+  - Nrp1
+  - Nrp2
+  gene_source: text
+  reported_stat: average log2 fold change of ligands/receptors, no test given
+  unit_of_analysis: cell-type marker sets
+  method: receptor-ligand connectome with log2FC
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Text cites Fig. 4g,h; figure legend assigns receptors to 4h and ligands to 4i.
+- id: strunz2020-C20
+  paper: strunz2020
+  statement: A subset of airway club cells expresses MHC-II genes (H2-Ab1) and Cst3, forming a distinct MHC-II+ club cell state that is not a doublet artefact and is highly connected to alveolar cell identities after injury.
+  quote: Cluster 10, however, was highly distinct and surprisingly marked by high expression of MHC-II
+  location: Fig. 5a-i; Results "Involvement of airway stem cells in alveolar regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: MHC-II+ club cells (cluster 10)
+  claim_type: state_existence
+  direction: exists
+  comparison: MHC-II+ club cells vs club and activated club cells
+  genes:
+  - H2-Ab1
+  - Cst3
+  - Scgb1a1
+  gene_source: Fig. 5e; Supplementary Data 3
+  reported_stat: three club clusters; doublet simulation excluded artefact; Cst3/CC10 co-stain in n=3 bleo mice
+  unit_of_analysis: cells (clusters)
+  method: Louvain clustering, PAGA, in silico doublet simulation, immunofluorescence
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Authors equate it with the H2-K1-high progenitors of a prior report.
+- id: strunz2020-C21
+  paper: strunz2020
+  statement: Club cells split into a resting club state and an activated club state that appears after injury.
+  quote: termed club and club activated
+  location: Fig. 5c,d,h; Results "Involvement of airway stem cells in alveolar regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: activated club cells (cluster 8)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin time points vs baseline (activated club vs club)
+  genes: []
+  gene_source: Fig. 5h (annotation enrichment); Supplementary Data 3
+  reported_stat: annotation enrichment score, FDR < 5%
+  unit_of_analysis: cells
+  method: Louvain clustering; annotation enrichment
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Enrichment after injury is read from cluster time-point composition.
+- id: strunz2020-C22
+  paper: strunz2020
+  statement: Both AT2 cells and MHC-II+ club cells (airway) converge transcriptionally on the Krt8+ ADI state, with AT2 conversion preceding the MHC-II+ club conversion by about one week.
+  quote: airway and alveolar stem cells converge on a unique Krt8 + transitional stem cell state
+  location: Fig. 6a-e; Abstract; Results "Transcriptional convergence of alveolar and airway stem cells"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT2; Secretory
+  cell_state: Krt8+ ADI
+  claim_type: trajectory
+  direction: exists
+  comparison: along the authors' AT2 and MHC-II+ club -> Krt8+ ADI trajectories
+  genes:
+  - Scgb1a1
+  - Krt8
+  - Sftpc
+  - H2-Ab1
+  gene_source: Supplementary Data 4 (3036 trajectory genes)
+  reported_stat: velocity-based terminal state likelihood, Gaussian mixture bridges; AT2 bridge peaks about one week before club bridge
+  unit_of_analysis: cells
+  method: scVelo, diffusion map, terminal-state likelihood
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Computational inference; lineage-tracing support is claim C23.
+- id: strunz2020-C23
+  paper: strunz2020
+  statement: Approximately half of alveolar Krt8+ ADI cells derive from Sftpc-CreERT2-labelled AT2 cells or Sox2-CreERT2-labelled airway cells, and around 40% of newly formed AT1 cells are airway-derived after bleomycin.
+  quote: approximately half of the alveolar Krt8+ ADI cells were derived from either Sftpc-CreERT2
+  location: Fig. 7a-f; Supplementary Fig. 10c-f; Results "Transcriptional convergence of alveolar and airway stem cells"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: other
+  direction: NA
+  comparison: lineage-labelled vs unlabelled Krt8+ ADI cells (Sftpc-CreERT2, Sox2-CreERT2) after bleomycin
+  genes: []
+  gene_source: text
+  reported_stat: Sftpc-CreERT2 n cells=1382, Sox2-CreERT2 n cells=1833; n=2 mice per tracer; EdU chase n=2 mice
+  unit_of_analysis: large lung regions, 2 mice per tracer
+  method: lineage tracing with immunostaining
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Lineage tracing without RNA; the RNA-velocity prediction is claim C22.
+- id: strunz2020-C24
+  paper: strunz2020
+  statement: Along the AT2 and MHC-II+ club cell trajectories towards Krt8+ ADI, the lineage identity transcription factors Nkx2-1, Foxp2, Cebpa and (in AT2 conversion) Etv5 decline to a minimum at the Krt8+ ADI state.
+  quote: gradual decline in expression of the Homeobox protein Nkx-2.1
+  location: Fig. 6h; Results "Transcriptional convergence of alveolar and airway stem cells"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT2; Secretory
+  cell_state: Krt8+ ADI
+  claim_type: trajectory
+  direction: down
+  comparison: along the authors' AT2 and MHC-II+ club -> Krt8+ ADI trajectories
+  genes:
+  - Nkx2-1
+  - Foxp2
+  - Cebpa
+  - Etv5
+  gene_source: Supplementary Data 4
+  reported_stat: smoothed expression with 95% CI along pseudotime
+  unit_of_analysis: cells
+  method: trajectory differential expression (smoothing fit)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Direction is relative to progress toward Krt8+ ADI; also testable as lower expression in Krt8+ ADI than AT2.
+- id: strunz2020-C25
+  paper: strunz2020
+  statement: Along the trajectories towards Krt8+ ADI, Gata6 rises gradually, and Nupr1, Sox4 and Kdm5c increase and peak at the Krt8+ ADI signature.
+  quote: gradual increase in one of the master regulators of AT1 cell differentiation Gata6
+  location: Fig. 6h; Results "Transcriptional convergence of alveolar and airway stem cells"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT2; Secretory
+  cell_state: Krt8+ ADI
+  claim_type: trajectory
+  direction: up
+  comparison: along the authors' AT2 and MHC-II+ club -> Krt8+ ADI trajectories
+  genes:
+  - Gata6
+  - Nupr1
+  - Sox4
+  - Kdm5c
+  gene_source: Supplementary Data 4
+  reported_stat: smoothed expression with 95% CI along pseudotime
+  unit_of_analysis: cells
+  method: trajectory differential expression (smoothing fit)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Direction is relative to progress toward Krt8+ ADI.
+- id: strunz2020-C26
+  paper: strunz2020
+  statement: 'During Krt8+ ADI to AT1 differentiation, gene expression moves through four phases: MYC-target growth, p53 and unfolded protein response with peak Krt8 (Trp53inp1, Atf4), a pre-AT1 stage with falling Krt8 signature and EMT-like genes (Sox4, Wwtr1, Ctnnb1, Itgb6, Ctgf, Myh9), and mature AT1 cells (Hopx, Gata6, Wwc1, Fgf1, Npnt, Agrn).'
+  quote: The differentiation trajectory was split in four phases
+  location: Fig. 8f,g; Results "Cell state trajectory model of AT1 cell regeneration"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT1
+  cell_state: Krt8+ ADI; pre-AT1
+  claim_type: trajectory
+  direction: exists
+  comparison: along the authors' Krt8+ ADI -> AT1 pseudotime
+  genes:
+  - Trp53inp1
+  - Atf4
+  - Sox4
+  - Wwtr1
+  - Ctnnb1
+  - Itgb6
+  - Ctgf
+  - Myh9
+  - Hopx
+  - Gata6
+  - Wwc1
+  - Fgf1
+  - Npnt
+  - Agrn
+  gene_source: Supplementary Data 5 (1150 genes)
+  reported_stat: 1150 significantly regulated genes along trajectory
+  unit_of_analysis: cells
+  method: pseudotime model and trajectory differential expression
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Pre-AT1 and phase boundaries are the authors' own; testing needs an ordered Krt8+ ADI to AT1 axis in the dataset.
+- id: strunz2020-C27
+  paper: strunz2020
+  statement: Terminally differentiated AT1 cells express Hopx, Gata6, Wwc1 and the matrix and growth factor genes Fgf1, Npnt and Agrn, and mature AT1 cells (not Krt8+ ADI) express the angiogenic morphogens Vegfa and Sema3e.
+  quote: Terminally differentiated AT1 cells were characterized by high expression of the transcription factors Hopx
+  location: Fig. 8g; Discussion; Results "Cell state trajectory model of AT1 cell regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT1
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: AT1 vs Krt8+ ADI and other alveolar cells
+  genes:
+  - Hopx
+  - Gata6
+  - Wwc1
+  - Fgf1
+  - Npnt
+  - Agrn
+  - Vegfa
+  - Sema3e
+  gene_source: text; Supplementary Data 5
+  reported_stat: smoothed expression along pseudotime
+  unit_of_analysis: cells
+  method: pseudotime gene expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; epithelial-sorted (EpCam+) high-resolution Drop-seq data set, 18 time points d1-d54 after bleomycin, two mice per time point. Genes are AT1 markers; a standard marker-recovery check.
+- id: strunz2020-C28
+  paper: strunz2020
+  statement: Wnt/beta-catenin/TCF inhibition of isolated AT2 cells in vitro reduces induction of Krt8 and of the AT1 marker Pdpn compared with controls.
+  quote: inhibition of Wnt/β-catenin/TCF-mediated transcription, which significantly reduced the induction of Krt8 expression
+  location: Supplementary Fig. 12, 13; Results "Cell state trajectory model of AT1 cell regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: ''
+  claim_type: other
+  direction: down
+  comparison: Wnt inhibitor vs control in isolated AT2 cells in vitro
+  genes:
+  - Krt8
+  - Pdpn
+  gene_source: text
+  reported_stat: not given in text
+  unit_of_analysis: not stated
+  method: in vitro AT2-to-AT1 differentiation with inhibitor
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; in vitro experiment, no matching dataset readout.
+- id: strunz2020-C29
+  paper: strunz2020
+  statement: Krt8+ ADI cells show nuclear YAP (active Yap/Taz signalling) but lack pSMAD2 staining, whereas pSMAD2 marks Acta2+ myofibroblasts in fibrotic areas.
+  quote: high levels of nuclear YAP in Krt8+ ADI cells
+  location: Supplementary Fig. 5f-i; Results "Unique squamous Krt8+ cells in alveolar regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: other
+  direction: NA
+  comparison: Krt8+ ADI vs myofibroblasts (staining)
+  genes:
+  - Yap1
+  - Smad2
+  gene_source: text
+  reported_stat: immunostaining, not quantified in text
+  unit_of_analysis: not stated
+  method: immunostaining
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Protein-level activity (nuclear localisation, phospho-protein); no direct RNA readout.
+- id: strunz2020-C30
+  paper: strunz2020
+  statement: Human KRT5-/KRT17+ aberrant basaloid cells appear in IPF lungs and are absent from control lungs in re-analysed human epithelial single-cell data.
+  quote: appearance of a disease specific cell state termed aberrant KRT5−/KRT17+ basaloid cell
+  location: Fig. 9a,b; Results "Aberrant persistence of Krt8+ ADI is linked to fibrosis"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: aberrant KRT5-/KRT17+ basaloid cells
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes:
+  - KRT5
+  - KRT17
+  gene_source: Fig. 9a,b re-analysis of GSE135893; signature genes in Supplementary Data 3 or authors' GitHub (to verify)
+  reported_stat: UMAP of epithelial cells by disease status; no test
+  unit_of_analysis: cells
+  method: re-analysis of public scRNA-seq (GSE135893), epithelial subset
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: human; re-analysed public data (Habermann et al. 2020). Human claim kept separate from mouse. Statement is a state presence rather than a tested proportion.
+- id: strunz2020-C31
+  paper: strunz2020
+  statement: Airway epithelial cell types are relatively increased in IPF lungs compared with controls in the re-analysed human epithelial data.
+  quote: a relative increase of airway epithelial cell types in lung fibrosis (IPF)
+  location: Fig. 9a,b legend
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Basal; Secretory; Ciliated
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes: []
+  gene_source: GSE135893
+  reported_stat: UMAP by disease status; no test
+  unit_of_analysis: cells
+  method: re-analysis of public scRNA-seq (GSE135893)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: human; re-analysed public data. Airway cell types not individually named in the text; mapped to Basal, Secretory, Ciliated.
+- id: strunz2020-C32
+  paper: strunz2020
+  statement: Mouse Krt8+ ADI cells score very high for the human KRT5-/KRT17+ basaloid signature, and human KRT5-/KRT17+ basaloid cells are the epithelial human state most closely related to mouse Krt8+ ADI.
+  quote: Krt8+ ADI cells described in this work are very similar to KRT5-/KRT17+ cells in IPF
+  location: Fig. 9c,e; Results "Aberrant persistence of Krt8+ ADI is linked to fibrosis"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI; aberrant KRT5-/KRT17+ basaloid cells
+  claim_type: state_existence
+  direction: exists
+  comparison: human basaloid signature scored in mouse Krt8+ ADI vs other mouse epithelial states
+  genes:
+  - KRT5
+  - KRT17
+  gene_source: human basaloid signature from re-analysis of GSE135893 (Fig. 9a,b); Supplementary Data 3 or authors' GitHub (to verify)
+  reported_stat: matchScore similarity matrix across species (Fig. 9e)
+  unit_of_analysis: cells (signature scores); cell states (matchScore)
+  method: signature scoring and matchScore across species
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: cross-species (human signature in mouse data). In a human dataset the test is whether basaloid markers co-express with ADI markers.
+- id: strunz2020-C33
+  paper: strunz2020
+  statement: The persistent AT2-derived cell state of Cdc42-deleted mice with progressive fibrosis after pneumonectomy shares the Krt8+ ADI gene expression signature, suggesting persistence of Krt8+ ADI mediates progressive fibrosis.
+  quote: very similar if not identical to the Krt8+ ADI cells
+  location: Fig. 9d; Results "Aberrant persistence of Krt8+ ADI is linked to fibrosis"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Krt8+ ADI
+  claim_type: state_existence
+  direction: exists
+  comparison: published Cdc42-knockout AT2-derived state signature scored in mouse Krt8+ ADI
+  genes: []
+  gene_source: signature downloaded from GEO (from the Cdc42 study cited as ref 44); not listed in text
+  reported_stat: signature scores on epithelial UMAP (Fig. 9d)
+  unit_of_analysis: cells
+  method: signature scoring
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; re-analysed published signature. Persistence-to-fibrosis link is an interpretation; only the similarity is a data result.
+- id: strunz2020-C34
+  paper: strunz2020
+  statement: KRT8 protein is absent from the alveolar space of non-injured human control lungs but strongly expressed in alveolar epithelium in ARDS and in fibrotic ILD lungs (IPF, IPAF, EAA, sarcoidosis).
+  quote: very strong alveolar KRT8 expression in human acute respiratory distress syndrome
+  location: Fig. 9f-h; Results "Aberrant persistence of Krt8+ ADI is linked to fibrosis"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT8+ alveolar cells
+  claim_type: other
+  direction: up
+  comparison: ILD or ARDS vs control (non-injured lung)
+  genes:
+  - KRT8
+  gene_source: text
+  reported_stat: controls n=7 patients (36 areas); IPF n=3; IPAF, EAA, sarcoidosis, ARDS n=1 each; one-way ANOVA ***p<0.0001, **p=0.0041
+  unit_of_analysis: areas (pooled from few patients)
+  method: one-way ANOVA on immunofluorescence intensity
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human; immunostaining. ARDS n=2 in text but n=1 in the Fig. 9h legend. RNA-level analogue (KRT8 in epithelial cells, IPF vs control) is not stated by the authors.
+- id: strunz2020-C35
+  paper: strunz2020
+  statement: KRT8 and KRT17 are co-expressed in flat epithelial cells and bronchiolized epithelia in fibrotic areas of IPF lungs but not in controls.
+  quote: co-expression in both flat epithelial cells and bronchiolized epithelia
+  location: Fig. 9i
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT8+/KRT17+ cells
+  claim_type: other
+  direction: up
+  comparison: IPF vs control
+  genes:
+  - KRT8
+  - KRT17
+  gene_source: text
+  reported_stat: representative images, 2 IPF and 2 control patients
+  unit_of_analysis: patients (representative)
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human; immunostaining only, two patients per group.
+- id: strunz2020-C36
+  paper: strunz2020
+  statement: Whole-lung receptor-ligand communication between macrophages and fibroblasts, and of both with alveolar epithelium, is altered after bleomycin injury.
+  quote: considerable alterations in possible communication routes between macrophages and fibroblasts
+  location: Fig. 1g,h; Results "A time-resolved single cell analysis of lung regeneration"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Fibroblasts; AT1; AT2
+  cell_state: ''
+  claim_type: communication
+  direction: NA
+  comparison: bleomycin time course vs PBS
+  genes: []
+  gene_source: Supplementary Data 6 (receptor-ligand pairs; see also Fig. 1g,h)
+  reported_stat: proportion of receptor-ligand pairs with altered expression after injury, no test
+  unit_of_analysis: cell-type marker sets
+  method: receptor-ligand mapping with differential expression
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal/intratracheal (female C57BL/6J, whole-lung Drop-seq; six time points d3-d28 plus PBS). Not directional; weakly specific.

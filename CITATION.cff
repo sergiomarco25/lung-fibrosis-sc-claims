@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this claim store, please cite it as below."
+title: "Lung fibrosis single-cell claim store"
+abstract: >-
+  Published conclusions of single-cell studies of lung fibrosis (human IPF and other fibrotic interstitial lung
+  disease; mouse bleomycin and other models), extracted as structured claims, re-tested donor-level across 26
+  harmonised public datasets, rated for certainty, and served as an atlas, a knowledge graph and an MCP server.
+  First pass. Built with oktopy (https://github.com/sergiomarco25/oktopy), the engine of the PD and AD single-cell
+  claim stores (https://github.com/sergiomarco25/pd-sc-claims, https://github.com/sergiomarco25/ad-sc-claims).
+type: software
+authors:
+  - family-names: "Marco Salas"
+    given-names: "Sergio"
+repository-code: "https://github.com/sergiomarco25/lung-fibrosis-sc-claims"
+url: "https://sergiomarco25.github.io/lung-fibrosis-sc-claims/"
+license: Apache-2.0
+keywords:
+  - lung fibrosis
+  - idiopathic pulmonary fibrosis
+  - interstitial lung disease
+  - single-cell
+  - replication
+  - meta-analysis
+  - knowledge graph

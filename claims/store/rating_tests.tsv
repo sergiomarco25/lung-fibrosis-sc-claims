@@ -1,0 +1,1089 @@
+claim_id	dataset	role	template_used	outcome	z	zo	n_case	n_ref	n_tests	cohort	flag	weight	d	se_d	conv
+adams2020-C01	pittsburgh	replication	composition_clr	reproduced	3.4723	3.4723	7.0	14.0	1.0	pittsburgh		0.0994	1.6074	0.5252	two-group
+adams2020-C01	natri2024	replication	composition_clr	reproduced	7.3261	7.3261	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1986	1.5519	0.241	two-group
+adams2020-C01	vannan2025	replication	composition_clr	reproduced	2.2386	2.2386	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1147	0.9871	0.4665	two-group
+adams2020-C01	derooij2023	replication	composition_clr	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1048	-0.3423	0.5032	two-group
+adams2020-C01	ediga2025	replication	composition_clr	reproduced	2.6743	2.6743	18.0	11.0	1.0	ediga2025		0.1335	1.0235	0.4056	two-group
+adams2020-C01	angeleslopez2025	replication	composition_clr	direction_only	1.3376	1.3376	6.0	9.0	1.0	angeleslopez2025		0.0954	0.705	0.5425	two-group
+adams2020-C01	reyfman2019	replication	composition_clr	direction_only	1.6023	1.6023	4.0	8.0	1.0	reyfman2019		0.0753	0.9812	0.6443	two-group
+adams2020-C01	adams2020	source	composition_clr	reproduced	5.3713	5.3713	32.0	28.0	1.0	adams2020		0.1782	1.39	0.2882	two-group
+adams2020-C02	pittsburgh	replication	composition_clr	direction_only	1.914	1.914	7.0	14.0	1.0	pittsburgh		0.071	0.886	0.4827	two-group
+adams2020-C02	natri2024	replication	composition_clr	reproduced	2.5543	2.5543	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3559	0.5411	0.2156	two-group
+adams2020-C02	vannan2025	replication	composition_clr	direction_only	0.2487	0.2487	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.085	0.1097	0.4413	two-group
+adams2020-C02	derooij2023	replication	composition_clr	direction_only	0.4098	0.4098	6.0	12.0	1.0	derooij2023		0.0659	0.2049	0.5012	two-group
+adams2020-C02	ediga2025	replication	composition_clr	reproduced	2.3148	2.3148	18.0	11.0	1.0	ediga2025		0.1034	0.8859	0.4	two-group
+adams2020-C02	adams2020	source	composition_clr	reproduced	3.9933	3.9933	32.0	28.0	1.0	adams2020		0.2181	1.0334	0.2754	two-group
+adams2020-C02	angeleslopez2025	replication	composition_clr	direction_only	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0581	0.4546	0.5335	two-group
+adams2020-C02	reyfman2019	replication	composition_clr	direction_only	0.9008	0.9008	4.0	8.0	1.0	reyfman2019		0.0427	0.5516	0.6226	two-group
+adams2020-C03	pittsburgh	replication	state_share	reproduced	3.8829	3.8829	7.0	13.0	1.0	pittsburgh	transferred state labels	0.0633	1.8204	0.5501	two-group
+adams2020-C03	natri2024	replication	state_share	reproduced	4.853	4.853	37.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3514	1.0617	0.2334	two-group
+adams2020-C03	vannan2025	replication	state_share	direction_only	1.3147	1.3147	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0946	0.5797	0.4499	two-group
+adams2020-C03	derooij2023	replication	state_share	reproduced	2.2499	2.2499	6.0	12.0	1.0	derooij2023	transferred state labels	0.0672	1.1249	0.534	two-group
+adams2020-C03	ediga2025	replication	state_share	reproduced	2.5395	2.5395	18.0	11.0	1.0	ediga2025	transferred state labels	0.1177	0.9719	0.4034	two-group
+adams2020-C03	adams2020	source	state_share	reproduced	4.3731	4.3731	32.0	20.0	1.0	adams2020		0.1991	1.2465	0.3101	two-group
+adams2020-C03	angeleslopez2025	replication	state_share	direction_only	1.2165	1.2165	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0657	0.6412	0.5399	two-group
+adams2020-C03	reyfman2019	replication	state_share	reproduced	2.4052	2.4052	4.0	8.0	1.0	reyfman2019	transferred state labels	0.0411	1.4729	0.6822	two-group
+adams2020-C04	pittsburgh	replication	composition_clr	reproduced	-4.1422	4.1422	7.0	14.0	1.0	pittsburgh		0.0635	1.9175	0.5494	two-group
+adams2020-C04	natri2024	replication	composition_clr	reproduced	-6.0188	6.0188	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3563	1.275	0.232	two-group
+adams2020-C04	vannan2025	replication	composition_clr	reproduced	-3.8021	3.8021	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0733	1.6766	0.5112	two-group
+adams2020-C04	derooij2023	replication	composition_clr	reproduced	-2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.0672	1.1249	0.534	two-group
+adams2020-C04	ediga2025	replication	composition_clr	reproduced	-4.2924	4.2924	18.0	11.0	1.0	ediga2025		0.0993	1.6427	0.4393	two-group
+adams2020-C04	adams2020	source	composition_clr	reproduced	-5.075	5.075	32.0	28.0	1.0	adams2020		0.2357	1.3133	0.2852	two-group
+adams2020-C04	angeleslopez2025	replication	composition_clr	direction_only	-1.8362	1.8362	6.0	9.0	1.0	angeleslopez2025		0.062	0.9677	0.5559	two-group
+adams2020-C04	reyfman2019	replication	composition_clr	reproduced	-2.1933	2.1933	4.0	8.0	1.0	reyfman2019		0.0426	1.3431	0.6709	two-group
+adams2020-C05	pittsburgh	replication	composition_clr	reproduced	-3.5931	3.5931	7.0	14.0	1.0	pittsburgh		0.0595	1.6633	0.5293	two-group
+adams2020-C05	natri2024	replication	composition_clr	reproduced	-6.075	6.075	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3089	1.2869	0.2323	two-group
+adams2020-C05	vannan2025	replication	composition_clr	reproduced	-3.3046	3.3046	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.068	1.4572	0.495	two-group
+adams2020-C05	derooij2023	replication	composition_clr	reproduced	-2.1444	2.1444	6.0	12.0	1.0	derooij2023		0.0591	1.0722	0.531	two-group
+adams2020-C05	blumhagen2026	replication	composition_clr	direction_only	-1.5662	1.5662	15.0	13.0	1.0	blumhagen2026		0.1112	0.5935	0.3871	two-group
+adams2020-C05	ediga2025	replication	composition_clr	reproduced	-3.798	3.798	18.0	11.0	1.0	ediga2025		0.0912	1.4535	0.4277	two-group
+adams2020-C05	adams2020	source	composition_clr	reproduced	-4.8823	4.8823	32.0	28.0	1.0	adams2020		0.2077	1.2634	0.2833	two-group
+adams2020-C05	angeleslopez2025	replication	composition_clr	direction_only	-1.4587	1.4587	6.0	9.0	1.0	angeleslopez2025		0.056	0.7688	0.5454	two-group
+adams2020-C05	reyfman2019	replication	composition_clr	reproduced	-1.9731	1.9731	4.0	8.0	1.0	reyfman2019		0.0383	1.2083	0.6602	two-group
+adams2020-C06	natri2024	replication	de_genes	reproduced	3.5887	3.5887	14.0	28.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3178	1.1747	0.3515	two-group
+adams2020-C06	vannan2025	replication	de_genes	reproduced	3.6599	3.6599	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1531	1.6139	0.5064	two-group
+adams2020-C06	derooij2023	replication	de_genes	direction_only	1.5157	1.5157	5.0	12.0	1.0	derooij2023		0.1298	0.8068	0.55	two-group
+adams2020-C06	ediga2025	replication	de_genes	reproduced	3.6221	3.6221	17.0	11.0	1.0	ediga2025		0.2125	1.4016	0.4299	two-group
+adams2020-C06	adams2020	source	de_genes	reproduced	3.6625	3.6625	6.0	10.0	1.0	adams2020		0.1038	1.8913	0.6152	two-group
+adams2020-C06	angeleslopez2025	replication	de_genes	direction_only	1.2561	1.2561	3.0	9.0	1.0	angeleslopez2025		0.0829	0.8374	0.6882	two-group
+adams2020-C07	jaeger2022	replication	state_existence	reproduced	16.1869	16.1869	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+adams2020-C07	natri2024	replication	state_existence	direction_only	52.5914	52.5914	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+adams2020-C07	vannan2025	replication	state_existence	reproduced	7.3436	7.3436	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+adams2020-C07	ediga2025	replication	state_existence	reproduced	47.283	47.283	29.0	0.0	1.0	ediga2025		0.1749			
+adams2020-C07	adams2020	source	state_existence	direction_only	25.4785	25.4785	39.0	0.0	1.0	adams2020		0.2028			
+adams2020-C08	jaeger2022	replication	state_existence	direction_only	0.1798	0.1798	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+adams2020-C08	natri2024	replication	state_existence	direction_only	27.7768	27.7768	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+adams2020-C08	vannan2025	replication	state_existence	direction_only	4.2008	4.2008	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+adams2020-C08	ediga2025	replication	state_existence	reproduced	21.1601	21.1601	29.0	0.0	1.0	ediga2025		0.1749			
+adams2020-C08	adams2020	source	state_existence	direction_only	5.9015	5.9015	39.0	0.0	1.0	adams2020		0.2028			
+adams2020-C09	jaeger2022	replication	state_existence	direction_only	3.9988	3.9988	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+adams2020-C09	natri2024	replication	state_existence	reproduced	16.5345	16.5345	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+adams2020-C09	vannan2025	replication	state_existence	direction_only	1.0955	1.0955	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+adams2020-C09	ediga2025	replication	state_existence	reproduced	10.2751	10.2751	29.0	0.0	1.0	ediga2025		0.1749			
+adams2020-C09	adams2020	source	state_existence	direction_only	4.6144	4.6144	39.0	0.0	1.0	adams2020		0.2028			
+adams2020-C10	adams2020	source	state_share	reproduced	2.279	2.279	32.0	17.0	1.0	adams2020		1.0	0.684	0.308	two-group
+adams2020-C11	natri2024	replication	state_genes_shift	reproduced	5.3751	5.3751	27.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4592	1.6642	0.3568	two-group
+adams2020-C11	vannan2025	replication	state_genes_shift	reproduced	3.5889	3.5889	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2301	1.5825	0.5041	two-group
+adams2020-C11	ediga2025	replication	state_genes_shift	reproduced	4.0677	4.0677	18.0	11.0	1.0	ediga2025		0.3106	1.5567	0.4339	two-group
+adams2020-C13	jaeger2022	replication	state_existence	reproduced	16.9838	16.9838	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+adams2020-C13	natri2024	replication	state_existence	direction_only	54.7573	54.7573	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+adams2020-C13	vannan2025	replication	state_existence	reproduced	6.6867	6.6867	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+adams2020-C13	ediga2025	replication	state_existence	reproduced	50.6722	50.6722	29.0	0.0	1.0	ediga2025		0.1749			
+adams2020-C13	adams2020	source	state_existence	direction_only	30.7648	30.7648	39.0	0.0	1.0	adams2020		0.2028			
+adams2020-C14	pittsburgh	replication	state_share	reproduced	3.5089	3.5089	7.0	12.0	1.0	pittsburgh	transferred state labels	0.0915	1.6688	0.5472	two-group
+adams2020-C14	natri2024	replication	state_share	reproduced	5.4761	5.4761	33.0	38.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3997	1.303	0.2619	two-group
+adams2020-C14	derooij2023	replication	state_share	reproduced	2.4712	2.4712	6.0	12.0	1.0	derooij2023	transferred state labels	0.0937	1.2356	0.5407	two-group
+adams2020-C14	ediga2025	replication	state_share	direction_only	1.7405	1.7405	17.0	11.0	1.0	ediga2025		0.1737	0.6735	0.3973	two-group
+adams2020-C14	adams2020	source	state_share	reproduced	5.0245	5.0245	27.0	13.0	1.0	adams2020		0.1828	1.6962	0.3872	two-group
+adams2020-C14	angeleslopez2025	replication	state_share	reproduced	2.7707	2.7707	4.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0586	1.665	0.6839	two-group
+adams2020-C15	adams2020	source	state_share	reproduced	4.5189	4.5189	27.0	12.0	1.0	adams2020		1.0	1.5678	0.3897	two-group
+adams2020-C17	pittsburgh	replication	state_existence	reproduced	41.7123	41.7123	36.0	0.0	1.0	pittsburgh		0.1118			
+adams2020-C17	natri2024	replication	state_existence	reproduced	53.7468	53.7468	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1928			
+adams2020-C17	vannan2025	replication	state_existence	direction_only	0.7607	0.7607	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1103			
+adams2020-C17	derooij2023	replication	state_existence	reproduced	53.8795	53.8795	18.0	0.0	1.0	derooij2023		0.0791			
+adams2020-C17	blumhagen2026	replication	state_existence	direction_only	3.4384	3.4384	28.0	0.0	1.0	blumhagen2026		0.0986			
+adams2020-C17	ediga2025	replication	state_existence	reproduced	56.5952	56.5952	29.0	0.0	1.0	ediga2025		0.1004			
+adams2020-C17	adams2020	source	state_existence	reproduced	56.1361	56.1361	74.0	0.0	1.0	adams2020		0.1603			
+adams2020-C17	angeleslopez2025	replication	state_existence	reproduced	67.11	67.11	15.0	0.0	1.0	angeleslopez2025		0.0722			
+adams2020-C17	reyfman2019	replication	state_existence	reproduced	55.1108	55.1108	16.0	0.0	1.0	reyfman2019		0.0746			
+adams2020-C18	natri2024	replication	de_genes	reproduced	4.2325	4.2325	17.0	7.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1969	1.9008	0.5263	two-group
+adams2020-C18	vannan2025	replication	de_genes	reproduced	3.0534	3.0534	12.0	5.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.151	1.6253	0.6009	two-group
+adams2020-C18	derooij2023	replication	de_genes	direction_only	1.7914	1.7914	5.0	7.0	1.0	derooij2023		0.1403	1.0489	0.6235	two-group
+adams2020-C18	ediga2025	replication	de_genes	direction_only	1.5011	1.5011	8.0	3.0	1.0	ediga2025		0.1079	1.0162	0.7108	two-group
+adams2020-C18	adams2020	source	de_genes	reproduced	4.3454	4.3454	24.0	9.0	1.0	adams2020		0.2775	1.6985	0.4433	two-group
+adams2020-C18	angeleslopez2025	replication	de_genes	reproduced	3.2908	3.2908	5.0	9.0	1.0	angeleslopez2025		0.1264	1.8355	0.6568	two-group
+adams2020-C19	pittsburgh	replication	de_genes	not_reproduced	-1.1594	-1.1594	7.0	11.0	1.0	pittsburgh		0.1023	-0.5606	0.4924	two-group
+adams2020-C19	natri2024	replication	de_genes	direction_only	1.2955	1.2955	29.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1491	0.3575	0.2781	two-group
+adams2020-C19	vannan2025	replication	de_genes	reproduced	3.5889	3.5889	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1001	1.5825	0.5041	two-group
+adams2020-C19	derooij2023	replication	de_genes	reproduced	2.5865	2.5865	6.0	12.0	1.0	derooij2023		0.0928	1.2932	0.5445	two-group
+adams2020-C19	blumhagen2026	replication	de_genes	not_reproduced	-0.6107	-0.6107	15.0	13.0	1.0	blumhagen2026		0.1257	-0.2314	0.3802	two-group
+adams2020-C19	ediga2025	replication	de_genes	direction_only	0.7416	0.7416	18.0	11.0	1.0	ediga2025		0.1248	0.2838	0.3845	two-group
+adams2020-C19	adams2020	source	de_genes	reproduced	3.7758	3.7758	26.0	15.0	1.0	adams2020		0.1323	1.2242	0.3513	two-group
+adams2020-C19	angeleslopez2025	replication	de_genes	direction_only	1.3376	1.3376	6.0	9.0	1.0	angeleslopez2025		0.0932	0.705	0.5425	two-group
+adams2020-C19	reyfman2019	replication	de_genes	not_reproduced	0.0	-0.0	4.0	7.0	1.0	reyfman2019		0.0796	-0.0	0.6268	two-group
+adams2020-C23	pittsburgh	replication	state_share	direction_only	0.6177	0.6177	5.0	6.0	1.0	pittsburgh	transferred state labels	0.2043	0.374	0.6108	two-group
+adams2020-C23	natri2024	replication	state_share	reproduced	3.3596	3.3596	36.0	26.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona	transferred state labels	0.3029	0.8647	0.2688	two-group
+adams2020-C23	vannan2025	replication	state_share	contradicted	-2.1745	-2.1745	12.0	4.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2022	-1.2554	0.6185	two-group
+adams2020-C23	adams2020	source	state_share	reproduced	4.2328	4.2328	28.0	21.0	1.0	adams2020		0.2906	1.2219	0.314	two-group
+adams2020-C24	pittsburgh	replication	state_share	direction_only	0.9152	0.9152	7.0	14.0	1.0	pittsburgh	transferred state labels	0.0845	0.4237	0.4675	two-group
+adams2020-C24	serezani2026	replication	state_share	reproduced	3.3885	3.3885	9.0	10.0	1.0	serezani2026	transferred state labels	0.0675	1.5569	0.5243	two-group
+adams2020-C24	natri2024	replication	state_share	reproduced	3.4161	3.4161	27.0	26.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona	transferred state labels	0.212	0.9387	0.2895	two-group
+adams2020-C24	vannan2025	replication	state_share	reproduced	3.5178	3.5178	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0736	1.5512	0.5017	two-group
+adams2020-C24	unterman2024	replication	state_share	direction_only	0.8923	0.8923	25.0	13.0	1.0	unterman2024	other region;transferred state labels	0.1531	0.3051	0.3437	two-group
+adams2020-C24	derooij2023	replication	state_share	reproduced	2.3614	2.3614	6.0	12.0	1.0	derooij2023		0.0643	1.1807	0.5373	two-group
+adams2020-C24	ediga2025	replication	state_share	reproduced	2.4571	2.4571	13.0	5.0	1.0	ediga2025	transferred state labels	0.0575	1.293	0.5687	two-group
+adams2020-C24	adams2020	source	state_share	reproduced	2.2916	2.2916	31.0	23.0	1.0	adams2020		0.223	0.6306	0.2818	two-group
+adams2020-C24	angeleslopez2025	replication	state_share	direction_only	1.7945	1.7945	4.0	7.0	1.0	angeleslopez2025	transferred state labels	0.0415	1.1248	0.6711	two-group
+adams2020-C24	reyfman2019	replication	state_share	direction_only	1.6449	1.6449	3.0	3.0	1.0	reyfman2019	transferred state labels	0.023	1.343	0.9039	two-group
+adams2020-C25	pittsburgh	replication	state_share	reproduced	3.4723	3.4723	7.0	14.0	1.0	pittsburgh	transferred state labels	0.145	1.6074	0.5252	two-group
+adams2020-C25	natri2024	replication	state_share	reproduced	6.8655	6.8655	38.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2191	1.4908	0.2451	two-group
+adams2020-C25	vannan2025	replication	state_share	direction_only	0.533	0.533	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1658	0.235	0.4424	two-group
+adams2020-C25	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1503	-0.3423	0.5032	two-group
+adams2020-C25	adams2020	source	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	transferred state labels	0.2129	0.8033	0.269	two-group
+adams2020-C25	reyfman2019	replication	state_share	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019	transferred state labels	0.1068	1.7606	0.71	two-group
+aran2019-C04	strunz2020	replication	composition_clr	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.191	1.9726	0.5631	two-group
+aran2019-C04	peyser2019	replication	composition_clr	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.1007	1.5481	0.8061	two-group
+aran2019-C04	wu2025	replication	composition_clr	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.0814	1.343	0.9039	two-group
+aran2019-C04	truchi2025	replication	composition_clr	reproduced	2.0108	2.0108	12.0	18.0	1.0	truchi2025		0.3505	0.7494	0.385	two-group
+aran2019-C04	aran2019	source	composition_clr	direction_only	0.6013	0.6013	3.0	6.0	1.0	UCSF		0.1256	0.4252	0.7142	two-group
+aran2019-C04	enomoto2024	replication	composition_clr	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1508	1.864	0.6448	two-group
+aran2019-C07	strunz2020	replication	state_share	direction_only	1.8284	1.8284	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.6775	0.8572	0.488	two-group
+aran2019-C07	aran2019	source	state_share	direction_only	0.1196	0.1196	3.0	6.0	1.0	UCSF	transferred state labels	0.3225	0.0846	0.7074	two-group
+aran2019-C08	strunz2020	replication	state_existence	reproduced	24.5778	24.5778	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.159			
+aran2019-C08	moos2024	replication	state_existence	reproduced	9.3113	9.3113	8.0	0.0	1.0	moos2024		0.085			
+aran2019-C08	peyser2019	replication	state_existence	reproduced	19.783	19.783	11.0	0.0	1.0	peyser2019		0.0997			
+aran2019-C08	wu2025	replication	state_existence	direction_only	10.7393	10.7393	12.0	0.0	1.0	wu2025		0.1041			
+aran2019-C08	truchi2025	replication	state_existence	reproduced	18.8408	18.8408	36.0	0.0	1.0	truchi2025		0.1803			
+aran2019-C08	aran2019	source	state_existence	reproduced	42.3718	42.3718	9.0	0.0	1.0	UCSF		0.0901			
+aran2019-C08	hasegawa2024	replication	state_existence	reproduced	18.5093	18.5093	12.0	0.0	1.0	hasegawa2024		0.1041			
+aran2019-C08	enomoto2024	replication	state_existence	reproduced	19.203	19.203	35.0	0.0	1.0	enomoto2024		0.1778			
+aran2019-C13	reyfman2019	replication	geneset_shift	direction_only	0.0512	0.0512	8.0	8.0	1.0	reyfman2019		0.0812	0.0256	0.5	two-group
+aran2019-C13	pittsburgh	replication	geneset_shift	not_reproduced	-0.5646	-0.5646	19.0	14.0	1.0	pittsburgh		0.1319	-0.1989	0.3531	two-group
+aran2019-C13	natri2024	replication	geneset_shift	direction_only	0.0274	0.0274	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2347	0.0053	0.1922	two-group
+aran2019-C13	vannan2025	replication	geneset_shift	reproduced	3.24	3.24	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1057	1.2595	0.4177	two-group
+aran2019-C13	derooij2023	replication	geneset_shift	not_reproduced	-0.3183	-0.3183	6.0	12.0	1.0	derooij2023		0.081	-0.1591	0.5007	two-group
+aran2019-C13	ediga2025	replication	geneset_shift	direction_only	0.6068	0.6068	18.0	11.0	1.0	ediga2025		0.1185	0.2322	0.3839	two-group
+aran2019-C13	adams2020	replication	geneset_shift	direction_only	0.6297	0.6297	32.0	28.0	1.0	adams2020		0.185	0.163	0.2592	two-group
+aran2019-C13	markov2025	replication	geneset_shift	direction_only	1.8812	1.8812	9.0	5.0	1.0	markov2025	other region	0.062	1.0493	0.592	two-group
+aran2019-C14	reyfman2019	replication	de_genes	direction_only	2.0694	2.0694	4.0	8.0	1.0	reyfman2019		0.042	1.2672	0.6648	two-group
+aran2019-C14	pittsburgh	replication	de_genes	direction_only	0.7077	0.7077	7.0	14.0	1.0	pittsburgh		0.0856	0.3276	0.4657	two-group
+aran2019-C14	natri2024	replication	de_genes	reproduced	2.5583	2.5583	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3862	0.5506	0.2192	two-group
+aran2019-C14	derooij2023	replication	de_genes	direction_only	1.4797	1.4797	6.0	12.0	1.0	derooij2023		0.07	0.7399	0.515	two-group
+aran2019-C14	ediga2025	replication	de_genes	direction_only	1.7513	1.7513	18.0	11.0	1.0	ediga2025		0.1203	0.6702	0.3927	two-group
+aran2019-C14	adams2020	replication	de_genes	reproduced	4.8607	4.8607	32.0	28.0	1.0	adams2020		0.2315	1.2578	0.2831	two-group
+aran2019-C14	angeleslopez2025	replication	de_genes	direction_only	1.0256	1.0256	6.0	9.0	1.0	angeleslopez2025		0.0645	0.5405	0.5362	two-group
+aran2019-C15	pittsburgh	replication	de_genes	not_reproduced	-2.5847	-2.5847	19.0	14.0	1.0	pittsburgh		0.3356	-0.9104	0.3696	two-group
+aran2019-C15	blumhagen2026	replication	de_genes	not_reproduced	-0.4248	-0.4248	15.0	13.0	1.0	blumhagen2026		0.3227	-0.161	0.3795	two-group
+aran2019-C15	angeleslopez2025	replication	de_genes	not_reproduced	-2.1668	-2.1668	6.0	9.0	1.0	angeleslopez2025		0.1685	-1.142	0.5668	two-group
+aran2019-C15	markov2025	replication	de_genes	not_reproduced	-0.1846	-0.1846	9.0	5.0	1.0	markov2025	other region	0.1731	-0.1029	0.5581	two-group
+choi2020-C01	strunz2020	replication	state_share	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.3409	1.9726	0.5631	two-group
+choi2020-C01	peyser2019	replication	state_share	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019	transferred state labels	0.1663	1.5481	0.8061	two-group
+choi2020-C01	liang2022	replication	state_share	reproduced	3.0667	3.0667	6.0	6.0	1.0	liang2022	transferred state labels	0.2329	1.7705	0.6811	two-group
+choi2020-C01	enomoto2024	replication	state_share	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024	transferred state labels	0.2599	1.864	0.6448	two-group
+choi2020-C03	strunz2020	replication	state_existence	direction_only	1.2979	1.2979	26.0	0.0	1.0	CPC-M Munich (human tissue)		1.0			
+choi2020-C04	strunz2020	replication	state_versus	reproduced	3.2885	3.2885	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.3675	2.8883	0.9071	correlation
+choi2020-C04	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.156	4.4982	2.0097	correlation
+choi2020-C04	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2277	6.0849	1.5097	correlation
+choi2020-C04	enomoto2024	replication	state_versus	reproduced	4.901	4.901	22.0	0.0	1.0	enomoto2024	transferred state labels	0.2488	6.0849	1.3977	correlation
+choi2020-C05	strunz2020	replication	state_versus	reproduced	4.1696	4.1696	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.1697	6.0849	1.6538	correlation
+choi2020-C05	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.1321	4.4982	2.0097	correlation
+choi2020-C05	liang2022	replication	state_versus	reproduced	3.2374	3.2374	19.0	0.0	1.0	liang2022	transferred state labels	0.3317	2.2183	0.704	correlation
+choi2020-C05	enomoto2024	replication	state_versus	reproduced	2.5799	2.5799	22.0	0.0	1.0	enomoto2024	transferred state labels	0.3664	1.3173	0.5226	correlation
+choi2020-C06	strunz2020	replication	state_versus	reproduced	2.301	2.301	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.3045	1.4065	0.6313	correlation
+choi2020-C06	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.2028	4.4982	2.0097	correlation
+choi2020-C06	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2419	6.0849	1.5097	correlation
+choi2020-C06	enomoto2024	replication	state_versus	reproduced	4.901	4.901	22.0	0.0	1.0	enomoto2024	transferred state labels	0.2508	6.0849	1.3977	correlation
+choi2020-C07	strunz2020	replication	state_versus	direction_only	1.8981	1.8981	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.3272	1.0782	0.5867	correlation
+choi2020-C07	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.1587	4.4982	2.0097	correlation
+choi2020-C07	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2103	6.0849	1.5097	correlation
+choi2020-C07	enomoto2024	replication	state_versus	reproduced	3.8938	3.8938	22.0	0.0	1.0	enomoto2024	transferred state labels	0.3038	2.9779	0.7828	correlation
+choi2020-C08	strunz2020	replication	state_genes_shift	reproduced	2.6587	2.6587	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.2088	1.2464	0.5085	two-group
+choi2020-C08	peyser2019	replication	state_genes_shift	direction_only	0.4047	0.4047	4.0	4.0	1.0	peyser2019		0.1069	0.2862	0.7107	two-group
+choi2020-C08	wu2025	replication	state_genes_shift	direction_only	1.2816	1.2816	3.0	3.0	1.0	wu2025		0.0712	1.0464	0.8706	two-group
+choi2020-C08	truchi2025	replication	state_genes_shift	reproduced	2.6229	2.6229	12.0	16.0	1.0	truchi2025		0.3297	1.0017	0.4047	two-group
+choi2020-C08	liang2022	replication	state_genes_shift	direction_only	1.6794	1.6794	6.0	6.0	1.0	liang2022		0.145	0.9696	0.6103	two-group
+choi2020-C08	enomoto2024	replication	state_genes_shift	reproduced	3.0041	3.0041	10.0	5.0	1.0	enomoto2024		0.1384	1.6454	0.6247	two-group
+choi2020-C09	peyser2019	replication	de_genes	direction_only	1.2816	1.2816	4.0	4.0	1.0	peyser2019		0.1265	0.9062	0.7425	two-group
+choi2020-C09	truchi2025	replication	de_genes	direction_only	1.3695	1.3695	12.0	16.0	1.0	truchi2025		0.4626	0.523	0.3882	two-group
+choi2020-C09	liang2022	replication	de_genes	direction_only	1.8457	1.8457	6.0	6.0	1.0	liang2022		0.1831	1.0656	0.617	two-group
+choi2020-C09	enomoto2024	replication	de_genes	direction_only	0.7729	0.7729	10.0	5.0	1.0	enomoto2024		0.2278	0.4234	0.5531	two-group
+choi2020-C12	strunz2020	replication	trajectory_genes	not_reproduced	-1.7264	-1.7264	19.0	0.0	1.0	CPC-M Munich (human tissue)		0.5276	-0.8627	0.5134	correlation
+choi2020-C12	liang2022	replication	trajectory_genes	reproduced	4.4128	4.4128	15.0	0.0	1.0	liang2022		0.4724	6.0849	1.7118	correlation
+choi2020-C13	strunz2020	replication	state_share	direction_only	1.5523	1.5523	8.0	7.0	1.0	CPC-M Munich (human tissue)		1.0	0.8034	0.5379	two-group
+choi2020-C15	strunz2020	replication	state_versus	direction_only	0.4429	0.4429	21.0	0.0	1.0	CPC-M Munich (human tissue)		1.0	0.1942	0.4493	correlation
+choi2020-C16	strunz2020	replication	state_versus	reproduced	4.901	4.901	21.0	0.0	1.0	CPC-M Munich (human tissue)		1.0	6.0849	1.4322	correlation
+choi2020-C23	strunz2020	replication	state_versus	not_reproduced	-0.1257	-0.1257	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.254	-0.0629	0.5167	correlation
+choi2020-C23	peyser2019	replication	state_versus	direction_only	0.0784	0.0784	7.0	0.0	1.0	peyser2019	transferred state labels	0.1016	0.0593	0.8169	correlation
+choi2020-C23	liang2022	replication	state_versus	not_reproduced	-0.3344	-0.3344	19.0	0.0	1.0	liang2022	transferred state labels	0.3033	-0.1539	0.4728	correlation
+choi2020-C23	enomoto2024	replication	state_versus	not_reproduced	-0.9602	-0.9602	22.0	0.0	1.0	enomoto2024	transferred state labels	0.3411	-0.4183	0.4459	correlation
+choi2020-C24	strunz2020	replication	state_versus	direction_only	1.8981	1.8981	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.2983	1.0782	0.5867	correlation
+choi2020-C24	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.2065	4.4982	2.0097	correlation
+choi2020-C24	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2419	6.0849	1.5097	correlation
+choi2020-C24	enomoto2024	replication	state_versus	reproduced	4.4385	4.4385	22.0	0.0	1.0	enomoto2024	transferred state labels	0.2533	5.8533	1.3498	correlation
+choi2020-C29	natri2024	replication	state_genes_shift	direction_only	1.4703	1.4703	27.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3777	0.4552	0.3134	two-group
+choi2020-C29	vannan2025	replication	state_genes_shift	reproduced	3.7326	3.7326	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2803	1.6459	0.5089	two-group
+choi2020-C29	ediga2025	replication	state_genes_shift	direction_only	0.0225	0.0225	18.0	11.0	1.0	ediga2025		0.342	0.0086	0.3827	two-group
+habermann2020-C01	reyfman2019	replication	composition_clr	direction_only	1.4033	1.4033	8.0	8.0	1.0	reyfman2019		0.0928	0.7016	0.5152	two-group
+habermann2020-C01	pittsburgh	replication	composition_clr	reproduced	4.2436	4.2436	19.0	14.0	1.0	pittsburgh		0.1246	1.4947	0.3974	two-group
+habermann2020-C01	vannan2025	replication	composition_clr	reproduced	2.5764	2.5764	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1215	1.0015	0.4073	two-group
+habermann2020-C01	ediga2025	replication	composition_clr	reproduced	2.6743	2.6743	18.0	11.0	1.0	ediga2025		0.122	1.0235	0.4056	two-group
+habermann2020-C01	derooij2023	replication	composition_clr	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.0956	-0.3423	0.5032	two-group
+habermann2020-C01	adams2020	replication	composition_clr	reproduced	5.3713	5.3713	32.0	28.0	1.0	adams2020		0.1636	1.39	0.2882	two-group
+habermann2020-C01	natri2024	source	composition_clr	reproduced	8.0948	8.0948	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1932	1.5337	0.2154	two-group
+habermann2020-C01	angeleslopez2025	replication	composition_clr	direction_only	1.3376	1.3376	6.0	9.0	1.0	angeleslopez2025		0.0868	0.705	0.5425	two-group
+habermann2020-C02	reyfman2019	replication	state_share	direction_only	1.8456	1.8456	8.0	8.0	1.0	reyfman2019	transferred state labels	0.1106	0.9228	0.5259	two-group
+habermann2020-C02	vannan2025	replication	state_share	reproduced	3.6694	3.6694	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.169	1.4264	0.4255	two-group
+habermann2020-C02	natri2024	source	state_share	reproduced	7.5228	7.5228	57.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.6278	1.4737	0.2207	two-group
+habermann2020-C02	angeleslopez2025	replication	state_share	reproduced	2.3743	2.3743	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0927	1.2514	0.5744	two-group
+habermann2020-C03	vannan2025	replication	state_genes_shift	reproduced	3.8255	3.8255	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2589	1.4871	0.4285	two-group
+habermann2020-C03	ediga2025	replication	state_genes_shift	reproduced	3.0788	3.0788	18.0	11.0	1.0	ediga2025		0.279	1.1783	0.4128	two-group
+habermann2020-C03	natri2024	source	state_genes_shift	reproduced	5.6542	5.6542	44.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.462	1.6147	0.3208	two-group
+habermann2020-C04	reyfman2019	replication	composition_clr	reproduced	-3.111	3.111	8.0	8.0	1.0	reyfman2019		0.0492	1.5555	0.5706	two-group
+habermann2020-C04	pittsburgh	replication	composition_clr	reproduced	-4.1343	4.1343	19.0	14.0	1.0	pittsburgh		0.1025	1.4562	0.3952	two-group
+habermann2020-C04	vannan2025	replication	composition_clr	reproduced	-4.372	4.372	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0827	1.6995	0.44	two-group
+habermann2020-C04	ediga2025	replication	composition_clr	reproduced	-4.2924	4.2924	18.0	11.0	1.0	ediga2025		0.083	1.6427	0.4393	two-group
+habermann2020-C04	derooij2023	replication	composition_clr	reproduced	-2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.0562	1.1249	0.534	two-group
+habermann2020-C04	adams2020	replication	composition_clr	reproduced	-5.075	5.075	32.0	28.0	1.0	adams2020		0.1969	1.3133	0.2852	two-group
+habermann2020-C04	natri2024	source	composition_clr	reproduced	-6.3738	6.3738	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3777	1.2076	0.2059	two-group
+habermann2020-C04	angeleslopez2025	replication	composition_clr	direction_only	-1.8362	1.8362	6.0	9.0	1.0	angeleslopez2025		0.0518	0.9677	0.5559	two-group
+habermann2020-C05	vannan2025	replication	state_genes_shift	not_reproduced	-0.3123	-0.3123	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.3065	-0.1214	0.389	two-group
+habermann2020-C05	ediga2025	replication	state_genes_shift	direction_only	0.8765	0.8765	18.0	11.0	1.0	ediga2025		0.3093	0.3354	0.3852	two-group
+habermann2020-C05	natri2024	source	state_genes_shift	contradicted	-2.4531	-2.4531	44.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3842	-0.7005	0.2925	two-group
+habermann2020-C06	reyfman2019	replication	composition_clr	not_reproduced	-0.4602	-0.4602	8.0	8.0	1.0	reyfman2019		0.0512	-0.2301	0.5017	two-group
+habermann2020-C06	pittsburgh	replication	composition_clr	reproduced	2.3859	2.3859	19.0	14.0	1.0	pittsburgh		0.094	0.8404	0.3671	two-group
+habermann2020-C06	vannan2025	replication	composition_clr	direction_only	0.1171	0.1171	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0841	0.0455	0.3888	two-group
+habermann2020-C06	blumhagen2026	replication	composition_clr	direction_only	0.1382	0.1382	15.0	13.0	1.0	blumhagen2026		0.0884	0.0524	0.379	two-group
+habermann2020-C06	ediga2025	replication	composition_clr	not_reproduced	-0.382	-0.382	18.0	11.0	1.0	ediga2025		0.0865	-0.1462	0.3832	two-group
+habermann2020-C06	derooij2023	replication	composition_clr	direction_only	1.1513	1.1513	6.0	12.0	1.0	derooij2023		0.0497	0.5756	0.5091	two-group
+habermann2020-C06	adams2020	replication	composition_clr	not_reproduced	-0.7779	-0.7779	32.0	28.0	1.0	adams2020		0.1816	-0.2013	0.2594	two-group
+habermann2020-C06	natri2024	source	composition_clr	direction_only	1.5023	1.5023	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3182	0.2846	0.1904	two-group
+habermann2020-C06	angeleslopez2025	replication	composition_clr	not_reproduced	-0.4003	-0.4003	6.0	9.0	1.0	angeleslopez2025		0.0462	-0.211	0.5285	two-group
+habermann2020-C07	reyfman2019	replication	state_share	not_reproduced	-1.0676	-1.0676	5.0	4.0	1.0	reyfman2019	transferred state labels	0.2417	-0.7161	0.6917	two-group
+habermann2020-C07	vannan2025	replication	state_share	reproduced	2.0299	2.0299	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.3546	0.7891	0.4003	two-group
+habermann2020-C07	natri2024	source	state_share	not_reproduced	-1.8896	-1.8896	40.0	20.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4038	-0.5175	0.2779	two-group
+habermann2020-C08	natri2024	source	state_share	direction_only	1.6387	1.6387	40.0	20.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.6276	0.4488	0.2769	two-group
+habermann2020-C08	angeleslopez2025	replication	state_share	reproduced	2.8205	2.8205	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.3724	1.4865	0.5928	two-group
+habermann2020-C09	reyfman2019	replication	state_share	direction_only	0.492	0.492	5.0	4.0	1.0	reyfman2019	transferred state labels	1.0	0.33	0.6753	two-group
+habermann2020-C10	reyfman2019	replication	state_existence	direction_only	43.8226	43.8226	16.0	0.0	1.0	reyfman2019		0.0746			
+habermann2020-C10	pittsburgh	replication	state_existence	reproduced	15.9314	15.9314	36.0	0.0	1.0	pittsburgh		0.1118			
+habermann2020-C10	vannan2025	replication	state_existence	direction_only	1.4237	1.4237	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1103			
+habermann2020-C10	blumhagen2026	replication	state_existence	direction_only	1.7479	1.7479	28.0	0.0	1.0	blumhagen2026		0.0986			
+habermann2020-C10	ediga2025	replication	state_existence	reproduced	39.9907	39.9907	29.0	0.0	1.0	ediga2025		0.1004			
+habermann2020-C10	derooij2023	replication	state_existence	reproduced	27.0205	27.0205	18.0	0.0	1.0	derooij2023		0.0791			
+habermann2020-C10	adams2020	replication	state_existence	direction_only	50.74	50.74	74.0	0.0	1.0	adams2020		0.1603			
+habermann2020-C10	natri2024	source	state_existence	direction_only	86.742	86.742	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1928			
+habermann2020-C10	angeleslopez2025	replication	state_existence	reproduced	21.8533	21.8533	15.0	0.0	1.0	angeleslopez2025		0.0722			
+habermann2020-C11	vannan2025	replication	state_existence	reproduced	10.5311	10.5311	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+habermann2020-C11	ediga2025	replication	state_existence	reproduced	51.5521	51.5521	29.0	0.0	1.0	ediga2025		0.1749			
+habermann2020-C11	adams2020	replication	state_existence	direction_only	46.2114	46.2114	39.0	0.0	1.0	adams2020		0.2028			
+habermann2020-C11	natri2024	source	state_existence	direction_only	65.2569	65.2569	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+habermann2020-C11	jaeger2022	replication	state_existence	reproduced	15.9852	15.9852	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+habermann2020-C12	vannan2025	replication	state_existence	not_reproduced	-0.6146	-0.6146	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+habermann2020-C12	ediga2025	replication	state_existence	direction_only	1.0469	1.0469	29.0	0.0	1.0	ediga2025		0.1749			
+habermann2020-C12	adams2020	replication	state_existence	direction_only	2.2616	2.2616	39.0	0.0	1.0	adams2020		0.2028			
+habermann2020-C12	natri2024	source	state_existence	direction_only	2.3387	2.3387	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+habermann2020-C12	jaeger2022	replication	state_existence	direction_only	0.3298	0.3298	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+habermann2020-C13	vannan2025	replication	state_existence	direction_only	0.3887	0.3887	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+habermann2020-C13	ediga2025	replication	state_existence	direction_only	1.3525	1.3525	29.0	0.0	1.0	ediga2025		0.1749			
+habermann2020-C13	adams2020	replication	state_existence	not_reproduced	-0.4574	-0.4574	39.0	0.0	1.0	adams2020		0.2028			
+habermann2020-C13	natri2024	source	state_existence	direction_only	1.308	1.308	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+habermann2020-C13	jaeger2022	replication	state_existence	direction_only	0.3062	0.3062	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+habermann2020-C14	vannan2025	replication	state_existence	reproduced	3.02	3.02	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+habermann2020-C14	ediga2025	replication	state_existence	reproduced	26.6125	26.6125	29.0	0.0	1.0	ediga2025		0.1749			
+habermann2020-C14	adams2020	replication	state_existence	direction_only	49.3596	49.3596	39.0	0.0	1.0	adams2020		0.2028			
+habermann2020-C14	natri2024	source	state_existence	direction_only	44.3632	44.3632	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+habermann2020-C14	jaeger2022	replication	state_existence	reproduced	16.8123	16.8123	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+habermann2020-C15	reyfman2019	replication	state_existence	direction_only	3.8695	3.8695	5.0	0.0	1.0	reyfman2019		0.0411			
+habermann2020-C15	pittsburgh	replication	state_existence	reproduced	23.3548	23.3548	36.0	0.0	1.0	pittsburgh		0.1102			
+habermann2020-C15	vannan2025	replication	state_existence	direction_only	2.4288	2.4288	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1086			
+habermann2020-C15	blumhagen2026	replication	state_existence	direction_only	11.3462	11.3462	20.0	0.0	1.0	blumhagen2026		0.0821			
+habermann2020-C15	ediga2025	replication	state_existence	reproduced	16.0898	16.0898	29.0	0.0	1.0	ediga2025		0.0989			
+habermann2020-C15	derooij2023	replication	state_existence	reproduced	16.7967	16.7967	18.0	0.0	1.0	derooij2023		0.0779			
+habermann2020-C15	adams2020	replication	state_existence	direction_only	6.0997	6.0997	72.0	0.0	1.0	adams2020		0.1558			
+habermann2020-C15	natri2024	source	state_existence	reproduced	7.8347	7.8347	111.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1934			
+habermann2020-C15	markov2025	replication	state_existence	reproduced	19.0519	19.0519	11.0	0.0	1.0	markov2025	other region	0.0609			
+habermann2020-C15	jaeger2022	replication	state_existence	reproduced	10.5049	10.5049	15.0	0.0	1.0	jaeger2022	other region	0.0711			
+habermann2020-C16	reyfman2019	replication	state_existence	direction_only	1.588	1.588	5.0	0.0	1.0	reyfman2019		0.0549			
+habermann2020-C16	pittsburgh	replication	state_existence	direction_only	15.5378	15.5378	36.0	0.0	1.0	pittsburgh		0.1472			
+habermann2020-C16	ediga2025	replication	state_existence	reproduced	12.2544	12.2544	29.0	0.0	1.0	ediga2025		0.1321			
+habermann2020-C16	derooij2023	replication	state_existence	reproduced	12.8947	12.8947	18.0	0.0	1.0	derooij2023		0.1041			
+habermann2020-C16	adams2020	replication	state_existence	reproduced	9.5311	9.5311	72.0	0.0	1.0	adams2020		0.2082			
+habermann2020-C16	natri2024	source	state_existence	reproduced	13.2853	13.2853	111.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2585			
+habermann2020-C16	jaeger2022	replication	state_existence	direction_only	4.4858	4.4858	15.0	0.0	1.0	jaeger2022	other region	0.095			
+habermann2020-C17	vannan2025	replication	state_existence	not_reproduced	-0.8135	-0.8135	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+habermann2020-C17	ediga2025	replication	state_existence	reproduced	15.394	15.394	29.0	0.0	1.0	ediga2025		0.1749			
+habermann2020-C17	adams2020	replication	state_existence	reproduced	34.1474	34.1474	39.0	0.0	1.0	adams2020		0.2028			
+habermann2020-C17	natri2024	source	state_existence	reproduced	14.563	14.563	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+habermann2020-C17	jaeger2022	replication	state_existence	reproduced	19.9764	19.9764	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+habermann2020-C21	reyfman2019	replication	de_genes	direction_only	2.66	2.66	6.0	8.0	1.0	reyfman2019		0.0594	1.4366	0.6045	two-group
+habermann2020-C21	pittsburgh	replication	de_genes	direction_only	2.4212	2.4212	19.0	13.0	1.0	pittsburgh		0.1534	0.8715	0.3761	two-group
+habermann2020-C21	ediga2025	replication	de_genes	direction_only	1.2016	1.2016	17.0	11.0	1.0	ediga2025		0.1412	0.4649	0.3919	two-group
+habermann2020-C21	derooij2023	replication	de_genes	direction_only	1.6844	1.6844	6.0	12.0	1.0	derooij2023		0.0804	0.8422	0.5193	two-group
+habermann2020-C21	natri2024	source	de_genes	reproduced	3.2365	3.2365	49.0	46.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4877	0.6644	0.2109	two-group
+habermann2020-C21	angeleslopez2025	replication	de_genes	not_reproduced	-0.2745	-0.2745	6.0	9.0	1.0	angeleslopez2025		0.0779	-0.1447	0.5277	two-group
+habermann2020-C24	reyfman2019	replication	de_genes	reproduced	3.6061	3.6061	8.0	8.0	1.0	reyfman2019		0.0488	1.8031	0.593	two-group
+habermann2020-C24	pittsburgh	replication	de_genes	reproduced	2.8959	2.8959	19.0	14.0	1.0	pittsburgh		0.0879	1.02	0.3739	two-group
+habermann2020-C24	vannan2025	replication	de_genes	reproduced	4.372	4.372	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0731	1.6995	0.44	two-group
+habermann2020-C24	zhao2024	replication	de_genes	reproduced	3.0923	3.0923	58.0	15.0	1.0	zhao2024	other region	0.1087	0.8957	0.299	two-group
+habermann2020-C24	unterman2024	replication	de_genes	direction_only	1.2308	1.2308	25.0	13.0	1.0	unterman2024	other region	0.0954	0.4208	0.3453	two-group
+habermann2020-C24	blumhagen2026	replication	de_genes	reproduced	3.1324	3.1324	15.0	13.0	1.0	blumhagen2026		0.0793	1.187	0.4108	two-group
+habermann2020-C24	ediga2025	replication	de_genes	reproduced	2.7642	2.7642	18.0	11.0	1.0	ediga2025		0.0801	1.0579	0.4071	two-group
+habermann2020-C24	derooij2023	replication	de_genes	direction_only	0.8696	0.8696	6.0	12.0	1.0	derooij2023		0.0612	0.4348	0.5052	two-group
+habermann2020-C24	adams2020	replication	de_genes	direction_only	1.8299	1.8299	32.0	28.0	1.0	adams2020		0.1203	0.4735	0.2624	two-group
+habermann2020-C24	natri2024	source	de_genes	reproduced	7.4159	7.4159	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1362	1.4255	0.2151	two-group
+habermann2020-C24	angeleslopez2025	replication	de_genes	direction_only	1.2165	1.2165	6.0	9.0	1.0	angeleslopez2025		0.0559	0.6412	0.5399	two-group
+habermann2020-C24	markov2025	replication	de_genes	not_reproduced	-0.257	-0.257	9.0	5.0	1.0	markov2025	other region	0.0532	-0.1433	0.5584	two-group
+habermann2020-C25	reyfman2019	replication	de_genes	reproduced	3.2668	3.2668	8.0	8.0	1.0	reyfman2019		0.0665	1.6334	0.5774	two-group
+habermann2020-C25	pittsburgh	replication	de_genes	reproduced	4.6079	4.6079	19.0	14.0	1.0	pittsburgh		0.086	1.623	0.4049	two-group
+habermann2020-C25	vannan2025	replication	de_genes	reproduced	3.7475	3.7475	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0833	1.4567	0.427	two-group
+habermann2020-C25	zhao2024	replication	de_genes	not_reproduced	-0.6898	-0.6898	58.0	15.0	1.0	zhao2024	other region	0.0998	-0.1998	0.2901	two-group
+habermann2020-C25	unterman2024	replication	de_genes	direction_only	1.3718	1.3718	25.0	13.0	1.0	unterman2024	other region	0.0931	0.4691	0.3461	two-group
+habermann2020-C25	blumhagen2026	replication	de_genes	direction_only	1.428	1.428	15.0	13.0	1.0	blumhagen2026		0.0883	0.5411	0.3858	two-group
+habermann2020-C25	ediga2025	replication	de_genes	reproduced	4.2025	4.2025	18.0	11.0	1.0	ediga2025		0.0821	1.6083	0.4371	two-group
+habermann2020-C25	derooij2023	replication	de_genes	direction_only	0.6845	0.6845	6.0	12.0	1.0	derooij2023		0.0745	0.3423	0.5032	two-group
+habermann2020-C25	adams2020	replication	de_genes	reproduced	6.4085	6.4085	32.0	28.0	1.0	adams2020		0.0986	1.6584	0.2998	two-group
+habermann2020-C25	natri2024	source	de_genes	reproduced	8.0605	8.0605	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1076	1.5494	0.219	two-group
+habermann2020-C25	angeleslopez2025	replication	de_genes	reproduced	3.5403	3.5403	6.0	9.0	1.0	angeleslopez2025		0.0615	1.8659	0.6276	two-group
+habermann2020-C25	markov2025	replication	de_genes	reproduced	3.2908	3.2908	9.0	5.0	1.0	markov2025	other region	0.0588	1.8355	0.6568	two-group
+kobayashi2020-C04	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.1583	4.4982	2.0097	correlation
+kobayashi2020-C04	strunz2020	replication	state_versus	reproduced	4.0088	4.0088	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.2338	6.0849	1.6538	correlation
+kobayashi2020-C04	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2806	6.0849	1.5097	correlation
+kobayashi2020-C04	enomoto2024	replication	state_versus	reproduced	4.5747	4.5747	22.0	0.0	1.0	enomoto2024	transferred state labels	0.3273	6.0849	1.3977	correlation
+kobayashi2020-C06	peyser2019	replication	state_share	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019	transferred state labels	0.1663	1.5481	0.8061	two-group
+kobayashi2020-C06	strunz2020	replication	state_share	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.3409	1.9726	0.5631	two-group
+kobayashi2020-C06	liang2022	replication	state_share	reproduced	3.0667	3.0667	6.0	6.0	1.0	liang2022	transferred state labels	0.2329	1.7705	0.6811	two-group
+kobayashi2020-C06	enomoto2024	replication	state_share	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024	transferred state labels	0.2599	1.864	0.6448	two-group
+kobayashi2020-C12	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.1978	4.4982	2.0097	correlation
+kobayashi2020-C12	strunz2020	replication	state_versus	reproduced	2.5431	2.5431	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.3108	1.6474	0.669	correlation
+kobayashi2020-C12	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2407	6.0849	1.5097	correlation
+kobayashi2020-C12	enomoto2024	replication	state_versus	reproduced	5.0354	5.0354	22.0	0.0	1.0	enomoto2024	transferred state labels	0.2507	6.0849	1.3977	correlation
+kobayashi2020-C13	peyser2019	replication	state_versus	reproduced	2.4176	2.4176	7.0	0.0	1.0	peyser2019	transferred state labels	0.1924	4.4982	2.0097	correlation
+kobayashi2020-C13	strunz2020	replication	state_versus	reproduced	2.7324	2.7324	16.0	0.0	1.0	CPC-M Munich (human tissue)		0.3177	1.8707	0.7071	correlation
+kobayashi2020-C13	liang2022	replication	state_versus	reproduced	4.6212	4.6212	19.0	0.0	1.0	liang2022	transferred state labels	0.2393	6.0849	1.5097	correlation
+kobayashi2020-C13	enomoto2024	replication	state_versus	reproduced	4.8207	4.8207	22.0	0.0	1.0	enomoto2024	transferred state labels	0.2506	6.0849	1.3977	correlation
+kobayashi2020-C19	natri2024	replication	state_genes_shift	reproduced	4.7243	4.7243	27.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4539	1.4627	0.3467	two-group
+kobayashi2020-C19	vannan2025	replication	state_genes_shift	reproduced	3.2335	3.2335	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2246	1.4259	0.4928	two-group
+kobayashi2020-C19	ediga2025	replication	state_genes_shift	reproduced	3.0339	3.0339	18.0	11.0	1.0	ediga2025		0.3214	1.1611	0.412	two-group
+kobayashi2020-C20	natri2024	replication	state_existence	direction_only	4.0684	4.0684	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4119			
+kobayashi2020-C20	ediga2025	replication	state_existence	direction_only	3.5169	3.5169	29.0	0.0	1.0	ediga2025		0.2165			
+kobayashi2020-C20	adams2020	replication	state_existence	direction_only	0.8015	0.8015	39.0	0.0	1.0	adams2020		0.251			
+kobayashi2020-C20	jaeger2022	replication	state_existence	direction_only	0.1089	0.1089	9.0	0.0	1.0	jaeger2022	other region	0.1206			
+kobayashi2020-C21	natri2024	replication	state_existence	direction_only	13.3464	13.3464	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4119			
+kobayashi2020-C21	ediga2025	replication	state_existence	direction_only	6.068	6.068	29.0	0.0	1.0	ediga2025		0.2165			
+kobayashi2020-C21	adams2020	replication	state_existence	direction_only	3.2276	3.2276	39.0	0.0	1.0	adams2020		0.251			
+kobayashi2020-C21	jaeger2022	replication	state_existence	reproduced	3.3345	3.3345	9.0	0.0	1.0	jaeger2022	other region	0.1206			
+kobayashi2020-C22	natri2024	replication	state_existence	reproduced	8.5629	8.5629	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4119			
+kobayashi2020-C22	ediga2025	replication	state_existence	reproduced	6.6859	6.6859	29.0	0.0	1.0	ediga2025		0.2165			
+kobayashi2020-C22	adams2020	replication	state_existence	direction_only	2.5238	2.5238	39.0	0.0	1.0	adams2020		0.251			
+kobayashi2020-C22	jaeger2022	replication	state_existence	direction_only	0.1499	0.1499	9.0	0.0	1.0	jaeger2022	other region	0.1206			
+kobayashi2020-C24	natri2024	replication	state_existence	direction_only	0.037	0.037	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4119			
+kobayashi2020-C24	ediga2025	replication	state_existence	direction_only	1.1778	1.1778	29.0	0.0	1.0	ediga2025		0.2165			
+kobayashi2020-C24	adams2020	replication	state_existence	not_reproduced	-0.2911	-0.2911	39.0	0.0	1.0	adams2020		0.251			
+kobayashi2020-C24	jaeger2022	replication	state_existence	not_reproduced	-0.5361	-0.5361	9.0	0.0	1.0	jaeger2022	other region	0.1206			
+kobayashi2020-C25	natri2024	replication	state_existence	direction_only	18.9804	18.9804	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+kobayashi2020-C25	vannan2025	replication	state_existence	reproduced	7.9937	7.9937	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+kobayashi2020-C25	ediga2025	replication	state_existence	reproduced	11.0811	11.0811	29.0	0.0	1.0	ediga2025		0.1749			
+kobayashi2020-C25	adams2020	replication	state_existence	direction_only	4.5117	4.5117	39.0	0.0	1.0	adams2020		0.2028			
+kobayashi2020-C25	jaeger2022	replication	state_existence	direction_only	0.2541	0.2541	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+mayr2021-C01	reyfman2019	replication	de_genes	direction_only	2.9058	2.9058	5.0	8.0	1.0	reyfman2019		0.1745	1.6566	0.6562	two-group
+mayr2021-C01	pittsburgh	replication	de_genes	direction_only	3.0941	3.0941	7.0	11.0	1.0	pittsburgh		0.2523	1.496	0.544	two-group
+mayr2021-C01	vannan2025	replication	de_genes	reproduced	5.4298	5.4298	23.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.3287	2.1349	0.4752	two-group
+mayr2021-C01	derooij2023	replication	de_genes	direction_only	1.632	1.632	5.0	12.0	1.0	derooij2023		0.2445	0.8687	0.5527	two-group
+mayr2021-C02	derooij2023	replication	de_genes	direction_only	2.0631	2.0631	5.0	12.0	1.0	derooij2023		1.0	1.0982	0.5646	two-group
+mayr2021-C03	pittsburgh	replication	de_genes	reproduced	3.1847	3.1847	19.0	11.0	1.0	pittsburgh		0.1281	1.2066	0.4096	two-group
+mayr2021-C03	natri2024	replication	de_genes	reproduced	5.197	5.197	45.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1575	1.3136	0.2764	two-group
+mayr2021-C03	vannan2025	replication	de_genes	reproduced	5.1361	5.1361	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.118	1.9965	0.458	two-group
+mayr2021-C03	blumhagen2026	replication	de_genes	not_reproduced	-0.6107	-0.6107	15.0	13.0	1.0	blumhagen2026		0.1345	-0.2314	0.3802	two-group
+mayr2021-C03	ediga2025	replication	de_genes	reproduced	2.8146	2.8146	18.0	11.0	1.0	ediga2025		0.1285	1.0772	0.408	two-group
+mayr2021-C03	derooij2023	replication	de_genes	reproduced	2.8242	2.8242	6.0	12.0	1.0	derooij2023		0.1	1.4121	0.5526	two-group
+mayr2021-C03	adams2020	replication	de_genes	reproduced	5.7179	5.7179	26.0	15.0	1.0	adams2020		0.1338	1.8539	0.3835	two-group
+mayr2021-C03	angeleslopez2025	replication	de_genes	direction_only	1.8092	1.8092	6.0	9.0	1.0	angeleslopez2025		0.0996	0.9535	0.5551	two-group
+mayr2021-C04	reyfman2019	replication	state_genes_shift	reproduced	2.9726	2.9726	8.0	8.0	1.0	reyfman2019		0.0797	1.4863	0.5648	two-group
+mayr2021-C04	pittsburgh	replication	state_genes_shift	reproduced	3.6972	3.6972	19.0	14.0	1.0	pittsburgh		0.1062	1.3022	0.387	two-group
+mayr2021-C04	natri2024	replication	state_genes_shift	reproduced	7.0936	7.0936	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1336	1.3635	0.2133	two-group
+mayr2021-C04	vannan2025	replication	state_genes_shift	not_reproduced	-0.0781	-0.0781	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1059	-0.0303	0.3887	two-group
+mayr2021-C04	blumhagen2026	replication	state_genes_shift	direction_only	1.2898	1.2898	15.0	13.0	1.0	blumhagen2026		0.1066	0.4888	0.3845	two-group
+mayr2021-C04	ediga2025	replication	state_genes_shift	reproduced	2.8092	2.8092	18.0	11.0	1.0	ediga2025		0.1029	1.0751	0.4079	two-group
+mayr2021-C04	derooij2023	replication	state_genes_shift	not_reproduced	-1.7332	-1.7332	6.0	12.0	1.0	derooij2023		0.0858	-0.8666	0.5204	two-group
+mayr2021-C04	adams2020	replication	state_genes_shift	reproduced	5.7566	5.7566	32.0	28.0	1.0	adams2020		0.1216	1.4897	0.2923	two-group
+mayr2021-C04	angeleslopez2025	replication	state_genes_shift	direction_only	0.5144	0.5144	6.0	9.0	1.0	angeleslopez2025		0.0846	0.2711	0.5294	two-group
+mayr2021-C04	markov2025	replication	state_genes_shift	reproduced	2.5125	2.5125	9.0	5.0	1.0	markov2025	other region	0.073	1.4014	0.6175	two-group
+mayr2021-C05	reyfman2019	replication	de_genes	reproduced	3.0441	3.0441	8.0	8.0	1.0	reyfman2019		0.071	1.5221	0.5678	two-group
+mayr2021-C05	pittsburgh	replication	de_genes	reproduced	5.6642	5.6642	19.0	14.0	1.0	pittsburgh		0.0985	1.995	0.4294	two-group
+mayr2021-C05	natri2024	replication	de_genes	reproduced	5.8593	5.8593	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1631	1.1263	0.2068	two-group
+mayr2021-C05	vannan2025	replication	de_genes	direction_only	1.953	1.953	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1058	0.7592	0.3995	two-group
+mayr2021-C05	blumhagen2026	replication	de_genes	direction_only	2.5348	2.5348	15.0	13.0	1.0	blumhagen2026		0.1057	0.9605	0.4001	two-group
+mayr2021-C05	ediga2025	replication	de_genes	reproduced	3.1996	3.1996	18.0	11.0	1.0	ediga2025		0.1019	1.2245	0.4151	two-group
+mayr2021-C05	derooij2023	replication	de_genes	not_reproduced	-1.4289	-1.4289	6.0	12.0	1.0	derooij2023		0.0805	-0.7144	0.514	two-group
+mayr2021-C05	adams2020	replication	de_genes	reproduced	5.2742	5.2742	32.0	28.0	1.0	adams2020		0.1377	1.3648	0.2872	two-group
+mayr2021-C05	angeleslopez2025	replication	de_genes	direction_only	2.0142	2.0142	6.0	9.0	1.0	angeleslopez2025		0.0721	1.0616	0.5616	two-group
+mayr2021-C05	markov2025	replication	de_genes	direction_only	2.4669	2.4669	9.0	5.0	1.0	markov2025	other region	0.0638	1.376	0.6154	two-group
+mayr2021-C06	reyfman2019	replication	de_genes	direction_only	0.9277	0.9277	8.0	8.0	1.0	reyfman2019		0.0621	0.4638	0.5067	two-group
+mayr2021-C06	pittsburgh	replication	de_genes	direction_only	1.0438	1.0438	19.0	14.0	1.0	pittsburgh		0.109	0.3676	0.3551	two-group
+mayr2021-C06	natri2024	replication	de_genes	reproduced	2.8345	2.8345	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2211	0.5448	0.1957	two-group
+mayr2021-C06	vannan2025	replication	de_genes	direction_only	1.5031	1.5031	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0929	0.5843	0.3951	two-group
+mayr2021-C06	blumhagen2026	replication	de_genes	direction_only	0.8554	0.8554	15.0	13.0	1.0	blumhagen2026		0.098	0.3241	0.3814	two-group
+mayr2021-C06	ediga2025	replication	de_genes	direction_only	2.0455	2.0455	18.0	11.0	1.0	ediga2025		0.0925	0.7828	0.3963	two-group
+mayr2021-C06	derooij2023	replication	de_genes	direction_only	0.9509	0.9509	6.0	12.0	1.0	derooij2023		0.0622	0.4754	0.5062	two-group
+mayr2021-C06	adams2020	replication	de_genes	not_reproduced	-0.8976	-0.8976	32.0	28.0	1.0	adams2020		0.1649	-0.2323	0.2596	two-group
+mayr2021-C06	angeleslopez2025	replication	de_genes	direction_only	3.2099	3.2099	6.0	9.0	1.0	angeleslopez2025		0.0449	1.6918	0.6109	two-group
+mayr2021-C06	markov2025	replication	de_genes	direction_only	0.5257	0.5257	9.0	5.0	1.0	markov2025	other region	0.0523	0.2932	0.5605	two-group
+mayr2021-C07	reyfman2019	replication	de_genes	direction_only	2.0559	2.0559	8.0	8.0	1.0	reyfman2019		0.0719	1.0279	0.532	two-group
+mayr2021-C07	pittsburgh	replication	de_genes	reproduced	4.5267	4.5267	19.0	14.0	1.0	pittsburgh		0.1252	1.5944	0.4032	two-group
+mayr2021-C07	natri2024	replication	de_genes	reproduced	4.9922	4.9922	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4943	0.9596	0.2029	two-group
+mayr2021-C07	adams2020	replication	de_genes	reproduced	5.0454	5.0454	32.0	28.0	1.0	adams2020		0.2507	1.3056	0.2849	two-group
+mayr2021-C07	markov2025	replication	de_genes	direction_only	1.9197	1.9197	9.0	5.0	1.0	markov2025	other region	0.0578	1.0708	0.5933	two-group
+mayr2021-C09	reyfman2019	replication	composition_clr	reproduced	-3.111	3.111	8.0	8.0	1.0	reyfman2019		0.0492	1.5555	0.5706	two-group
+mayr2021-C09	pittsburgh	replication	composition_clr	reproduced	-4.1343	4.1343	19.0	14.0	1.0	pittsburgh		0.1025	1.4562	0.3952	two-group
+mayr2021-C09	natri2024	replication	composition_clr	reproduced	-6.3738	6.3738	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3777	1.2076	0.2059	two-group
+mayr2021-C09	vannan2025	replication	composition_clr	reproduced	-4.372	4.372	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0827	1.6995	0.44	two-group
+mayr2021-C09	ediga2025	replication	composition_clr	reproduced	-4.2924	4.2924	18.0	11.0	1.0	ediga2025		0.083	1.6427	0.4393	two-group
+mayr2021-C09	derooij2023	replication	composition_clr	reproduced	-2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.0562	1.1249	0.534	two-group
+mayr2021-C09	adams2020	replication	composition_clr	reproduced	-5.075	5.075	32.0	28.0	1.0	adams2020		0.1969	1.3133	0.2852	two-group
+mayr2021-C09	angeleslopez2025	replication	composition_clr	direction_only	-1.8362	1.8362	6.0	9.0	1.0	angeleslopez2025		0.0518	0.9677	0.5559	two-group
+mayr2021-C10	reyfman2019	replication	composition_clr	reproduced	-1.961	1.961	8.0	8.0	1.0	reyfman2019		0.0502	0.9805	0.5292	two-group
+mayr2021-C10	pittsburgh	replication	composition_clr	reproduced	-3.333	3.333	19.0	14.0	1.0	pittsburgh		0.097	1.1739	0.3807	two-group
+mayr2021-C10	natri2024	replication	composition_clr	reproduced	-6.3096	6.3096	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3324	1.1955	0.2056	two-group
+mayr2021-C10	vannan2025	replication	composition_clr	reproduced	-3.6694	3.6694	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0776	1.4264	0.4255	two-group
+mayr2021-C10	blumhagen2026	replication	composition_clr	direction_only	-1.5662	1.5662	15.0	13.0	1.0	blumhagen2026		0.0938	0.5935	0.3871	two-group
+mayr2021-C10	ediga2025	replication	composition_clr	reproduced	-3.798	3.798	18.0	11.0	1.0	ediga2025		0.0768	1.4535	0.4277	two-group
+mayr2021-C10	derooij2023	replication	composition_clr	reproduced	-2.1444	2.1444	6.0	12.0	1.0	derooij2023		0.0498	1.0722	0.531	two-group
+mayr2021-C10	adams2020	replication	composition_clr	reproduced	-4.8823	4.8823	32.0	28.0	1.0	adams2020		0.1751	1.2634	0.2833	two-group
+mayr2021-C10	angeleslopez2025	replication	composition_clr	direction_only	-1.4587	1.4587	6.0	9.0	1.0	angeleslopez2025		0.0472	0.7688	0.5454	two-group
+mayr2021-C11	natri2024	replication	state_genes_shift	reproduced	5.7185	5.7185	44.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4697	1.633	0.3216	two-group
+mayr2021-C11	vannan2025	replication	state_genes_shift	reproduced	4.0207	4.0207	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2597	1.563	0.4325	two-group
+mayr2021-C11	ediga2025	replication	state_genes_shift	reproduced	3.6182	3.6182	18.0	11.0	1.0	ediga2025		0.2706	1.3847	0.4237	two-group
+mayr2021-C22	reyfman2019	replication	de_genes	reproduced	2.753	2.753	8.0	7.0	1.0	reyfman2019		0.1117	1.4248	0.5792	two-group
+mayr2021-C22	pittsburgh	replication	de_genes	direction_only	0.9675	0.9675	19.0	6.0	1.0	pittsburgh		0.1677	0.4531	0.4727	two-group
+mayr2021-C22	natri2024	replication	de_genes	reproduced	3.8264	3.8264	50.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2542	1.3855	0.3839	two-group
+mayr2021-C22	ediga2025	replication	de_genes	direction_only	1.35	1.35	17.0	6.0	1.0	ediga2025		0.1598	0.6411	0.4842	two-group
+mayr2021-C22	derooij2023	replication	de_genes	direction_only	0.3757	0.3757	4.0	11.0	1.0	derooij2023		0.1094	0.2194	0.5852	two-group
+mayr2021-C22	adams2020	replication	de_genes	direction_only	1.8862	1.8862	29.0	3.0	1.0	adams2020		0.0965	1.1439	0.6231	two-group
+mayr2021-C22	angeleslopez2025	replication	de_genes	reproduced	2.2879	2.2879	6.0	7.0	1.0	angeleslopez2025		0.1008	1.2729	0.6098	two-group
+mayr2021-C23	natri2024	replication	state_genes_shift	reproduced	4.5159	4.5159	19.0	8.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3276	1.9033	0.4947	two-group
+mayr2021-C23	ediga2025	replication	state_genes_shift	reproduced	3.2497	3.2497	14.0	10.0	1.0	ediga2025		0.3513	1.3455	0.4573	two-group
+mayr2021-C23	derooij2023	replication	state_genes_shift	direction_only	0.8696	0.8696	6.0	12.0	1.0	derooij2023		0.3211	0.4348	0.5052	two-group
+mayr2021-C26	pittsburgh	replication	state_existence	direction_only	2.7259	2.7259	26.0	0.0	1.0	pittsburgh		0.1664			
+mayr2021-C26	natri2024	replication	state_existence	direction_only	15.8784	15.8784	80.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2918			
+mayr2021-C26	ediga2025	replication	state_existence	direction_only	1.8631	1.8631	28.0	0.0	1.0	ediga2025		0.1727			
+mayr2021-C26	derooij2023	replication	state_existence	direction_only	3.3534	3.3534	18.0	0.0	1.0	derooij2023		0.1384			
+mayr2021-C26	adams2020	replication	state_existence	direction_only	3.2387	3.2387	50.0	0.0	1.0	adams2020		0.2307			
+mayr2021-C31	reyfman2019	replication	de_genes	direction_only	0.7196	0.7196	6.0	8.0	1.0	reyfman2019		0.0902	0.3886	0.545	two-group
+mayr2021-C31	pittsburgh	replication	de_genes	reproduced	2.9874	2.9874	19.0	13.0	1.0	pittsburgh		0.1561	1.0753	0.3842	two-group
+mayr2021-C31	natri2024	replication	de_genes	reproduced	3.4205	3.4205	49.0	46.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3135	0.7022	0.2115	two-group
+mayr2021-C31	ediga2025	replication	de_genes	reproduced	3.8571	3.8571	17.0	11.0	1.0	ediga2025		0.1296	1.4925	0.4353	two-group
+mayr2021-C31	derooij2023	replication	de_genes	direction_only	2.3249	2.3249	6.0	12.0	1.0	derooij2023		0.0927	1.1624	0.5362	two-group
+mayr2021-C31	adams2020	replication	de_genes	direction_only	2.1025	2.1025	13.0	16.0	1.0	adams2020		0.1542	0.7851	0.3874	two-group
+mayr2021-C31	angeleslopez2025	replication	de_genes	reproduced	4.2469	4.2469	6.0	9.0	1.0	angeleslopez2025		0.0637	2.2383	0.6669	two-group
+mayr2021-C34	reyfman2019	replication	state_existence	not_reproduced	-2.8062	-2.8062	16.0	0.0	1.0	reyfman2019		0.0932			
+mayr2021-C34	pittsburgh	replication	state_existence	direction_only	1.4159	1.4159	36.0	0.0	1.0	pittsburgh		0.1398			
+mayr2021-C34	natri2024	replication	state_existence	not_reproduced	-0.3807	-0.3807	117.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.252			
+mayr2021-C34	ediga2025	replication	state_existence	not_reproduced	-0.1371	-0.1371	29.0	0.0	1.0	ediga2025		0.1255			
+mayr2021-C34	derooij2023	replication	state_existence	not_reproduced	-0.8261	-0.8261	18.0	0.0	1.0	derooij2023		0.0989			
+mayr2021-C34	adams2020	replication	state_existence	direction_only	1.2557	1.2557	74.0	0.0	1.0	adams2020		0.2004			
+mayr2021-C34	angeleslopez2025	replication	state_existence	direction_only	1.1291	1.1291	15.0	0.0	1.0	angeleslopez2025		0.0902			
+morse2019-C01	reyfman2019	replication	state_versus	reproduced	2.6601	2.6601	8.0	0.0	1.0	reyfman2019	transferred state labels	0.0768	5.5345	2.2242	correlation
+morse2019-C01	natri2024	replication	state_versus	reproduced	6.1208	6.1208	31.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1761	6.0849	1.1694	correlation
+morse2019-C01	vannan2025	replication	state_versus	reproduced	6.2303	6.2303	32.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1789	6.0849	1.1504	correlation
+morse2019-C01	derooij2023	replication	state_versus	reproduced	3.6683	3.6683	13.0	0.0	1.0	derooij2023		0.1011	6.0849	1.849	correlation
+morse2019-C01	adams2020	replication	state_versus	reproduced	7.4748	7.4748	74.0	0.0	1.0	adams2020	transferred state labels	0.3001	3.5112	0.473	correlation
+morse2019-C01	pittsburgh	source	state_versus	reproduced	5.7804	5.7804	28.0	0.0	1.0	pittsburgh	transferred state labels	0.1669	6.0849	1.2327	correlation
+morse2019-C02	reyfman2019	replication	state_versus	reproduced	2.6601	2.6601	8.0	0.0	1.0	reyfman2019	transferred state labels	0.0768	5.5345	2.2242	correlation
+morse2019-C02	natri2024	replication	state_versus	reproduced	6.1208	6.1208	31.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1761	6.0849	1.1694	correlation
+morse2019-C02	vannan2025	replication	state_versus	reproduced	6.2303	6.2303	32.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1789	6.0849	1.1504	correlation
+morse2019-C02	derooij2023	replication	state_versus	reproduced	3.6683	3.6683	13.0	0.0	1.0	derooij2023		0.1011	6.0849	1.849	correlation
+morse2019-C02	adams2020	replication	state_versus	reproduced	7.4748	7.4748	74.0	0.0	1.0	adams2020	transferred state labels	0.3001	3.5112	0.473	correlation
+morse2019-C02	pittsburgh	source	state_versus	reproduced	5.7804	5.7804	28.0	0.0	1.0	pittsburgh	transferred state labels	0.1669	6.0849	1.2327	correlation
+morse2019-C03	reyfman2019	replication	state_existence	direction_only	9.0651	9.0651	16.0	0.0	1.0	reyfman2019		0.0564			
+morse2019-C03	moore2026	replication	state_existence	direction_only	5.5318	5.5318	16.0	0.0	1.0	moore2026	other region	0.0564			
+morse2019-C03	natri2024	replication	state_existence	reproduced	7.6824	7.6824	117.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1525			
+morse2019-C03	vannan2025	replication	state_existence	direction_only	0.4058	0.4058	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0834			
+morse2019-C03	zhao2024	replication	state_existence	direction_only	2.0374	2.0374	32.0	0.0	1.0	zhao2024	other region	0.0798			
+morse2019-C03	blumhagen2026	replication	state_existence	direction_only	0.3211	0.3211	28.0	0.0	1.0	blumhagen2026		0.0746			
+morse2019-C03	ediga2025	replication	state_existence	direction_only	4.524	4.524	29.0	0.0	1.0	ediga2025		0.0759			
+morse2019-C03	derooij2023	replication	state_existence	direction_only	4.1504	4.1504	18.0	0.0	1.0	derooij2023		0.0598			
+morse2019-C03	adams2020	replication	state_existence	reproduced	13.1386	13.1386	78.0	0.0	1.0	adams2020		0.1245			
+morse2019-C03	pittsburgh	source	state_existence	reproduced	6.5803	6.5803	36.0	0.0	1.0	pittsburgh		0.0846			
+morse2019-C03	angeleslopez2025	replication	state_existence	direction_only	3.5955	3.5955	15.0	0.0	1.0	angeleslopez2025		0.0546			
+morse2019-C03	markov2025	replication	state_existence	direction_only	4.2045	4.2045	14.0	0.0	1.0	markov2025	other region	0.0528			
+morse2019-C03	jaeger2022	replication	state_existence	reproduced	5.0136	5.0136	10.0	0.0	1.0	jaeger2022	other region	0.0446			
+morse2019-C05	reyfman2019	replication	composition_clr	direction_only	0.2429	0.2429	4.0	8.0	1.0	reyfman2019		0.0389	0.1487	0.6131	two-group
+morse2019-C05	natri2024	replication	composition_clr	direction_only	1.2792	1.2792	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3086	0.271	0.2128	two-group
+morse2019-C05	vannan2025	replication	composition_clr	direction_only	0.533	0.533	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0743	0.235	0.4424	two-group
+morse2019-C05	blumhagen2026	replication	composition_clr	direction_only	0.1382	0.1382	15.0	13.0	1.0	blumhagen2026		0.1008	0.0524	0.379	two-group
+morse2019-C05	ediga2025	replication	composition_clr	not_reproduced	-0.382	-0.382	18.0	11.0	1.0	ediga2025		0.0986	-0.1462	0.3832	two-group
+morse2019-C05	derooij2023	replication	composition_clr	direction_only	1.1513	1.1513	6.0	12.0	1.0	derooij2023		0.0563	0.5756	0.5091	two-group
+morse2019-C05	adams2020	replication	composition_clr	not_reproduced	-0.7779	-0.7779	32.0	28.0	1.0	adams2020		0.2111	-0.2013	0.2594	two-group
+morse2019-C05	pittsburgh	source	composition_clr	reproduced	2.4986	2.4986	7.0	14.0	1.0	pittsburgh		0.0592	1.1566	0.4961	two-group
+morse2019-C05	angeleslopez2025	replication	composition_clr	not_reproduced	-0.4003	-0.4003	6.0	9.0	1.0	angeleslopez2025		0.0522	-0.211	0.5285	two-group
+morse2019-C06	reyfman2019	replication	state_genes_shift	reproduced	2.7445	2.7445	4.0	7.0	1.0	reyfman2019		0.0929	1.7202	0.7262	two-group
+morse2019-C06	natri2024	replication	state_genes_shift	reproduced	2.567	2.567	32.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1605	0.9686	0.3922	two-group
+morse2019-C06	vannan2025	replication	state_genes_shift	not_reproduced	-1.7329	-1.7329	12.0	7.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1365	-0.8242	0.494	two-group
+morse2019-C06	ediga2025	replication	state_genes_shift	direction_only	1.7142	1.7142	17.0	6.0	1.0	ediga2025		0.1375	0.814	0.4898	two-group
+morse2019-C06	derooij2023	replication	state_genes_shift	direction_only	0.5659	0.5659	4.0	11.0	1.0	derooij2023		0.1171	0.3304	0.587	two-group
+morse2019-C06	adams2020	replication	state_genes_shift	reproduced	2.1264	2.1264	29.0	3.0	1.0	adams2020		0.1094	1.2896	0.6275	two-group
+morse2019-C06	pittsburgh	source	state_genes_shift	not_reproduced	0.0	-0.0	7.0	6.0	1.0	pittsburgh		0.1232	-0.0	0.5563	two-group
+morse2019-C06	angeleslopez2025	replication	state_genes_shift	not_reproduced	-0.3441	-0.3441	6.0	7.0	1.0	angeleslopez2025		0.1229	-0.1914	0.5576	two-group
+morse2019-C07	reyfman2019	replication	composition_clr	direction_only	0.9008	0.9008	4.0	8.0	1.0	reyfman2019		0.0427	0.5516	0.6226	two-group
+morse2019-C07	natri2024	replication	composition_clr	reproduced	2.5543	2.5543	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3559	0.5411	0.2156	two-group
+morse2019-C07	vannan2025	replication	composition_clr	direction_only	0.2487	0.2487	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.085	0.1097	0.4413	two-group
+morse2019-C07	ediga2025	replication	composition_clr	reproduced	2.3148	2.3148	18.0	11.0	1.0	ediga2025		0.1034	0.8859	0.4	two-group
+morse2019-C07	derooij2023	replication	composition_clr	direction_only	0.4098	0.4098	6.0	12.0	1.0	derooij2023		0.0659	0.2049	0.5012	two-group
+morse2019-C07	adams2020	replication	composition_clr	reproduced	3.9933	3.9933	32.0	28.0	1.0	adams2020		0.2181	1.0334	0.2754	two-group
+morse2019-C07	pittsburgh	source	composition_clr	direction_only	1.914	1.914	7.0	14.0	1.0	pittsburgh		0.071	0.886	0.4827	two-group
+morse2019-C07	angeleslopez2025	replication	composition_clr	direction_only	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0581	0.4546	0.5335	two-group
+morse2019-C08	reyfman2019	replication	state_share	reproduced	2.4052	2.4052	4.0	8.0	1.0	reyfman2019	transferred state labels	0.0411	1.4729	0.6822	two-group
+morse2019-C08	natri2024	replication	state_share	reproduced	4.853	4.853	37.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3514	1.0617	0.2334	two-group
+morse2019-C08	vannan2025	replication	state_share	direction_only	1.3147	1.3147	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0946	0.5797	0.4499	two-group
+morse2019-C08	ediga2025	replication	state_share	reproduced	2.5395	2.5395	18.0	11.0	1.0	ediga2025	transferred state labels	0.1177	0.9719	0.4034	two-group
+morse2019-C08	derooij2023	replication	state_share	reproduced	2.2499	2.2499	6.0	12.0	1.0	derooij2023	transferred state labels	0.0672	1.1249	0.534	two-group
+morse2019-C08	adams2020	replication	state_share	reproduced	4.3731	4.3731	32.0	20.0	1.0	adams2020		0.1991	1.2465	0.3101	two-group
+morse2019-C08	pittsburgh	source	state_share	reproduced	3.8829	3.8829	7.0	13.0	1.0	pittsburgh	transferred state labels	0.0633	1.8204	0.5501	two-group
+morse2019-C08	angeleslopez2025	replication	state_share	direction_only	1.2165	1.2165	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0657	0.6412	0.5399	two-group
+morse2019-C09	reyfman2019	replication	state_share	direction_only	1.4272	1.4272	4.0	8.0	1.0	reyfman2019	transferred state labels	0.0496	0.874	0.6378	two-group
+morse2019-C09	natri2024	replication	state_share	reproduced	4.1704	4.1704	37.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3823	0.9124	0.2297	two-group
+morse2019-C09	vannan2025	replication	state_share	reproduced	2.2386	2.2386	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0927	0.9871	0.4665	two-group
+morse2019-C09	derooij2023	replication	state_share	direction_only	0.6845	0.6845	6.0	12.0	1.0	derooij2023	transferred state labels	0.0796	0.3423	0.5032	two-group
+morse2019-C09	adams2020	replication	state_share	reproduced	2.5674	2.5674	32.0	20.0	1.0	adams2020		0.2335	0.7318	0.2939	two-group
+morse2019-C09	pittsburgh	source	state_share	direction_only	0.3864	0.3864	7.0	13.0	1.0	pittsburgh	transferred state labels	0.0914	0.1812	0.4697	two-group
+morse2019-C09	angeleslopez2025	replication	state_share	direction_only	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0709	0.4546	0.5335	two-group
+morse2019-C10	reyfman2019	replication	composition_clr	reproduced	-2.1933	2.1933	4.0	8.0	1.0	reyfman2019		0.0426	1.3431	0.6709	two-group
+morse2019-C10	natri2024	replication	composition_clr	reproduced	-6.0188	6.0188	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3563	1.275	0.232	two-group
+morse2019-C10	vannan2025	replication	composition_clr	reproduced	-3.8021	3.8021	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0733	1.6766	0.5112	two-group
+morse2019-C10	ediga2025	replication	composition_clr	reproduced	-4.2924	4.2924	18.0	11.0	1.0	ediga2025		0.0993	1.6427	0.4393	two-group
+morse2019-C10	derooij2023	replication	composition_clr	reproduced	-2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.0672	1.1249	0.534	two-group
+morse2019-C10	adams2020	replication	composition_clr	reproduced	-5.075	5.075	32.0	28.0	1.0	adams2020		0.2357	1.3133	0.2852	two-group
+morse2019-C10	pittsburgh	source	composition_clr	reproduced	-4.1422	4.1422	7.0	14.0	1.0	pittsburgh		0.0635	1.9175	0.5494	two-group
+morse2019-C10	angeleslopez2025	replication	composition_clr	direction_only	-1.8362	1.8362	6.0	9.0	1.0	angeleslopez2025		0.062	0.9677	0.5559	two-group
+morse2019-C11	reyfman2019	replication	state_share	reproduced	-2.6487	2.6487	4.0	8.0	1.0	reyfman2019	transferred state labels	0.0454	1.622	0.6961	two-group
+morse2019-C11	natri2024	replication	state_share	reproduced	-1.9957	1.9957	38.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2787	0.4333	0.2196	two-group
+morse2019-C11	vannan2025	replication	state_share	direction_only	-0.6751	0.6751	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1015	0.2977	0.4433	two-group
+morse2019-C11	ediga2025	replication	state_share	direction_only	-1.7754	1.7754	18.0	11.0	1.0	ediga2025	transferred state labels	0.1239	0.6795	0.393	two-group
+morse2019-C11	derooij2023	replication	state_share	direction_only	-0.5929	0.5929	6.0	12.0	1.0	derooij2023		0.0819	0.2965	0.5024	two-group
+morse2019-C11	adams2020	replication	state_share	direction_only	-1.2965	1.2965	32.0	28.0	1.0	adams2020	transferred state labels	0.2263	0.3355	0.2606	two-group
+morse2019-C11	pittsburgh	source	state_share	reproduced	-2.9563	2.9563	7.0	14.0	1.0	pittsburgh	transferred state labels	0.0801	1.3685	0.5088	two-group
+morse2019-C11	angeleslopez2025	replication	state_share	reproduced	-2.6697	2.6697	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0622	1.407	0.5863	two-group
+morse2019-C13	natri2024	replication	composition_clr	direction_only	-1.5839	1.5839	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3167	0.3355	0.2133	two-group
+morse2019-C13	vannan2025	replication	composition_clr	reproduced	-3.0203	3.0203	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0609	1.3318	0.4865	two-group
+morse2019-C13	zhao2024	replication	composition_clr	reproduced	-2.6312	2.6312	21.0	15.0	1.0	zhao2024	other region	0.115	0.8895	0.3539	two-group
+morse2019-C13	unterman2024	replication	composition_clr	direction_only	-0.7692	0.7692	25.0	13.0	1.0	unterman2024	other region	0.1223	0.263	0.3433	two-group
+morse2019-C13	derooij2023	replication	composition_clr	direction_only	-0.4098	0.4098	6.0	12.0	1.0	derooij2023		0.0574	0.2049	0.5012	two-group
+morse2019-C13	adams2020	replication	composition_clr	direction_only	-1.4595	1.4595	32.0	28.0	1.0	adams2020		0.2114	0.3777	0.2611	two-group
+morse2019-C13	pittsburgh	source	composition_clr	direction_only	-0.9897	0.9897	7.0	14.0	1.0	pittsburgh		0.0657	0.4582	0.4683	two-group
+morse2019-C13	angeleslopez2025	replication	composition_clr	direction_only	-0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0506	0.4546	0.5335	two-group
+morse2019-C14	reyfman2019	replication	state_share	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019	transferred state labels	0.1068	1.7606	0.71	two-group
+morse2019-C14	natri2024	replication	state_share	reproduced	6.8655	6.8655	38.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2191	1.4908	0.2451	two-group
+morse2019-C14	vannan2025	replication	state_share	direction_only	0.533	0.533	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1658	0.235	0.4424	two-group
+morse2019-C14	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1503	-0.3423	0.5032	two-group
+morse2019-C14	adams2020	replication	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	transferred state labels	0.2129	0.8033	0.269	two-group
+morse2019-C14	pittsburgh	source	state_share	reproduced	3.4723	3.4723	7.0	14.0	1.0	pittsburgh	transferred state labels	0.145	1.6074	0.5252	two-group
+morse2019-C15	reyfman2019	replication	state_share	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019	transferred state labels	0.1068	1.7606	0.71	two-group
+morse2019-C15	natri2024	replication	state_share	reproduced	6.8655	6.8655	38.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2191	1.4908	0.2451	two-group
+morse2019-C15	vannan2025	replication	state_share	direction_only	0.533	0.533	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1658	0.235	0.4424	two-group
+morse2019-C15	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1503	-0.3423	0.5032	two-group
+morse2019-C15	adams2020	replication	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	transferred state labels	0.2129	0.8033	0.269	two-group
+morse2019-C15	pittsburgh	source	state_share	reproduced	3.4723	3.4723	7.0	14.0	1.0	pittsburgh	transferred state labels	0.145	1.6074	0.5252	two-group
+morse2019-C17	reyfman2019	replication	composition_clr	not_reproduced	1.2423	1.2423	4.0	8.0	1.0	reyfman2019		0.0509	0.7607	0.6318	two-group
+morse2019-C17	natri2024	replication	composition_clr	not_reproduced	0.7899	0.7899	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1444	0.1673	0.2122	two-group
+morse2019-C17	vannan2025	replication	composition_clr	reproduced	3.4467	3.4467	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0701	1.5199	0.4994	two-group
+morse2019-C17	zhao2024	replication	composition_clr	not_reproduced	-0.8664	-0.8664	21.0	15.0	1.0	zhao2024	other region	0.1058	-0.2929	0.3398	two-group
+morse2019-C17	unterman2024	replication	composition_clr	not_reproduced	-1.5692	-1.5692	25.0	13.0	1.0	unterman2024	other region	0.1037	-0.5366	0.3474	two-group
+morse2019-C17	blumhagen2026	replication	composition_clr	not_reproduced	1.9347	1.9347	15.0	13.0	1.0	blumhagen2026		0.0925	0.7331	0.3914	two-group
+morse2019-C17	ediga2025	replication	composition_clr	not_reproduced	0.1573	0.1573	18.0	11.0	1.0	ediga2025		0.0946	0.0602	0.3828	two-group
+morse2019-C17	derooij2023	replication	composition_clr	not_reproduced	-0.9631	-0.9631	6.0	12.0	1.0	derooij2023		0.0689	-0.4816	0.5064	two-group
+morse2019-C17	adams2020	replication	composition_clr	not_reproduced	-0.3186	-0.3186	32.0	28.0	1.0	adams2020		0.1296	-0.0824	0.2589	two-group
+morse2019-C17	pittsburgh	source	composition_clr	not_reproduced	-1.2905	-1.2905	7.0	14.0	1.0	pittsburgh		0.0751	-0.5974	0.472	two-group
+morse2019-C17	angeleslopez2025	replication	composition_clr	not_reproduced	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0644	0.4546	0.5335	two-group
+morse2019-C18	natri2024	replication	composition_clr	not_reproduced	0.2205	0.2205	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2568	0.0467	0.2119	two-group
+morse2019-C18	ediga2025	replication	composition_clr	not_reproduced	-0.7866	-0.7866	18.0	11.0	1.0	ediga2025		0.1655	-0.301	0.3847	two-group
+morse2019-C18	derooij2023	replication	composition_clr	not_reproduced	0.3183	0.3183	6.0	12.0	1.0	derooij2023		0.1223	0.1591	0.5007	two-group
+morse2019-C18	adams2020	replication	composition_clr	not_reproduced	1.741	1.741	32.0	28.0	1.0	adams2020		0.2279	0.4505	0.262	two-group
+morse2019-C18	pittsburgh	source	composition_clr	reproduced	3.5931	3.5931	7.0	14.0	1.0	pittsburgh		0.1138	1.6633	0.5293	two-group
+morse2019-C18	angeleslopez2025	replication	composition_clr	not_reproduced	0.5144	0.5144	6.0	9.0	1.0	angeleslopez2025		0.1137	0.2711	0.5294	two-group
+morse2019-C19	reyfman2019	replication	de_genes	reproduced	3.5472	3.5472	4.0	8.0	1.0	reyfman2019		0.0611	2.1722	0.756	two-group
+morse2019-C19	natri2024	replication	de_genes	reproduced	5.8291	5.8291	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.164	1.2545	0.2351	two-group
+morse2019-C19	vannan2025	replication	de_genes	direction_only	1.5535	1.5535	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.11	0.685	0.4535	two-group
+morse2019-C19	blumhagen2026	replication	de_genes	direction_only	2.5348	2.5348	15.0	13.0	1.0	blumhagen2026		0.1222	0.9605	0.4001	two-group
+morse2019-C19	ediga2025	replication	de_genes	reproduced	3.1996	3.1996	18.0	11.0	1.0	ediga2025		0.1187	1.2245	0.4151	two-group
+morse2019-C19	derooij2023	replication	de_genes	not_reproduced	-1.4289	-1.4289	6.0	12.0	1.0	derooij2023		0.0975	-0.7144	0.514	two-group
+morse2019-C19	adams2020	replication	de_genes	reproduced	5.2742	5.2742	32.0	28.0	1.0	adams2020		0.1506	1.3648	0.2872	two-group
+morse2019-C19	pittsburgh	source	de_genes	reproduced	4.6698	4.6698	7.0	14.0	1.0	pittsburgh		0.0871	2.1617	0.5706	two-group
+morse2019-C19	angeleslopez2025	replication	de_genes	direction_only	2.0142	2.0142	6.0	9.0	1.0	angeleslopez2025		0.0887	1.0616	0.5616	two-group
+morse2019-C20	reyfman2019	replication	de_genes	reproduced	3.634	3.634	4.0	8.0	1.0	reyfman2019		0.0617	2.2254	0.7625	two-group
+morse2019-C20	natri2024	replication	de_genes	direction_only	0.8951	0.8951	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1911	0.1926	0.2157	two-group
+morse2019-C20	blumhagen2026	replication	de_genes	direction_only	0.3013	0.3013	15.0	13.0	1.0	blumhagen2026		0.1383	0.1142	0.3792	two-group
+morse2019-C20	ediga2025	replication	de_genes	not_reproduced	-0.0066	-0.0066	18.0	11.0	1.0	ediga2025		0.1373	-0.0025	0.3827	two-group
+morse2019-C20	derooij2023	replication	de_genes	direction_only	1.5669	1.5669	6.0	12.0	1.0	derooij2023		0.1024	0.7835	0.5168	two-group
+morse2019-C20	adams2020	replication	de_genes	reproduced	3.9271	3.9271	32.0	28.0	1.0	adams2020		0.1715	1.0162	0.2749	two-group
+morse2019-C20	pittsburgh	source	de_genes	direction_only	2.6064	2.6064	7.0	14.0	1.0	pittsburgh		0.1065	1.2065	0.4989	two-group
+morse2019-C20	angeleslopez2025	replication	de_genes	direction_only	2.2713	2.2713	6.0	9.0	1.0	angeleslopez2025		0.0912	1.1971	0.5706	two-group
+morse2019-C21	reyfman2019	replication	de_genes	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019		0.0758	1.7606	0.71	two-group
+morse2019-C21	natri2024	replication	de_genes	reproduced	7.1646	7.1646	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1745	1.5419	0.2446	two-group
+morse2019-C21	blumhagen2026	replication	de_genes	direction_only	0.6705	0.6705	15.0	13.0	1.0	blumhagen2026		0.1397	0.2541	0.3805	two-group
+morse2019-C21	ediga2025	replication	de_genes	reproduced	3.3036	3.3036	18.0	11.0	1.0	ediga2025		0.1307	1.2643	0.4172	two-group
+morse2019-C21	derooij2023	replication	de_genes	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1114	-0.3423	0.5032	two-group
+morse2019-C21	adams2020	replication	de_genes	reproduced	5.5639	5.5639	32.0	28.0	1.0	adams2020		0.1629	1.4398	0.2902	two-group
+morse2019-C21	pittsburgh	source	de_genes	reproduced	3.3619	3.3619	7.0	14.0	1.0	pittsburgh		0.1076	1.5563	0.5215	two-group
+morse2019-C21	angeleslopez2025	replication	de_genes	reproduced	2.3743	2.3743	6.0	9.0	1.0	angeleslopez2025		0.0974	1.2514	0.5744	two-group
+morse2019-C23	reyfman2019	replication	de_genes	reproduced	2.7445	2.7445	4.0	7.0	1.0	reyfman2019		0.0417	1.7202	0.7262	two-group
+morse2019-C23	natri2024	replication	de_genes	reproduced	5.7269	5.7269	29.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2203	1.5803	0.3158	two-group
+morse2019-C23	vannan2025	replication	de_genes	reproduced	3.8021	3.8021	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0841	1.6766	0.5112	two-group
+morse2019-C23	blumhagen2026	replication	de_genes	reproduced	3.2831	3.2831	15.0	13.0	1.0	blumhagen2026		0.1283	1.2441	0.4138	two-group
+morse2019-C23	ediga2025	replication	de_genes	reproduced	4.1576	4.1576	18.0	11.0	1.0	ediga2025		0.1156	1.5911	0.436	two-group
+morse2019-C23	derooij2023	replication	de_genes	reproduced	2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.077	1.1249	0.534	two-group
+morse2019-C23	adams2020	replication	de_genes	direction_only	2.2469	2.2469	26.0	15.0	1.0	adams2020		0.1969	0.7285	0.3341	two-group
+morse2019-C23	pittsburgh	source	de_genes	reproduced	4.0019	4.0019	7.0	11.0	1.0	pittsburgh		0.065	1.9349	0.5812	two-group
+morse2019-C23	angeleslopez2025	replication	de_genes	direction_only	1.8362	1.8362	6.0	9.0	1.0	angeleslopez2025		0.0711	0.9677	0.5559	two-group
+morse2019-C24	reyfman2019	replication	de_genes	direction_only	2.3492	2.3492	4.0	7.0	1.0	reyfman2019		0.049	1.4725	0.701	two-group
+morse2019-C24	natri2024	replication	de_genes	reproduced	3.6362	3.6362	29.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2812	1.0034	0.2927	two-group
+morse2019-C24	vannan2025	replication	de_genes	reproduced	3.731	3.731	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.093	1.6452	0.5088	two-group
+morse2019-C24	ediga2025	replication	de_genes	reproduced	3.1687	3.1687	18.0	11.0	1.0	ediga2025		0.1402	1.2127	0.4145	two-group
+morse2019-C24	derooij2023	replication	de_genes	reproduced	2.3614	2.3614	6.0	12.0	1.0	derooij2023		0.0834	1.1807	0.5373	two-group
+morse2019-C24	adams2020	replication	de_genes	reproduced	4.9126	4.9126	26.0	15.0	1.0	adams2020		0.177	1.5928	0.3689	two-group
+morse2019-C24	pittsburgh	source	de_genes	reproduced	2.1134	2.1134	7.0	11.0	1.0	pittsburgh		0.0916	1.0218	0.5126	two-group
+morse2019-C24	angeleslopez2025	replication	de_genes	direction_only	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0846	0.4546	0.5335	two-group
+morse2019-C25	reyfman2019	replication	de_genes	not_reproduced	-0.37	-0.37	4.0	8.0	1.0	reyfman2019		0.0696	-0.2266	0.6141	two-group
+morse2019-C25	natri2024	replication	de_genes	direction_only	2.3782	2.3782	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1727	0.5118	0.2186	two-group
+morse2019-C25	vannan2025	replication	de_genes	direction_only	0.1104	0.1104	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.104	0.0487	0.441	two-group
+morse2019-C25	blumhagen2026	replication	de_genes	not_reproduced	-0.3313	-0.3313	15.0	13.0	1.0	blumhagen2026		0.1205	-0.1255	0.3793	two-group
+morse2019-C25	ediga2025	replication	de_genes	direction_only	0.1571	0.1571	18.0	11.0	1.0	ediga2025		0.1195	0.0601	0.3828	two-group
+morse2019-C25	derooij2023	replication	de_genes	not_reproduced	-1.0973	-1.0973	6.0	12.0	1.0	derooij2023		0.0886	-0.5486	0.5083	two-group
+morse2019-C25	adams2020	replication	de_genes	not_reproduced	-1.5821	-1.5821	32.0	28.0	1.0	adams2020		0.1581	-0.4094	0.2615	two-group
+morse2019-C25	pittsburgh	source	de_genes	direction_only	2.019	2.019	7.0	14.0	1.0	pittsburgh		0.0937	0.9346	0.4849	two-group
+morse2019-C25	angeleslopez2025	replication	de_genes	direction_only	2.7749	2.7749	6.0	9.0	1.0	angeleslopez2025		0.0733	1.4625	0.5908	two-group
+morse2019-C26	reyfman2019	replication	de_genes	direction_only	1.1	1.1	4.0	8.0	1.0	reyfman2019		0.1145	0.6736	0.6276	two-group
+morse2019-C26	natri2024	replication	de_genes	reproduced	2.8603	2.8603	38.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1791	0.6156	0.2202	two-group
+morse2019-C26	ediga2025	replication	de_genes	direction_only	2.1364	2.1364	18.0	11.0	1.0	ediga2025		0.1519	0.8176	0.3975	two-group
+morse2019-C26	derooij2023	replication	de_genes	not_reproduced	-2.5142	-2.5142	6.0	12.0	1.0	derooij2023		0.1279	-1.2571	0.5421	two-group
+morse2019-C26	adams2020	replication	de_genes	direction_only	0.1983	0.1983	32.0	28.0	1.0	adams2020		0.1738	0.0513	0.2588	two-group
+morse2019-C26	pittsburgh	source	de_genes	not_reproduced	-1.8223	-1.8223	7.0	14.0	1.0	pittsburgh		0.138	-0.8435	0.4809	two-group
+morse2019-C26	angeleslopez2025	replication	de_genes	contradicted	-3.5079	-3.5079	6.0	9.0	1.0	angeleslopez2025		0.1148	-1.8488	0.6259	two-group
+morse2019-C27	reyfman2019	replication	geneset_shift	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019		0.1103	1.7606	0.71	two-group
+morse2019-C27	vannan2025	replication	geneset_shift	direction_only	0.068	0.068	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1749	0.03	0.441	two-group
+morse2019-C27	blumhagen2026	replication	geneset_shift	direction_only	1.0595	1.0595	15.0	13.0	1.0	blumhagen2026		0.1923	0.4015	0.3827	two-group
+morse2019-C27	adams2020	replication	geneset_shift	reproduced	5.7566	5.7566	32.0	28.0	1.0	adams2020		0.2202	1.4897	0.2923	two-group
+morse2019-C27	pittsburgh	source	geneset_shift	reproduced	3.3619	3.3619	7.0	14.0	1.0	pittsburgh		0.1525	1.5563	0.5215	two-group
+morse2019-C27	angeleslopez2025	replication	geneset_shift	direction_only	0.7455	0.7455	6.0	9.0	1.0	angeleslopez2025		0.1498	0.3929	0.5319	two-group
+morse2019-C28	reyfman2019	replication	geneset_shift	reproduced	2.875	2.875	4.0	8.0	1.0	reyfman2019		0.1103	1.7606	0.71	two-group
+morse2019-C28	vannan2025	replication	geneset_shift	direction_only	0.068	0.068	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1749	0.03	0.441	two-group
+morse2019-C28	blumhagen2026	replication	geneset_shift	direction_only	1.0595	1.0595	15.0	13.0	1.0	blumhagen2026		0.1923	0.4015	0.3827	two-group
+morse2019-C28	adams2020	replication	geneset_shift	reproduced	5.7566	5.7566	32.0	28.0	1.0	adams2020		0.2202	1.4897	0.2923	two-group
+morse2019-C28	pittsburgh	source	geneset_shift	reproduced	3.3619	3.3619	7.0	14.0	1.0	pittsburgh		0.1525	1.5563	0.5215	two-group
+morse2019-C28	angeleslopez2025	replication	geneset_shift	direction_only	0.7455	0.7455	6.0	9.0	1.0	angeleslopez2025		0.1498	0.3929	0.5319	two-group
+morse2019-C29	reyfman2019	replication	geneset_shift	reproduced	2.7445	2.7445	4.0	7.0	1.0	reyfman2019		0.0929	1.7202	0.7262	two-group
+morse2019-C29	natri2024	replication	geneset_shift	reproduced	2.567	2.567	32.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1605	0.9686	0.3922	two-group
+morse2019-C29	vannan2025	replication	geneset_shift	not_reproduced	-1.7329	-1.7329	12.0	7.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1365	-0.8242	0.494	two-group
+morse2019-C29	ediga2025	replication	geneset_shift	direction_only	1.7142	1.7142	17.0	6.0	1.0	ediga2025		0.1375	0.814	0.4898	two-group
+morse2019-C29	derooij2023	replication	geneset_shift	direction_only	0.5659	0.5659	4.0	11.0	1.0	derooij2023		0.1171	0.3304	0.587	two-group
+morse2019-C29	adams2020	replication	geneset_shift	reproduced	2.1264	2.1264	29.0	3.0	1.0	adams2020		0.1094	1.2896	0.6275	two-group
+morse2019-C29	pittsburgh	source	geneset_shift	not_reproduced	0.0	-0.0	7.0	6.0	1.0	pittsburgh		0.1232	-0.0	0.5563	two-group
+morse2019-C29	angeleslopez2025	replication	geneset_shift	not_reproduced	-0.3441	-0.3441	6.0	7.0	1.0	angeleslopez2025		0.1229	-0.1914	0.5576	two-group
+morse2019-C30	natri2024	replication	de_genes	direction_only	1.1635	1.1635	23.0	15.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.249	0.3861	0.3348	two-group
+morse2019-C30	blumhagen2026	replication	de_genes	not_reproduced	-0.9717	-0.9717	15.0	10.0	1.0	blumhagen2026		0.1985	-0.3967	0.4121	two-group
+morse2019-C30	derooij2023	replication	de_genes	direction_only	1.066	1.066	6.0	12.0	1.0	derooij2023		0.1515	0.533	0.5078	two-group
+morse2019-C30	adams2020	replication	de_genes	direction_only	1.5554	1.5554	17.0	5.0	1.0	adams2020		0.1456	0.7913	0.5225	two-group
+morse2019-C30	pittsburgh	source	de_genes	direction_only	0.7482	0.7482	7.0	13.0	1.0	pittsburgh		0.1673	0.3507	0.4721	two-group
+morse2019-C30	angeleslopez2025	replication	de_genes	direction_only	2.7254	2.7254	4.0	7.0	1.0	angeleslopez2025		0.0881	1.7083	0.7249	two-group
+natri2024-C14	pittsburgh	replication	de_genes	contradicted	2.7875	2.7875	19.0	14.0	1.0	pittsburgh		0.2589	0.9818	0.3724	two-group
+natri2024-C14	vannan2025	replication	de_genes	contradicted	3.1192	3.1192	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2394	1.2125	0.4156	two-group
+natri2024-C14	derooij2023	replication	de_genes	contradicted	2.4712	2.4712	6.0	12.0	1.0	derooij2023		0.1892	1.2356	0.5407	two-group
+natri2024-C14	adams2020	replication	de_genes	reproduced	0.2445	0.2445	32.0	28.0	1.0	adams2020		0.3125	0.0633	0.2588	two-group
+peyser2019-C02	wu2025	replication	composition_clr	reproduced	-0.8416	-0.8416	3.0	3.0	1.0	wu2025		0.1101	-0.6872	0.8402	two-group
+peyser2019-C02	truchi2025	replication	composition_clr	reproduced	0.8678	0.8678	12.0	18.0	1.0	truchi2025		0.2491	0.3234	0.375	two-group
+peyser2019-C02	strunz2020	replication	composition_clr	reproduced	-0.5417	-0.5417	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.211	-0.254	0.4705	two-group
+peyser2019-C02	aran2019	replication	composition_clr	reproduced	0.8761	0.8761	3.0	6.0	1.0	UCSF		0.1346	0.6195	0.722	two-group
+peyser2019-C02	peyser2019	source	composition_clr	reproduced	-0.1437	-0.1437	4.0	4.0	1.0	peyser2019		0.1381	-0.1016	0.7076	two-group
+peyser2019-C02	enomoto2024	replication	composition_clr	contradicted	-3.209	-3.209	10.0	5.0	1.0	enomoto2024		0.1571	-1.7576	0.6348	two-group
+peyser2019-C08	wu2025	replication	composition_clr	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.0814	1.343	0.9039	two-group
+peyser2019-C08	truchi2025	replication	composition_clr	reproduced	2.0108	2.0108	12.0	18.0	1.0	truchi2025		0.3505	0.7494	0.385	two-group
+peyser2019-C08	strunz2020	replication	composition_clr	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.191	1.9726	0.5631	two-group
+peyser2019-C08	aran2019	replication	composition_clr	direction_only	0.6013	0.6013	3.0	6.0	1.0	UCSF		0.1256	0.4252	0.7142	two-group
+peyser2019-C08	peyser2019	source	composition_clr	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.1007	1.5481	0.8061	two-group
+peyser2019-C08	enomoto2024	replication	composition_clr	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1508	1.864	0.6448	two-group
+peyser2019-C09	wu2025	replication	composition_clr	not_reproduced	-0.8416	-0.8416	3.0	3.0	1.0	wu2025		0.2037	-0.6872	0.8402	two-group
+peyser2019-C09	strunz2020	replication	composition_clr	reproduced	2.9285	2.9285	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.3164	1.3729	0.5166	two-group
+peyser2019-C09	peyser2019	source	composition_clr	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.2135	1.5481	0.8061	two-group
+peyser2019-C09	enomoto2024	replication	composition_clr	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.2664	1.864	0.6448	two-group
+reyfman2019-C01	pittsburgh	replication	state_share	reproduced	3.8065	3.8065	19.0	14.0	1.0	pittsburgh	transferred state labels	0.1651	1.3407	0.389	two-group
+reyfman2019-C01	natri2024	replication	state_share	reproduced	7.2377	7.2377	59.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2096	1.4069	0.2169	two-group
+reyfman2019-C01	vannan2025	replication	state_share	not_reproduced	-0.1171	-0.1171	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1652	-0.0455	0.3888	two-group
+reyfman2019-C01	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1367	-0.3423	0.5032	two-group
+reyfman2019-C01	adams2020	replication	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	transferred state labels	0.1968	0.8033	0.269	two-group
+reyfman2019-C01	reyfman2019	source	state_share	reproduced	2.5618	2.5618	8.0	8.0	1.0	reyfman2019	transferred state labels	0.1265	1.2809	0.5489	two-group
+reyfman2019-C02	pittsburgh	replication	state_existence	reproduced	76.9088	76.9088	36.0	0.0	1.0	pittsburgh		0.0849			
+reyfman2019-C02	moore2026	replication	state_existence	reproduced	25.0253	25.0253	16.0	0.0	1.0	moore2026	other region	0.0566			
+reyfman2019-C02	natri2024	replication	state_existence	direction_only	91.2421	91.2421	117.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1531			
+reyfman2019-C02	vannan2025	replication	state_existence	reproduced	3.9656	3.9656	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0837			
+reyfman2019-C02	zhao2024	replication	state_existence	direction_only	50.7545	50.7545	29.0	0.0	1.0	zhao2024	other region	0.0762			
+reyfman2019-C02	blumhagen2026	replication	state_existence	reproduced	7.7091	7.7091	28.0	0.0	1.0	blumhagen2026		0.0749			
+reyfman2019-C02	ediga2025	replication	state_existence	reproduced	55.995	55.995	29.0	0.0	1.0	ediga2025		0.0762			
+reyfman2019-C02	derooij2023	replication	state_existence	reproduced	63.522	63.522	18.0	0.0	1.0	derooij2023		0.0601			
+reyfman2019-C02	adams2020	replication	state_existence	reproduced	83.1963	83.1963	78.0	0.0	1.0	adams2020		0.125			
+reyfman2019-C02	reyfman2019	source	state_existence	reproduced	130.3056	130.3056	16.0	0.0	1.0	reyfman2019		0.0566			
+reyfman2019-C02	angeleslopez2025	replication	state_existence	reproduced	94.9517	94.9517	15.0	0.0	1.0	angeleslopez2025		0.0548			
+reyfman2019-C02	markov2025	replication	state_existence	reproduced	19.6812	19.6812	14.0	0.0	1.0	markov2025	other region	0.053			
+reyfman2019-C02	jaeger2022	replication	state_existence	direction_only	26.7055	26.7055	10.0	0.0	1.0	jaeger2022	other region	0.0448			
+reyfman2019-C03	pittsburgh	replication	de_genes	reproduced	5.6642	5.6642	19.0	14.0	1.0	pittsburgh		0.0985	1.995	0.4294	two-group
+reyfman2019-C03	natri2024	replication	de_genes	reproduced	5.8593	5.8593	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1631	1.1263	0.2068	two-group
+reyfman2019-C03	vannan2025	replication	de_genes	direction_only	1.953	1.953	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1058	0.7592	0.3995	two-group
+reyfman2019-C03	blumhagen2026	replication	de_genes	direction_only	2.5348	2.5348	15.0	13.0	1.0	blumhagen2026		0.1057	0.9605	0.4001	two-group
+reyfman2019-C03	ediga2025	replication	de_genes	reproduced	3.1996	3.1996	18.0	11.0	1.0	ediga2025		0.1019	1.2245	0.4151	two-group
+reyfman2019-C03	derooij2023	replication	de_genes	not_reproduced	-1.4289	-1.4289	6.0	12.0	1.0	derooij2023		0.0805	-0.7144	0.514	two-group
+reyfman2019-C03	adams2020	replication	de_genes	reproduced	5.2742	5.2742	32.0	28.0	1.0	adams2020		0.1377	1.3648	0.2872	two-group
+reyfman2019-C03	reyfman2019	source	de_genes	reproduced	3.0441	3.0441	8.0	8.0	1.0	reyfman2019		0.071	1.5221	0.5678	two-group
+reyfman2019-C03	angeleslopez2025	replication	de_genes	direction_only	2.0142	2.0142	6.0	9.0	1.0	angeleslopez2025		0.0721	1.0616	0.5616	two-group
+reyfman2019-C03	markov2025	replication	de_genes	direction_only	2.4669	2.4669	9.0	5.0	1.0	markov2025	other region	0.0638	1.376	0.6154	two-group
+reyfman2019-C04	pittsburgh	replication	de_genes	reproduced	4.3424	4.3424	19.0	14.0	1.0	pittsburgh		0.1169	1.5295	0.3994	two-group
+reyfman2019-C04	natri2024	replication	de_genes	reproduced	5.928	5.928	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1393	1.1395	0.2071	two-group
+reyfman2019-C04	blumhagen2026	replication	de_genes	not_reproduced	-0.5164	-0.5164	15.0	13.0	1.0	blumhagen2026		0.1194	-0.1957	0.3798	two-group
+reyfman2019-C04	ediga2025	replication	de_genes	reproduced	3.8169	3.8169	18.0	11.0	1.0	ediga2025		0.1132	1.4607	0.4281	two-group
+reyfman2019-C04	derooij2023	replication	de_genes	not_reproduced	-1.7066	-1.7066	6.0	12.0	1.0	derooij2023		0.1014	-0.8533	0.5198	two-group
+reyfman2019-C04	adams2020	replication	de_genes	reproduced	6.5815	6.5815	32.0	28.0	1.0	adams2020		0.129	1.7031	0.3019	two-group
+reyfman2019-C04	reyfman2019	source	de_genes	reproduced	4.7981	4.7981	8.0	8.0	1.0	reyfman2019		0.0852	2.399	0.6556	two-group
+reyfman2019-C04	angeleslopez2025	replication	de_genes	direction_only	0.9204	0.9204	6.0	9.0	1.0	angeleslopez2025		0.0996	0.4851	0.5344	two-group
+reyfman2019-C04	markov2025	replication	de_genes	direction_only	0.6896	0.6896	9.0	5.0	1.0	markov2025	other region	0.0961	0.3846	0.5625	two-group
+reyfman2019-C05	pittsburgh	replication	de_genes	not_reproduced	-0.4027	-0.4027	19.0	13.0	1.0	pittsburgh		0.1405	-0.145	0.3604	two-group
+reyfman2019-C05	natri2024	replication	de_genes	reproduced	2.4259	2.4259	49.0	46.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2732	0.498	0.2085	two-group
+reyfman2019-C05	blumhagen2026	replication	de_genes	direction_only	0.3353	0.3353	15.0	13.0	1.0	blumhagen2026		0.1302	0.1271	0.3793	two-group
+reyfman2019-C05	ediga2025	replication	de_genes	direction_only	1.8512	1.8512	17.0	11.0	1.0	ediga2025		0.1208	0.7163	0.3986	two-group
+reyfman2019-C05	derooij2023	replication	de_genes	direction_only	1.5287	1.5287	6.0	12.0	1.0	derooij2023		0.0795	0.7644	0.516	two-group
+reyfman2019-C05	adams2020	replication	de_genes	direction_only	1.4286	1.4286	13.0	16.0	1.0	adams2020		0.1299	0.5334	0.3799	two-group
+reyfman2019-C05	reyfman2019	source	de_genes	reproduced	3.2237	3.2237	6.0	8.0	1.0	reyfman2019		0.0558	1.741	0.6324	two-group
+reyfman2019-C05	angeleslopez2025	replication	de_genes	direction_only	1.841	1.841	6.0	9.0	1.0	angeleslopez2025		0.07	0.9703	0.556	two-group
+reyfman2019-C06	pittsburgh	replication	de_genes	reproduced	4.0979	4.0979	19.0	14.0	1.0	pittsburgh		0.1165	1.4434	0.3945	two-group
+reyfman2019-C06	natri2024	replication	de_genes	reproduced	6.9842	6.9842	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1892	1.3425	0.2126	two-group
+reyfman2019-C06	blumhagen2026	replication	de_genes	reproduced	2.3954	2.3954	15.0	13.0	1.0	blumhagen2026		0.1154	0.9077	0.3979	two-group
+reyfman2019-C06	ediga2025	replication	de_genes	reproduced	3.3036	3.3036	18.0	11.0	1.0	ediga2025		0.1095	1.2643	0.4172	two-group
+reyfman2019-C06	derooij2023	replication	de_genes	not_reproduced	-1.0564	-1.0564	6.0	12.0	1.0	derooij2023		0.086	-0.5282	0.5077	two-group
+reyfman2019-C06	adams2020	replication	de_genes	reproduced	4.3934	4.3934	32.0	28.0	1.0	adams2020		0.1598	1.1369	0.2788	two-group
+reyfman2019-C06	reyfman2019	source	de_genes	reproduced	3.2668	3.2668	8.0	8.0	1.0	reyfman2019		0.072	1.6334	0.5774	two-group
+reyfman2019-C06	angeleslopez2025	replication	de_genes	direction_only	0.8625	0.8625	6.0	9.0	1.0	angeleslopez2025		0.0804	0.4546	0.5335	two-group
+reyfman2019-C06	markov2025	replication	de_genes	direction_only	1.5898	1.5898	9.0	5.0	1.0	markov2025	other region	0.0711	0.8867	0.5824	two-group
+reyfman2019-C07	pittsburgh	replication	geneset_shift	reproduced	3.2965	3.2965	19.0	14.0	1.0	pittsburgh		0.1071	1.1611	0.3801	two-group
+reyfman2019-C07	natri2024	replication	geneset_shift	reproduced	5.0869	5.0869	59.0	50.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1534	0.9778	0.2033	two-group
+reyfman2019-C07	vannan2025	replication	geneset_shift	not_reproduced	-1.3663	-1.3663	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1038	-0.5311	0.394	two-group
+reyfman2019-C07	blumhagen2026	replication	geneset_shift	reproduced	2.5797	2.5797	15.0	13.0	1.0	blumhagen2026		0.1023	0.9775	0.4008	two-group
+reyfman2019-C07	ediga2025	replication	geneset_shift	reproduced	2.0451	2.0451	18.0	11.0	1.0	ediga2025		0.1033	0.7827	0.3963	two-group
+reyfman2019-C07	derooij2023	replication	geneset_shift	not_reproduced	-1.0564	-1.0564	6.0	12.0	1.0	derooij2023		0.0805	-0.5282	0.5077	two-group
+reyfman2019-C07	adams2020	replication	geneset_shift	reproduced	3.5636	3.5636	32.0	28.0	1.0	adams2020		0.1349	0.9222	0.2721	two-group
+reyfman2019-C07	reyfman2019	source	geneset_shift	reproduced	2.8295	2.8295	8.0	8.0	1.0	reyfman2019		0.0718	1.4148	0.5591	two-group
+reyfman2019-C07	angeleslopez2025	replication	geneset_shift	direction_only	1.0982	1.0982	6.0	9.0	1.0	angeleslopez2025		0.0753	0.5788	0.5375	two-group
+reyfman2019-C07	markov2025	replication	geneset_shift	direction_only	1.734	1.734	9.0	5.0	1.0	markov2025	other region	0.0676	0.9672	0.587	two-group
+reyfman2019-C16	vannan2025	replication	de_genes	contradicted	-3.3697	-3.3697	23.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2943	-1.3249	0.4266	two-group
+reyfman2019-C16	ediga2025	replication	de_genes	not_reproduced	-0.57	-0.57	17.0	11.0	1.0	ediga2025		0.3255	-0.2206	0.3881	two-group
+reyfman2019-C16	derooij2023	replication	de_genes	not_reproduced	-1.3618	-1.3618	5.0	12.0	1.0	derooij2023		0.2169	-0.7249	0.5466	two-group
+reyfman2019-C16	angeleslopez2025	replication	de_genes	direction_only	0.0734	0.0734	3.0	9.0	1.0	angeleslopez2025		0.1633	0.049	0.6667	two-group
+reyfman2019-C18	pittsburgh	replication	state_existence	reproduced	23.329	23.329	34.0	0.0	1.0	pittsburgh		0.1148			
+reyfman2019-C18	natri2024	replication	state_existence	reproduced	19.9109	19.9109	98.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.195			
+reyfman2019-C18	vannan2025	replication	state_existence	direction_only	1.1945	1.1945	34.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1148			
+reyfman2019-C18	ediga2025	replication	state_existence	reproduced	36.4929	36.4929	28.0	0.0	1.0	ediga2025		0.1042			
+reyfman2019-C18	derooij2023	replication	state_existence	reproduced	49.533	49.533	18.0	0.0	1.0	derooij2023		0.0836			
+reyfman2019-C18	adams2020	replication	state_existence	direction_only	28.6787	28.6787	65.0	0.0	1.0	adams2020		0.1588			
+reyfman2019-C18	reyfman2019	source	state_existence	reproduced	64.0769	64.0769	16.0	0.0	1.0	reyfman2019		0.0788			
+reyfman2019-C18	angeleslopez2025	replication	state_existence	reproduced	47.9625	47.9625	15.0	0.0	1.0	angeleslopez2025		0.0763			
+reyfman2019-C18	jaeger2022	replication	state_existence	reproduced	15.9611	15.9611	14.0	0.0	1.0	jaeger2022	other region	0.0737			
+reyfman2019-C22	pittsburgh	replication	state_existence	reproduced	28.7755	28.7755	36.0	0.0	1.0	pittsburgh		0.1108			
+reyfman2019-C22	natri2024	replication	state_existence	reproduced	53.3324	53.3324	117.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1998			
+reyfman2019-C22	vannan2025	replication	state_existence	not_reproduced	-0.8913	-0.8913	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1093			
+reyfman2019-C22	blumhagen2026	replication	state_existence	direction_only	2.133	2.133	28.0	0.0	1.0	blumhagen2026		0.0978			
+reyfman2019-C22	ediga2025	replication	state_existence	reproduced	23.3792	23.3792	29.0	0.0	1.0	ediga2025		0.0995			
+reyfman2019-C22	derooij2023	replication	state_existence	reproduced	18.813	18.813	18.0	0.0	1.0	derooij2023		0.0784			
+reyfman2019-C22	adams2020	replication	state_existence	reproduced	22.3582	22.3582	74.0	0.0	1.0	adams2020		0.1589			
+reyfman2019-C22	reyfman2019	source	state_existence	reproduced	97.7523	97.7523	16.0	0.0	1.0	reyfman2019		0.0739			
+reyfman2019-C22	angeleslopez2025	replication	state_existence	reproduced	23.292	23.292	15.0	0.0	1.0	angeleslopez2025		0.0716			
+reyfman2019-C23	pittsburgh	replication	composition_clr	reproduced	-4.1343	-4.1343	19.0	14.0	1.0	pittsburgh		0.1025	-1.4562	0.3952	two-group
+reyfman2019-C23	natri2024	replication	composition_clr	reproduced	-6.3738	-6.3738	60.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3777	-1.2076	0.2059	two-group
+reyfman2019-C23	vannan2025	replication	composition_clr	reproduced	-4.372	-4.372	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0827	-1.6995	0.44	two-group
+reyfman2019-C23	ediga2025	replication	composition_clr	reproduced	-4.2924	-4.2924	18.0	11.0	1.0	ediga2025		0.083	-1.6427	0.4393	two-group
+reyfman2019-C23	derooij2023	replication	composition_clr	reproduced	-2.2499	-2.2499	6.0	12.0	1.0	derooij2023		0.0562	-1.1249	0.534	two-group
+reyfman2019-C23	adams2020	replication	composition_clr	reproduced	-5.075	-5.075	32.0	28.0	1.0	adams2020		0.1969	-1.3133	0.2852	two-group
+reyfman2019-C23	reyfman2019	source	composition_clr	reproduced	-3.111	-3.111	8.0	8.0	1.0	reyfman2019		0.0492	-1.5555	0.5706	two-group
+reyfman2019-C23	angeleslopez2025	replication	composition_clr	not_reproduced	-1.8362	-1.8362	6.0	9.0	1.0	angeleslopez2025		0.0518	-0.9677	0.5559	two-group
+reyfman2019-C24	pittsburgh	replication	state_share	reproduced	3.8065	3.8065	19.0	14.0	1.0	pittsburgh	transferred state labels	0.1651	1.3407	0.389	two-group
+reyfman2019-C24	natri2024	replication	state_share	reproduced	7.2377	7.2377	59.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2096	1.4069	0.2169	two-group
+reyfman2019-C24	vannan2025	replication	state_share	not_reproduced	-0.1171	-0.1171	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1652	-0.0455	0.3888	two-group
+reyfman2019-C24	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1367	-0.3423	0.5032	two-group
+reyfman2019-C24	adams2020	replication	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	transferred state labels	0.1968	0.8033	0.269	two-group
+reyfman2019-C24	reyfman2019	source	state_share	reproduced	2.5618	2.5618	8.0	8.0	1.0	reyfman2019	transferred state labels	0.1265	1.2809	0.5489	two-group
+reyfman2019-C25	pittsburgh	replication	state_share	reproduced	0.8697	0.8697	7.0	12.0	1.0	pittsburgh	transferred state labels	0.1724	0.4136	0.4803	two-group
+reyfman2019-C25	natri2024	replication	state_share	contradicted	2.5726	2.5726	38.0	21.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.5093	0.6995	0.2794	two-group
+reyfman2019-C25	vannan2025	replication	state_share	reproduced	0.6255	0.6255	12.0	13.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.2462	0.2504	0.4019	two-group
+reyfman2019-C25	reyfman2019	source	state_share	reproduced	1.2816	1.2816	4.0	4.0	1.0	reyfman2019	transferred state labels	0.0721	0.9062	0.7425	two-group
+strunz2020-C01	strunz2020	source	composition_clr	direction_only	1.5523	1.5523	8.0	7.0	1.0	CPC-M Munich (human tissue)		0.5125	0.8034	0.5379	two-group
+strunz2020-C01	enomoto2024	replication	composition_clr	direction_only	0.6534	0.6534	10.0	5.0	1.0	enomoto2024		0.4875	0.3579	0.5516	two-group
+strunz2020-C03	strunz2020	source	state_share	reproduced	3.4861	3.4861	13.0	7.0	1.0	CPC-M Munich (human tissue)		1.0	1.6343	0.5353	two-group
+strunz2020-C04	wu2025	replication	state_genes_shift	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.44	1.343	0.9039	two-group
+strunz2020-C04	tsukui2024	replication	state_genes_shift	reproduced	2.2602	2.2602	6.0	3.0	1.0	tsukui2024		0.56	1.5982	0.8012	two-group
+strunz2020-C05	truchi2025	replication	state_share	reproduced	3.4078	3.4078	12.0	18.0	1.0	truchi2025	transferred state labels	0.6532	1.27	0.4072	two-group
+strunz2020-C05	strunz2020	source	state_share	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.3468	1.9726	0.5631	two-group
+strunz2020-C07	strunz2020	source	state_existence	reproduced	26.6168	26.6168	26.0	0.0	1.0	CPC-M Munich (human tissue)		1.0			
+strunz2020-C08	peyser2019	replication	state_share	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019	transferred state labels	0.1663	1.5481	0.8061	two-group
+strunz2020-C08	strunz2020	source	state_share	reproduced	4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.3409	1.9726	0.5631	two-group
+strunz2020-C08	liang2022	replication	state_share	reproduced	3.0667	3.0667	6.0	6.0	1.0	liang2022	transferred state labels	0.2329	1.7705	0.6811	two-group
+strunz2020-C08	enomoto2024	replication	state_share	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024	transferred state labels	0.2599	1.864	0.6448	two-group
+strunz2020-C09	strunz2020	source	state_genes_shift	contradicted	-4.1134	-4.1134	19.0	0.0	1.0	CPC-M Munich (human tissue)		0.4792	-5.704	1.4247	correlation
+strunz2020-C09	liang2022	replication	state_genes_shift	direction_only	1.2873	1.2873	15.0	0.0	1.0	liang2022		0.5208	0.7048	0.5667	correlation
+strunz2020-C11	peyser2019	replication	state_genes_shift	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.1387	1.5481	0.8061	two-group
+strunz2020-C11	wu2025	replication	state_genes_shift	not_reproduced	-0.8416	-0.8416	3.0	3.0	1.0	wu2025		0.1337	-0.6872	0.8402	two-group
+strunz2020-C11	truchi2025	replication	state_genes_shift	not_reproduced	-1.1374	-1.1374	12.0	16.0	1.0	truchi2025		0.2082	-0.4343	0.3863	two-group
+strunz2020-C11	strunz2020	source	state_genes_shift	direction_only	0.2317	0.2317	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.1944	0.1086	0.4691	two-group
+strunz2020-C11	liang2022	replication	state_genes_shift	reproduced	2.8531	2.8531	6.0	6.0	1.0	liang2022		0.1605	1.6473	0.6681	two-group
+strunz2020-C11	enomoto2024	replication	state_genes_shift	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1644	1.864	0.6448	two-group
+strunz2020-C15	strunz2020	source	state_existence	direction_only	2.1391	2.1391	26.0	0.0	1.0	CPC-M Munich (human tissue)		1.0			
+strunz2020-C17	strunz2020	source	state_existence	direction_only	1.611	1.611	26.0	0.0	1.0	CPC-M Munich (human tissue)		1.0			
+strunz2020-C20	moos2024	replication	state_existence	direction_only	6.9395	6.9395	8.0	0.0	1.0	moos2024		0.1349			
+strunz2020-C20	wu2025	replication	state_existence	reproduced	56.6657	56.6657	12.0	0.0	1.0	wu2025		0.1652			
+strunz2020-C20	strunz2020	source	state_existence	reproduced	38.8391	38.8391	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.2524			
+strunz2020-C20	enomoto2024	replication	state_existence	reproduced	21.0732	21.0732	35.0	0.0	1.0	enomoto2024		0.2822			
+strunz2020-C20	hasegawa2024	replication	state_existence	reproduced	115.8077	115.8077	12.0	0.0	1.0	hasegawa2024		0.1652			
+strunz2020-C21	strunz2020	source	state_genes_shift	not_reproduced	-0.1411	-0.1411	25.0	0.0	1.0	CPC-M Munich (human tissue)		0.3939	-0.0564	0.4084	correlation
+strunz2020-C21	liang2022	replication	state_genes_shift	reproduced	5.0245	5.0245	20.0	0.0	1.0	liang2022		0.2093	6.0849	1.4694	correlation
+strunz2020-C21	enomoto2024	replication	state_genes_shift	direction_only	1.8883	1.8883	31.0	0.0	1.0	enomoto2024		0.3968	0.721	0.3882	correlation
+strunz2020-C30	natri2024	replication	state_genes_shift	reproduced	6.1432	6.1432	27.0	17.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.6468	1.902	0.3701	two-group
+strunz2020-C30	vannan2025	replication	state_genes_shift	reproduced	3.489	3.489	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.3532	1.5385	0.5008	two-group
+strunz2020-C31	pittsburgh	replication	composition_clr	reproduced	3.4723	3.4723	7.0	14.0	1.0	pittsburgh		0.0994	1.6074	0.5252	two-group
+strunz2020-C31	reyfman2019	replication	composition_clr	direction_only	1.6023	1.6023	4.0	8.0	1.0	reyfman2019		0.0753	0.9812	0.6443	two-group
+strunz2020-C31	natri2024	replication	composition_clr	reproduced	7.3261	7.3261	39.0	52.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1986	1.5519	0.241	two-group
+strunz2020-C31	vannan2025	replication	composition_clr	reproduced	2.2386	2.2386	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1147	0.9871	0.4665	two-group
+strunz2020-C31	ediga2025	replication	composition_clr	reproduced	2.6743	2.6743	18.0	11.0	1.0	ediga2025		0.1335	1.0235	0.4056	two-group
+strunz2020-C31	derooij2023	replication	composition_clr	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023		0.1048	-0.3423	0.5032	two-group
+strunz2020-C31	adams2020	replication	composition_clr	reproduced	5.3713	5.3713	32.0	28.0	1.0	adams2020		0.1782	1.39	0.2882	two-group
+strunz2020-C31	angeleslopez2025	replication	composition_clr	direction_only	1.3376	1.3376	6.0	9.0	1.0	angeleslopez2025		0.0954	0.705	0.5425	two-group
+truchi2025-C05	strunz2020	replication	state_share	direction_only	1.8284	1.8284	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.6775	0.8572	0.488	two-group
+truchi2025-C05	aran2019	replication	state_share	direction_only	0.1196	0.1196	3.0	6.0	1.0	UCSF	transferred state labels	0.3225	0.0846	0.7074	two-group
+truchi2025-C06	peyser2019	replication	state_share	direction_only	-1.5792	1.5792	4.0	4.0	1.0	peyser2019	transferred state labels	0.1294	1.1167	0.7602	two-group
+truchi2025-C06	strunz2020	replication	state_share	reproduced	-4.2077	4.2077	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.2359	1.9726	0.5631	two-group
+truchi2025-C06	truchi2025	source	state_share	reproduced	-3.3232	3.3232	12.0	18.0	1.0	truchi2025	transferred state labels	0.4548	1.2385	0.4055	two-group
+truchi2025-C06	enomoto2024	replication	state_share	reproduced	-3.4032	3.4032	10.0	5.0	1.0	enomoto2024	transferred state labels	0.1799	1.864	0.6448	two-group
+truchi2025-C09	peyser2019	replication	state_genes_shift	direction_only	0.6971	0.6971	4.0	4.0	1.0	peyser2019		0.1004	0.493	0.7178	two-group
+truchi2025-C09	wu2025	replication	state_genes_shift	not_reproduced	-1.6449	-1.6449	3.0	3.0	1.0	wu2025		0.0633	-1.343	0.9039	two-group
+truchi2025-C09	strunz2020	replication	state_genes_shift	direction_only	0.7771	0.7771	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.2035	0.3886	0.5042	two-group
+truchi2025-C09	aran2019	replication	state_genes_shift	direction_only	0.6013	0.6013	3.0	6.0	1.0	UCSF		0.1014	0.4252	0.7142	two-group
+truchi2025-C09	truchi2025	source	state_genes_shift	direction_only	1.4182	1.4182	12.0	18.0	1.0	truchi2025		0.3604	0.5285	0.3789	two-group
+truchi2025-C09	enomoto2024	replication	state_genes_shift	not_reproduced	-0.5329	-0.5329	10.0	5.0	1.0	enomoto2024		0.1708	-0.2919	0.5503	two-group
+truchi2025-C11	peyser2019	replication	state_genes_shift	direction_only	0.4047	0.4047	4.0	4.0	1.0	peyser2019		0.1175	0.2862	0.7107	two-group
+truchi2025-C11	wu2025	replication	state_genes_shift	not_reproduced	-1.2816	-1.2816	3.0	3.0	1.0	wu2025		0.0819	-1.0464	0.8706	two-group
+truchi2025-C11	strunz2020	replication	state_genes_shift	not_reproduced	-0.2274	-0.2274	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.2088	-0.1137	0.5004	two-group
+truchi2025-C11	aran2019	replication	state_genes_shift	direction_only	1.383	1.383	3.0	6.0	1.0	UCSF		0.1085	0.9779	0.7437	two-group
+truchi2025-C11	truchi2025	source	state_genes_shift	reproduced	2.0955	2.0955	12.0	18.0	1.0	truchi2025		0.3023	0.7809	0.3861	two-group
+truchi2025-C11	enomoto2024	replication	state_genes_shift	not_reproduced	-0.2951	-0.2951	10.0	5.0	1.0	enomoto2024		0.1809	-0.1616	0.5485	two-group
+truchi2025-C13	peyser2019	replication	de_genes	direction_only	1.092	1.092	4.0	4.0	1.0	peyser2019		0.169	0.7722	0.733	two-group
+truchi2025-C13	wu2025	replication	de_genes	reproduced	3.8886	3.8886	3.0	3.0	1.0	wu2025		0.0753	3.0	1.1902	two-group
+truchi2025-C13	strunz2020	replication	de_genes	reproduced	5.8824	5.8824	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.1811	2.9412	0.7002	two-group
+truchi2025-C13	aran2019	replication	de_genes	reproduced	4.7807	4.7807	3.0	6.0	1.0	UCSF		0.1021	3.0	1.0	two-group
+truchi2025-C13	truchi2025	source	de_genes	reproduced	5.8175	5.8175	12.0	18.0	1.0	truchi2025		0.3092	2.1681	0.4661	two-group
+truchi2025-C13	enomoto2024	replication	de_genes	reproduced	5.1199	5.1199	10.0	5.0	1.0	enomoto2024		0.1633	2.8043	0.7498	two-group
+truchi2025-C14	peyser2019	replication	de_genes	direction_only	0.9166	0.9166	4.0	4.0	1.0	peyser2019		0.1708	0.6481	0.7254	two-group
+truchi2025-C14	wu2025	replication	de_genes	reproduced	3.1857	3.1857	3.0	3.0	1.0	wu2025		0.1167	2.6011	1.1093	two-group
+truchi2025-C14	strunz2020	replication	de_genes	reproduced	5.2667	5.2667	13.0	7.0	1.0	CPC-M Munich (human tissue)		0.1901	2.4691	0.6101	two-group
+truchi2025-C14	aran2019	replication	de_genes	reproduced	5.5349	5.5349	3.0	6.0	1.0	UCSF		0.1302	3.0	1.0	two-group
+truchi2025-C14	truchi2025	source	de_genes	direction_only	1.7095	1.7095	12.0	18.0	1.0	truchi2025		0.2278	0.6371	0.3816	two-group
+truchi2025-C14	enomoto2024	replication	de_genes	reproduced	5.3485	5.3485	10.0	5.0	1.0	enomoto2024		0.1643	2.9295	0.7655	two-group
+truchi2025-C15	truchi2025	source	de_genes	not_reproduced	-0.0528	-0.0528	9.0	9.0	1.0	truchi2025		1.0	-0.0249	0.4714	two-group
+truchi2025-C16	peyser2019	replication	de_genes	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.0916	1.5481	0.8061	two-group
+truchi2025-C16	wu2025	replication	de_genes	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.0728	1.343	0.9039	two-group
+truchi2025-C16	strunz2020	replication	de_genes	direction_only	1.25	1.25	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.2281	0.625	0.5107	two-group
+truchi2025-C16	aran2019	replication	de_genes	reproduced	2.2602	2.2602	3.0	6.0	1.0	UCSF		0.0927	1.5982	0.8012	two-group
+truchi2025-C16	truchi2025	source	de_genes	reproduced	3.0268	3.0268	12.0	18.0	1.0	truchi2025		0.3717	1.128	0.4001	two-group
+truchi2025-C16	enomoto2024	replication	de_genes	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1431	1.864	0.6448	two-group
+truchi2025-C17	peyser2019	replication	de_genes	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.1122	1.5481	0.8061	two-group
+truchi2025-C17	wu2025	replication	de_genes	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.0893	1.343	0.9039	two-group
+truchi2025-C17	aran2019	replication	de_genes	not_reproduced	0.0	-0.0	3.0	6.0	1.0	UCSF		0.1458	-0.0	0.7071	two-group
+truchi2025-C17	truchi2025	source	de_genes	reproduced	2.6035	2.6035	12.0	18.0	1.0	truchi2025		0.4717	0.9703	0.3932	two-group
+truchi2025-C17	enomoto2024	replication	de_genes	reproduced	3.209	3.209	10.0	5.0	1.0	enomoto2024		0.181	1.7576	0.6348	two-group
+truchi2025-C18	peyser2019	replication	geneset_shift	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.1007	1.5481	0.8061	two-group
+truchi2025-C18	wu2025	replication	geneset_shift	direction_only	1.2816	1.2816	3.0	3.0	1.0	wu2025		0.0864	1.0464	0.8706	two-group
+truchi2025-C18	strunz2020	replication	geneset_shift	reproduced	3.8725	3.8725	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.1848	1.9362	0.5951	two-group
+truchi2025-C18	aran2019	replication	geneset_shift	reproduced	2.2602	2.2602	3.0	6.0	1.0	UCSF		0.102	1.5982	0.8012	two-group
+truchi2025-C18	truchi2025	source	geneset_shift	reproduced	4.0852	4.0852	12.0	18.0	1.0	truchi2025		0.3687	1.5225	0.4213	two-group
+truchi2025-C18	enomoto2024	replication	geneset_shift	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1574	1.864	0.6448	two-group
+truchi2025-C19	peyser2019	replication	geneset_shift	direction_only	0.4047	0.4047	4.0	4.0	1.0	peyser2019		0.1578	0.2862	0.7107	two-group
+truchi2025-C19	wu2025	replication	geneset_shift	not_reproduced	-1.6449	-1.6449	3.0	3.0	1.0	wu2025		0.1332	-1.343	0.9039	two-group
+truchi2025-C19	strunz2020	replication	geneset_shift	contradicted	-2.9451	-2.9451	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.1784	-1.4726	0.557	two-group
+truchi2025-C19	aran2019	replication	geneset_shift	direction_only	0.3661	0.3661	3.0	6.0	1.0	UCSF		0.158	0.2589	0.7097	two-group
+truchi2025-C19	truchi2025	source	geneset_shift	reproduced	2.9845	2.9845	12.0	18.0	1.0	truchi2025		0.1985	1.1123	0.3994	two-group
+truchi2025-C19	enomoto2024	replication	geneset_shift	contradicted	-2.1977	-2.1977	10.0	5.0	1.0	enomoto2024		0.174	-1.2037	0.5902	two-group
+truchi2025-C20	peyser2019	replication	communication_genes	not_reproduced	0.0	-0.0	4.0	4.0	1.0	peyser2019		0.137	-0.0	0.7071	two-group
+truchi2025-C20	wu2025	replication	communication_genes	direction_only	0.8416	0.8416	3.0	3.0	1.0	wu2025		0.1067	0.6872	0.8402	two-group
+truchi2025-C20	strunz2020	replication	communication_genes	reproduced	3.8725	3.8725	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.1715	1.9362	0.5951	two-group
+truchi2025-C20	aran2019	replication	communication_genes	direction_only	1.1219	1.1219	3.0	6.0	1.0	UCSF		0.1307	0.7933	0.7314	two-group
+truchi2025-C20	truchi2025	source	communication_genes	reproduced	2.0532	2.0532	12.0	18.0	1.0	truchi2025		0.2656	0.7652	0.3855	two-group
+truchi2025-C20	enomoto2024	replication	communication_genes	not_reproduced	-0.4143	-0.4143	10.0	5.0	1.0	enomoto2024		0.1885	-0.2269	0.5493	two-group
+truchi2025-C21	pittsburgh	replication	state_share	reproduced	3.5089	3.5089	7.0	12.0	1.0	pittsburgh	transferred state labels	0.0915	1.6688	0.5472	two-group
+truchi2025-C21	natri2024	replication	state_share	reproduced	5.4761	5.4761	33.0	38.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3997	1.303	0.2619	two-group
+truchi2025-C21	ediga2025	replication	state_share	direction_only	1.7405	1.7405	17.0	11.0	1.0	ediga2025		0.1737	0.6735	0.3973	two-group
+truchi2025-C21	derooij2023	replication	state_share	reproduced	2.4712	2.4712	6.0	12.0	1.0	derooij2023	transferred state labels	0.0937	1.2356	0.5407	two-group
+truchi2025-C21	adams2020	replication	state_share	reproduced	5.0245	5.0245	27.0	13.0	1.0	adams2020		0.1828	1.6962	0.3872	two-group
+truchi2025-C21	angeleslopez2025	replication	state_share	reproduced	2.7707	2.7707	4.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0586	1.665	0.6839	two-group
+truchi2025-C22	pittsburgh	replication	de_genes	not_reproduced	1.0656	1.0656	7.0	13.0	1.0	pittsburgh		0.2293	0.4995	0.4754	two-group
+truchi2025-C22	reyfman2019	replication	de_genes	not_reproduced	0.1247	0.1247	4.0	8.0	1.0	reyfman2019		0.1653	0.0763	0.6126	two-group
+truchi2025-C22	natri2024	replication	de_genes	not_reproduced	1.7226	1.7226	35.0	43.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.4167	0.3922	0.2298	two-group
+truchi2025-C22	angeleslopez2025	replication	de_genes	not_reproduced	-1.8306	-1.8306	6.0	9.0	1.0	angeleslopez2025		0.1887	-0.9648	0.5557	two-group
+truchi2025-C23	peyser2019	replication	de_genes	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.0952	1.5481	0.8061	two-group
+truchi2025-C23	wu2025	replication	de_genes	direction_only	0.8416	0.8416	3.0	3.0	1.0	wu2025		0.0876	0.6872	0.8402	two-group
+truchi2025-C23	strunz2020	replication	de_genes	reproduced	3.5204	3.5204	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.1841	1.7602	0.5797	two-group
+truchi2025-C23	aran2019	replication	de_genes	reproduced	2.2602	2.2602	3.0	6.0	1.0	UCSF		0.0964	1.5982	0.8012	two-group
+truchi2025-C23	truchi2025	source	de_genes	reproduced	2.9845	2.9845	12.0	18.0	1.0	truchi2025		0.3879	1.1123	0.3994	two-group
+truchi2025-C23	enomoto2024	replication	de_genes	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.1488	1.864	0.6448	two-group
+truchi2025-C24	peyser2019	replication	de_genes	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.0972	1.5481	0.8061	two-group
+truchi2025-C24	wu2025	replication	de_genes	direction_only	0.3853	0.3853	3.0	3.0	1.0	wu2025		0.0935	0.3146	0.8215	two-group
+truchi2025-C24	strunz2020	replication	de_genes	reproduced	3.7002	3.7002	12.0	6.0	1.0	CPC-M Munich (human tissue)		0.183	1.8501	0.5874	two-group
+truchi2025-C24	aran2019	replication	de_genes	direction_only	1.6684	1.6684	3.0	6.0	1.0	UCSF		0.1094	1.1797	0.7598	two-group
+truchi2025-C24	truchi2025	source	de_genes	reproduced	4.2122	4.2122	12.0	18.0	1.0	truchi2025		0.3508	1.5698	0.4242	two-group
+truchi2025-C24	enomoto2024	replication	de_genes	reproduced	2.8295	2.8295	10.0	5.0	1.0	enomoto2024		0.1661	1.5498	0.6165	two-group
+truchi2025-C29	truchi2025	source	geneset_shift	not_reproduced	-0.7064	-0.7064	9.0	9.0	1.0	truchi2025		1.0	-0.333	0.4747	two-group
+truchi2025-C30	truchi2025	source	de_genes	not_reproduced	-0.8865	-0.8865	9.0	9.0	1.0	truchi2025		1.0	-0.4179	0.4765	two-group
+truchi2025-C31	truchi2025	source	de_genes	reproduced	3.5321	3.5321	9.0	9.0	1.0	truchi2025		1.0	1.665	0.547	two-group
+truchi2025-C32	truchi2025	source	de_genes	reproduced	2.4725	2.4725	9.0	9.0	1.0	truchi2025		1.0	1.1655	0.5099	two-group
+truchi2025-C33	truchi2025	source	geneset_shift	reproduced	3.5321	3.5321	9.0	9.0	1.0	truchi2025		1.0	1.665	0.547	two-group
+truchi2025-C34	truchi2025	source	de_genes	reproduced	3.0906	3.0906	9.0	9.0	1.0	truchi2025		1.0	1.4569	0.5303	two-group
+truchi2025-C35	truchi2025	source	de_genes	reproduced	5.2204	5.2204	9.0	9.0	1.0	truchi2025		1.0	2.4609	0.6249	two-group
+truchi2025-C36	truchi2025	source	de_genes	reproduced	2.4725	2.4725	9.0	9.0	1.0	truchi2025		1.0	1.1655	0.5099	two-group
+truchi2025-C37	strunz2020	replication	trajectory_genes	reproduced	2.2793	2.2793	24.0	0.0	1.0	CPC-M Munich (human tissue)		0.2713	1.0512	0.4711	correlation
+truchi2025-C37	truchi2025	source	trajectory_genes	direction_only	1.6816	1.6816	36.0	0.0	1.0	truchi2025		0.3606	0.5839	0.3522	correlation
+truchi2025-C37	enomoto2024	replication	trajectory_genes	not_reproduced	-0.3147	-0.3147	35.0	0.0	1.0	enomoto2024		0.3681	-0.1066	0.3435	correlation
+tsukui2020-C01	truchi2025	replication	state_share	reproduced	2.9537	2.9537	8.0	7.0	1.0	truchi2025	transferred state labels	0.3414	1.5287	0.588	two-group
+tsukui2020-C01	tsukui2024	replication	state_share	reproduced	2.2602	2.2602	6.0	3.0	1.0	tsukui2024	transferred state labels	0.1839	1.5982	0.8012	two-group
+tsukui2020-C01	mayr2024	replication	state_share	reproduced	2.1893	2.1893	4.0	4.0	1.0	mayr2024		0.1817	1.5481	0.8061	two-group
+tsukui2020-C01	enomoto2024	replication	state_share	reproduced	3.209	3.209	10.0	5.0	1.0	enomoto2024	transferred state labels	0.293	1.7576	0.6348	two-group
+tsukui2020-C02	peyser2019	replication	state_existence	reproduced	14.7976	14.7976	11.0	0.0	1.0	peyser2019		0.2612			
+tsukui2020-C02	wu2025	replication	state_existence	direction_only	2.6166	2.6166	12.0	0.0	1.0	wu2025		0.2728			
+tsukui2020-C02	enomoto2024	replication	state_existence	direction_only	5.8616	5.8616	35.0	0.0	1.0	enomoto2024		0.466			
+tsukui2020-C03	peyser2019	replication	state_existence	reproduced	15.5038	15.5038	11.0	0.0	1.0	peyser2019		0.1095			
+tsukui2020-C03	moos2024	replication	state_existence	direction_only	9.7011	9.7011	8.0	0.0	1.0	moos2024		0.0934			
+tsukui2020-C03	wu2025	replication	state_existence	direction_only	7.6965	7.6965	12.0	0.0	1.0	wu2025		0.1144			
+tsukui2020-C03	truchi2025	replication	state_existence	direction_only	10.8299	10.8299	36.0	0.0	1.0	truchi2025		0.1981			
+tsukui2020-C03	strunz2020	replication	state_existence	direction_only	6.8185	6.8185	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.1747			
+tsukui2020-C03	enomoto2024	replication	state_existence	reproduced	16.3793	16.3793	35.0	0.0	1.0	enomoto2024		0.1954			
+tsukui2020-C03	hasegawa2024	replication	state_existence	direction_only	4.2725	4.2725	12.0	0.0	1.0	hasegawa2024		0.1144			
+tsukui2020-C04	peyser2019	replication	state_share	direction_only	-1.9022	1.9022	4.0	4.0	1.0	peyser2019	transferred state labels	0.1447	1.3451	0.783	two-group
+tsukui2020-C04	wu2025	replication	state_share	direction_only	-1.6449	1.6449	3.0	3.0	1.0	wu2025	transferred state labels	0.1086	1.343	0.9039	two-group
+tsukui2020-C04	truchi2025	replication	state_share	reproduced	-2.9002	2.9002	8.0	7.0	1.0	truchi2025	transferred state labels	0.2587	1.501	0.5856	two-group
+tsukui2020-C04	tsukui2024	replication	state_share	reproduced	-2.2602	2.2602	6.0	3.0	1.0	tsukui2024	transferred state labels	0.1382	1.5982	0.8012	two-group
+tsukui2020-C04	mayr2024	replication	state_share	reproduced	-2.1893	2.1893	4.0	4.0	1.0	mayr2024		0.1365	1.5481	0.8061	two-group
+tsukui2020-C04	enomoto2024	replication	state_share	reproduced	-3.4032	3.4032	10.0	5.0	1.0	enomoto2024	transferred state labels	0.2133	1.864	0.6448	two-group
+tsukui2020-C05	peyser2019	replication	state_existence	reproduced	25.0019	25.0019	11.0	0.0	1.0	peyser2019		0.0997			
+tsukui2020-C05	moos2024	replication	state_existence	reproduced	26.8712	26.8712	8.0	0.0	1.0	moos2024		0.085			
+tsukui2020-C05	wu2025	replication	state_existence	reproduced	24.7217	24.7217	12.0	0.0	1.0	wu2025		0.1041			
+tsukui2020-C05	truchi2025	replication	state_existence	reproduced	15.4004	15.4004	36.0	0.0	1.0	truchi2025		0.1803			
+tsukui2020-C05	strunz2020	replication	state_existence	reproduced	11.306	11.306	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.159			
+tsukui2020-C05	aran2019	replication	state_existence	direction_only	3.4841	3.4841	9.0	0.0	1.0	UCSF		0.0901			
+tsukui2020-C05	enomoto2024	replication	state_existence	reproduced	24.4938	24.4938	35.0	0.0	1.0	enomoto2024		0.1778			
+tsukui2020-C05	hasegawa2024	replication	state_existence	reproduced	12.7413	12.7413	12.0	0.0	1.0	hasegawa2024		0.1041			
+tsukui2020-C06	peyser2019	replication	state_existence	direction_only	2.5576	2.5576	11.0	0.0	1.0	peyser2019		0.1095			
+tsukui2020-C06	moos2024	replication	state_existence	reproduced	16.6641	16.6641	8.0	0.0	1.0	moos2024		0.0934			
+tsukui2020-C06	wu2025	replication	state_existence	direction_only	4.428	4.428	12.0	0.0	1.0	wu2025		0.1144			
+tsukui2020-C06	truchi2025	replication	state_existence	reproduced	13.0215	13.0215	36.0	0.0	1.0	truchi2025		0.1981			
+tsukui2020-C06	strunz2020	replication	state_existence	direction_only	1.2061	1.2061	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.1747			
+tsukui2020-C06	enomoto2024	replication	state_existence	direction_only	15.5381	15.5381	35.0	0.0	1.0	enomoto2024		0.1954			
+tsukui2020-C06	hasegawa2024	replication	state_existence	direction_only	1.9126	1.9126	12.0	0.0	1.0	hasegawa2024		0.1144			
+tsukui2020-C07	peyser2019	replication	state_existence	reproduced	14.6146	14.6146	11.0	0.0	1.0	peyser2019		0.0997			
+tsukui2020-C07	moos2024	replication	state_existence	reproduced	7.2292	7.2292	8.0	0.0	1.0	moos2024		0.085			
+tsukui2020-C07	wu2025	replication	state_existence	direction_only	5.2733	5.2733	12.0	0.0	1.0	wu2025		0.1041			
+tsukui2020-C07	truchi2025	replication	state_existence	reproduced	11.1154	11.1154	36.0	0.0	1.0	truchi2025		0.1803			
+tsukui2020-C07	strunz2020	replication	state_existence	direction_only	17.7697	17.7697	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.159			
+tsukui2020-C07	aran2019	replication	state_existence	direction_only	18.4273	18.4273	9.0	0.0	1.0	UCSF		0.0901			
+tsukui2020-C07	enomoto2024	replication	state_existence	reproduced	20.4068	20.4068	35.0	0.0	1.0	enomoto2024		0.1778			
+tsukui2020-C07	hasegawa2024	replication	state_existence	reproduced	15.8312	15.8312	12.0	0.0	1.0	hasegawa2024		0.1041			
+tsukui2020-C09	peyser2019	replication	state_existence	reproduced	21.9283	21.9283	11.0	0.0	1.0	peyser2019		0.0997			
+tsukui2020-C09	moos2024	replication	state_existence	reproduced	9.2884	9.2884	8.0	0.0	1.0	moos2024		0.085			
+tsukui2020-C09	wu2025	replication	state_existence	direction_only	2.6241	2.6241	12.0	0.0	1.0	wu2025		0.1041			
+tsukui2020-C09	truchi2025	replication	state_existence	reproduced	12.2378	12.2378	36.0	0.0	1.0	truchi2025		0.1803			
+tsukui2020-C09	strunz2020	replication	state_existence	direction_only	5.2543	5.2543	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.159			
+tsukui2020-C09	aran2019	replication	state_existence	direction_only	8.3256	8.3256	9.0	0.0	1.0	UCSF		0.0901			
+tsukui2020-C09	enomoto2024	replication	state_existence	reproduced	19.0623	19.0623	35.0	0.0	1.0	enomoto2024		0.1778			
+tsukui2020-C09	hasegawa2024	replication	state_existence	reproduced	9.4792	9.4792	12.0	0.0	1.0	hasegawa2024		0.1041			
+tsukui2020-C10	peyser2019	replication	state_existence	reproduced	5.341	5.341	11.0	0.0	1.0	peyser2019		0.1259			
+tsukui2020-C10	moos2024	replication	state_existence	direction_only	4.755	4.755	8.0	0.0	1.0	moos2024		0.1073			
+tsukui2020-C10	truchi2025	replication	state_existence	reproduced	8.7561	8.7561	36.0	0.0	1.0	truchi2025		0.2277			
+tsukui2020-C10	strunz2020	replication	state_existence	direction_only	2.0365	2.0365	28.0	0.0	1.0	CPC-M Munich (human tissue)		0.2008			
+tsukui2020-C10	aran2019	replication	state_existence	direction_only	3.0795	3.0795	9.0	0.0	1.0	UCSF		0.1138			
+tsukui2020-C10	enomoto2024	replication	state_existence	reproduced	9.8135	9.8135	35.0	0.0	1.0	enomoto2024		0.2245			
+tsukui2020-C14	peyser2019	replication	state_genes_shift	reproduced	2.1893	2.1893	4.0	4.0	1.0	peyser2019		0.0979	1.5481	0.8061	two-group
+tsukui2020-C14	wu2025	replication	state_genes_shift	direction_only	1.6449	1.6449	3.0	3.0	1.0	wu2025		0.0779	1.343	0.9039	two-group
+tsukui2020-C14	truchi2025	replication	state_genes_shift	reproduced	2.7815	2.7815	10.0	11.0	1.0	truchi2025		0.2815	1.2153	0.4755	two-group
+tsukui2020-C14	strunz2020	replication	state_genes_shift	reproduced	2.1002	2.1002	5.0	3.0	1.0	CPC-M Munich (human tissue)		0.0935	1.5337	0.8248	two-group
+tsukui2020-C14	tsukui2024	replication	state_genes_shift	reproduced	2.2602	2.2602	6.0	3.0	1.0	tsukui2024		0.0991	1.5982	0.8012	two-group
+tsukui2020-C14	aran2019	replication	state_genes_shift	reproduced	2.2602	2.2602	3.0	6.0	1.0	UCSF		0.0991	1.5982	0.8012	two-group
+tsukui2020-C14	mayr2024	replication	state_genes_shift	reproduced	2.1893	2.1893	4.0	4.0	1.0	mayr2024		0.0979	1.5481	0.8061	two-group
+tsukui2020-C14	enomoto2024	replication	state_genes_shift	reproduced	3.4032	3.4032	10.0	5.0	1.0	enomoto2024		0.153	1.864	0.6448	two-group
+tsukui2020-C15	pittsburgh	replication	state_share	reproduced	4.2442	4.2442	19.0	10.0	1.0	pittsburgh	transferred state labels	0.1187	1.6581	0.4473	two-group
+tsukui2020-C15	natri2024	replication	state_share	reproduced	3.6773	3.6773	40.0	20.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2846	1.0071	0.2889	two-group
+tsukui2020-C15	vannan2025	replication	state_share	reproduced	4.2549	4.2549	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1241	1.654	0.4374	two-group
+tsukui2020-C15	derooij2023	replication	state_share	direction_only	1.5355	1.5355	6.0	12.0	1.0	derooij2023	transferred state labels	0.0892	0.7678	0.5161	two-group
+tsukui2020-C15	angeleslopez2025	replication	state_share	reproduced	2.6697	2.6697	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0691	1.407	0.5863	two-group
+tsukui2020-C15	adams2020	replication	state_share	reproduced	3.5157	3.5157	26.0	13.0	1.0	adams2020	transferred state labels	0.1777	1.1942	0.3656	two-group
+tsukui2020-C15	ediga2025	replication	state_share	reproduced	3.3036	3.3036	18.0	11.0	1.0	ediga2025	transferred state labels	0.1365	1.2643	0.4172	two-group
+tsukui2020-C16	pittsburgh	replication	de_genes	reproduced	4.0024	4.0024	19.0	11.0	1.0	pittsburgh		0.1061	1.5164	0.4265	two-group
+tsukui2020-C16	reyfman2019	replication	de_genes	reproduced	3.2288	3.2288	8.0	7.0	1.0	reyfman2019		0.0584	1.6711	0.6008	two-group
+tsukui2020-C16	natri2024	replication	de_genes	reproduced	2.4505	2.4505	45.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2233	0.6194	0.2582	two-group
+tsukui2020-C16	vannan2025	replication	de_genes	reproduced	4.2549	4.2549	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1017	1.654	0.4374	two-group
+tsukui2020-C16	blumhagen2026	replication	de_genes	reproduced	3.2831	3.2831	15.0	13.0	1.0	blumhagen2026		0.1115	1.2441	0.4138	two-group
+tsukui2020-C16	derooij2023	replication	de_genes	reproduced	2.2499	2.2499	6.0	12.0	1.0	derooij2023		0.0721	1.1249	0.534	two-group
+tsukui2020-C16	angeleslopez2025	replication	de_genes	reproduced	2.5125	2.5125	6.0	9.0	1.0	angeleslopez2025		0.0623	1.3242	0.5799	two-group
+tsukui2020-C16	adams2020	replication	de_genes	direction_only	1.9082	1.9082	26.0	15.0	1.0	adams2020		0.1579	0.6187	0.3314	two-group
+tsukui2020-C16	ediga2025	replication	de_genes	reproduced	3.6632	3.6632	18.0	11.0	1.0	ediga2025		0.1068	1.4019	0.4247	two-group
+tsukui2020-C17	reyfman2019	replication	state_existence	reproduced	10.5528	10.5528	16.0	0.0	1.0	reyfman2019		0.0827			
+tsukui2020-C17	natri2024	replication	state_existence	reproduced	21.3497	21.3497	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2139			
+tsukui2020-C17	vannan2025	replication	state_existence	reproduced	3.8738	3.8738	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1223			
+tsukui2020-C17	derooij2023	replication	state_existence	reproduced	20.666	20.666	18.0	0.0	1.0	derooij2023		0.0877			
+tsukui2020-C17	angeleslopez2025	replication	state_existence	reproduced	14.8024	14.8024	15.0	0.0	1.0	angeleslopez2025		0.0801			
+tsukui2020-C17	adams2020	replication	state_existence	direction_only	11.3252	11.3252	74.0	0.0	1.0	adams2020		0.1779			
+tsukui2020-C17	ediga2025	replication	state_existence	reproduced	8.5493	8.5493	29.0	0.0	1.0	ediga2025		0.1113			
+tsukui2020-C17	pittsburgh	replication	state_existence	reproduced	23.3429	23.3429	36.0	0.0	1.0	pittsburgh		0.1241			
+tsukui2020-C18	pittsburgh	replication	state_existence	reproduced	18.5767	18.5767	36.0	0.0	1.0	pittsburgh		0.1118			
+tsukui2020-C18	reyfman2019	replication	state_existence	reproduced	14.6878	14.6878	16.0	0.0	1.0	reyfman2019		0.0746			
+tsukui2020-C18	natri2024	replication	state_existence	reproduced	12.032	12.032	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1928			
+tsukui2020-C18	vannan2025	replication	state_existence	direction_only	0.4649	0.4649	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1103			
+tsukui2020-C18	blumhagen2026	replication	state_existence	direction_only	4.2915	4.2915	28.0	0.0	1.0	blumhagen2026		0.0986			
+tsukui2020-C18	derooij2023	replication	state_existence	direction_only	9.3101	9.3101	18.0	0.0	1.0	derooij2023		0.0791			
+tsukui2020-C18	angeleslopez2025	replication	state_existence	direction_only	9.5213	9.5213	15.0	0.0	1.0	angeleslopez2025		0.0722			
+tsukui2020-C18	adams2020	replication	state_existence	direction_only	3.5536	3.5536	74.0	0.0	1.0	adams2020		0.1603			
+tsukui2020-C18	ediga2025	replication	state_existence	direction_only	8.4619	8.4619	29.0	0.0	1.0	ediga2025		0.1004			
+tsukui2020-C19	natri2024	replication	state_genes_shift	direction_only	1.67	1.67	19.0	8.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3425	0.7039	0.4322	two-group
+tsukui2020-C19	derooij2023	replication	state_genes_shift	contradicted	-2.4712	-2.4712	6.0	12.0	1.0	derooij2023		0.319	-1.2356	0.5407	two-group
+tsukui2020-C19	ediga2025	replication	state_genes_shift	reproduced	3.0155	3.0155	14.0	10.0	1.0	ediga2025		0.3385	1.2485	0.4516	two-group
+tsukui2020-C20	pittsburgh	replication	state_share	contradicted	3.923	-3.923	19.0	10.0	1.0	pittsburgh	transferred state labels	0.1455	-1.5326	0.4395	two-group
+tsukui2020-C20	reyfman2019	replication	state_share	direction_only	-0.3449	0.3449	5.0	4.0	1.0	reyfman2019	transferred state labels	0.1219	0.2314	0.673	two-group
+tsukui2020-C20	natri2024	replication	state_share	contradicted	4.8377	-4.8377	40.0	20.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1577	-1.3248	0.2994	two-group
+tsukui2020-C20	vannan2025	replication	state_share	reproduced	-3.3181	3.3181	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1475	1.2898	0.419	two-group
+tsukui2020-C20	derooij2023	replication	state_share	direction_only	-1.4377	1.4377	6.0	12.0	1.0	derooij2023	transferred state labels	0.1382	0.7189	0.5142	two-group
+tsukui2020-C20	angeleslopez2025	replication	state_share	direction_only	-0.285	0.285	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.1368	0.1502	0.5278	two-group
+tsukui2020-C20	adams2020	replication	state_share	contradicted	3.3814	-3.3814	26.0	13.0	1.0	adams2020	transferred state labels	0.1525	-1.1486	0.3637	two-group
+tsukui2020-C21	pittsburgh	replication	state_existence	direction_only	4.4699	4.4699	36.0	0.0	1.0	pittsburgh		0.1257			
+tsukui2020-C21	reyfman2019	replication	state_existence	reproduced	4.5962	4.5962	16.0	0.0	1.0	reyfman2019		0.0838			
+tsukui2020-C21	natri2024	replication	state_existence	direction_only	10.5311	10.5311	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2167			
+tsukui2020-C21	blumhagen2026	replication	state_existence	not_reproduced	-0.56	-0.56	28.0	0.0	1.0	blumhagen2026		0.1108			
+tsukui2020-C21	derooij2023	replication	state_existence	direction_only	3.6264	3.6264	18.0	0.0	1.0	derooij2023		0.0889			
+tsukui2020-C21	angeleslopez2025	replication	state_existence	direction_only	1.3175	1.3175	15.0	0.0	1.0	angeleslopez2025		0.0811			
+tsukui2020-C21	adams2020	replication	state_existence	direction_only	5.1701	5.1701	74.0	0.0	1.0	adams2020		0.1802			
+tsukui2020-C21	ediga2025	replication	state_existence	direction_only	0.4431	0.4431	29.0	0.0	1.0	ediga2025		0.1128			
+tsukui2020-C22	pittsburgh	replication	state_genes_shift	reproduced	3.8348	3.8348	7.0	11.0	1.0	pittsburgh		0.0738	1.8541	0.5738	two-group
+tsukui2020-C22	reyfman2019	replication	state_genes_shift	reproduced	2.7445	2.7445	4.0	7.0	1.0	reyfman2019		0.0485	1.7202	0.7262	two-group
+tsukui2020-C22	natri2024	replication	state_genes_shift	reproduced	3.8685	3.8685	29.0	24.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2034	1.0675	0.2948	two-group
+tsukui2020-C22	vannan2025	replication	state_genes_shift	reproduced	3.8021	3.8021	12.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0898	1.6766	0.5112	two-group
+tsukui2020-C22	blumhagen2026	replication	state_genes_shift	reproduced	3.4549	3.4549	15.0	13.0	1.0	blumhagen2026		0.1246	1.3092	0.4174	two-group
+tsukui2020-C22	derooij2023	replication	state_genes_shift	reproduced	2.4712	2.4712	6.0	12.0	1.0	derooij2023		0.0817	1.2356	0.5407	two-group
+tsukui2020-C22	angeleslopez2025	replication	state_genes_shift	reproduced	1.9638	1.9638	6.0	9.0	1.0	angeleslopez2025		0.077	1.035	0.5599	two-group
+tsukui2020-C22	adams2020	replication	state_genes_shift	direction_only	0.9879	0.9879	26.0	15.0	1.0	adams2020		0.1782	0.3203	0.3262	two-group
+tsukui2020-C22	ediga2025	replication	state_genes_shift	reproduced	3.4834	3.4834	18.0	11.0	1.0	ediga2025		0.123	1.3331	0.4208	two-group
+tsukui2020-C23	pittsburgh	replication	state_existence	reproduced	13.9184	13.9184	36.0	0.0	1.0	pittsburgh		0.1241			
+tsukui2020-C23	reyfman2019	replication	state_existence	reproduced	2.9035	2.9035	16.0	0.0	1.0	reyfman2019		0.0827			
+tsukui2020-C23	natri2024	replication	state_existence	reproduced	7.4027	7.4027	107.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.2139			
+tsukui2020-C23	vannan2025	replication	state_existence	direction_only	0.2218	0.2218	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1223			
+tsukui2020-C23	derooij2023	replication	state_existence	direction_only	4.1384	4.1384	18.0	0.0	1.0	derooij2023		0.0877			
+tsukui2020-C23	angeleslopez2025	replication	state_existence	direction_only	6.1005	6.1005	15.0	0.0	1.0	angeleslopez2025		0.0801			
+tsukui2020-C23	adams2020	replication	state_existence	direction_only	4.2026	4.2026	74.0	0.0	1.0	adams2020		0.1779			
+tsukui2020-C23	ediga2025	replication	state_existence	direction_only	6.886	6.886	29.0	0.0	1.0	ediga2025		0.1113			
+tsukui2020-C28	truchi2025	replication	trajectory_genes	direction_only	1.3043	1.3043	24.0	0.0	1.0	truchi2025		0.3076	0.5524	0.4326	correlation
+tsukui2020-C28	strunz2020	replication	trajectory_genes	reproduced	2.7212	2.7212	14.0	0.0	1.0	CPC-M Munich (human tissue)		0.1174	2.1192	0.8082	correlation
+tsukui2020-C28	tsukui2024	replication	trajectory_genes	direction_only	1.0999	1.0999	12.0	0.0	1.0	tsukui2024		0.1752	0.6697	0.6359	correlation
+tsukui2020-C28	enomoto2024	replication	trajectory_genes	direction_only	0.9583	0.9583	35.0	0.0	1.0	enomoto2024		0.3998	0.3283	0.3476	correlation
+vannan2025-C01	reyfman2019	replication	state_share	direction_only	1.8456	1.8456	8.0	8.0	1.0	reyfman2019	transferred state labels	0.1106	0.9228	0.5259	two-group
+vannan2025-C01	natri2024	replication	state_share	reproduced	7.5228	7.5228	57.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.6278	1.4737	0.2207	two-group
+vannan2025-C01	vannan2025	source	state_share	reproduced	3.6694	3.6694	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.169	1.4264	0.4255	two-group
+vannan2025-C01	angeleslopez2025	replication	state_share	reproduced	2.3743	2.3743	6.0	9.0	1.0	angeleslopez2025	transferred state labels	0.0927	1.2514	0.5744	two-group
+vannan2025-C18	natri2024	replication	state_existence	direction_only	16.7149	16.7149	105.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.3328			
+vannan2025-C18	vannan2025	source	state_existence	direction_only	2.3504	2.3504	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1921			
+vannan2025-C18	adams2020	replication	state_existence	direction_only	4.2988	4.2988	39.0	0.0	1.0	adams2020		0.2028			
+vannan2025-C18	ediga2025	replication	state_existence	reproduced	13.8216	13.8216	29.0	0.0	1.0	ediga2025		0.1749			
+vannan2025-C18	jaeger2022	replication	state_existence	direction_only	1.7055	1.7055	9.0	0.0	1.0	jaeger2022	other region	0.0974			
+vannan2025-C22	pittsburgh	replication	state_existence	direction_only	3.2095	3.2095	36.0	0.0	1.0	pittsburgh		0.0849			
+vannan2025-C22	reyfman2019	replication	state_existence	direction_only	6.9709	6.9709	16.0	0.0	1.0	reyfman2019		0.0566			
+vannan2025-C22	moore2026	replication	state_existence	direction_only	6.8227	6.8227	16.0	0.0	1.0	moore2026	other region	0.0566			
+vannan2025-C22	natri2024	replication	state_existence	direction_only	8.6094	8.6094	117.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona		0.1531			
+vannan2025-C22	zhao2024	replication	state_existence	direction_only	11.7461	11.7461	29.0	0.0	1.0	zhao2024	other region	0.0762			
+vannan2025-C22	blumhagen2026	replication	state_existence	reproduced	6.5202	6.5202	28.0	0.0	1.0	blumhagen2026		0.0749			
+vannan2025-C22	derooij2023	replication	state_existence	direction_only	3.5335	3.5335	18.0	0.0	1.0	derooij2023		0.0601			
+vannan2025-C22	vannan2025	source	state_existence	direction_only	2.8358	2.8358	35.0	0.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.0837			
+vannan2025-C22	angeleslopez2025	replication	state_existence	reproduced	22.344	22.344	15.0	0.0	1.0	angeleslopez2025		0.0548			
+vannan2025-C22	adams2020	replication	state_existence	direction_only	9.7847	9.7847	78.0	0.0	1.0	adams2020		0.125			
+vannan2025-C22	markov2025	replication	state_existence	direction_only	8.2414	8.2414	14.0	0.0	1.0	markov2025	other region	0.053			
+vannan2025-C22	ediga2025	replication	state_existence	direction_only	5.3909	5.3909	29.0	0.0	1.0	ediga2025		0.0762			
+vannan2025-C22	jaeger2022	replication	state_existence	reproduced	5.5091	5.5091	10.0	0.0	1.0	jaeger2022	other region	0.0448			
+vannan2025-C25	pittsburgh	replication	state_share	reproduced	3.8065	3.8065	19.0	14.0	1.0	pittsburgh	other region;transferred state labels	0.1651	1.3407	0.389	two-group
+vannan2025-C25	reyfman2019	replication	state_share	reproduced	2.5618	2.5618	8.0	8.0	1.0	reyfman2019	other region;transferred state labels	0.1265	1.2809	0.5489	two-group
+vannan2025-C25	natri2024	replication	state_share	reproduced	7.2377	7.2377	59.0	48.0	1.0	Vanderbilt / Norton Thoracic Institute / Donor Network of Arizona	other region	0.2096	1.4069	0.2169	two-group
+vannan2025-C25	derooij2023	replication	state_share	not_reproduced	-0.6845	-0.6845	6.0	12.0	1.0	derooij2023	other region	0.1367	-0.3423	0.5032	two-group
+vannan2025-C25	vannan2025	source	state_share	not_reproduced	-0.1171	-0.1171	25.0	9.0	1.0	Vanderbilt / Norton Thoracic Institute / TGen		0.1652	-0.0455	0.3888	two-group
+vannan2025-C25	adams2020	replication	state_share	reproduced	3.1042	3.1042	32.0	28.0	1.0	adams2020	other region;transferred state labels	0.1968	0.8033	0.269	two-group

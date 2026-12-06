@@ -1,0 +1,9 @@
+claim_id	term	reason
+strunz2020-C06	6660 genes changing after injury in at least one cell type (Supplementary Data 2)	Data 2 is a likelihood-ratio test of detection over the time course with no fold change or direction, so no de_up/de_down list can be formed; many p values in the file lost their decimal point; the claim is a count
+strunz2020-C15	Areg, Hbegf, Itgb6, Ctgf, Edn1, Lgals3 higher in Krt8+ ADI than other alveolar states	claim rests on genes named in the text; the claim's genes field is used (six profibrotic factors); Data 3 lists Areg, Hbegf, Itgb6, Edn1, Lgals3 among the Krt8 ADI markers (Ctgf not in the top 400); the full ADI marker list is linked to C07/C09
+strunz2020-C16	MSigDB Hallmark EMT, MYC targets, oxidative phosphorylation in Krt8+ ADI	pathway names only; the paper lists no member genes or leading edge
+strunz2020-C17	Hallmark p53 pathway, TNFA signalling via NFkB, senescence features in Krt8+ ADI	pathway names only; the paper lists no member genes; the claim's genes field (Trp53inp1, Nupr1, Atf4) is used
+strunz2020-C27	Hopx, Gata6, Wwc1, Fgf1, Npnt, Agrn, Vegfa, Sema3e in mature AT1 cells	claim rests on genes named in the text; the claim's genes field is used (marker recovery of named genes); the general AT1 marker list (Data 3) would test a different claim
+strunz2020-C30	human KRT5-/KRT17+ aberrant basaloid signature (re-analysis of GSE135893)	human signature not in the supplement; every supplementary table is mouse and cannot be linked to a human claim
+strunz2020-C32	human KRT5-/KRT17+ basaloid signature scored in mouse Krt8+ ADI (matchScore similarity)	the human basaloid gene list is not in the supplement; the claim is a cross-species similarity score, not a single-species gene list
+strunz2020-C33	persistent AT2-derived state signature of Cdc42-knockout mice (ref. 44, GEO)	external signature, not in the supplement

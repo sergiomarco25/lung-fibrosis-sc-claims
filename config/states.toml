@@ -1,0 +1,293 @@
+# Subpopulations ("states") under the broad cell classes (oktopy.states, oktopy 0.4.0; [tests] states = true).
+# Made 2026-12-04 for round 4. Canonical markers are taken from the papers' text and figures and are used only for the
+# agreement check, never as transfer features. Claims map to states through claims/state_claims.tsv only: `match`
+# patterns are left empty so that no claim is mapped without review.
+min_cells = 20
+min_auc = 0.7
+transfer_genes = 30
+max_ref_cells = 3000
+label_column = "author_cell_type"
+# Targeted panels (343 and 974 genes) are no references: their expression scale is not comparable with whole-transcriptome
+# data. Their own author labels are still used for their own tests.
+transfer_exclude = ["vannan2025", "blumhagen2026"]
+
+[species]
+# habermann2020 is not in the pipeline (its donors are in natri2024) but its labels are the only HAS1-high reference
+habermann2020 = "human"
+
+# ---- epithelium: all epithelial classes; shares are of all epithelial cells ------------------------------------------
+[groups.epithelium]
+within = ["AT1", "AT2", "Transitional epithelial", "Basal", "Secretory", "Ciliated", "Epithelial (other)"]
+
+[groups.epithelium.states.AT1]
+markers = ["AGER", "RTKN2", "CLIC5", "HOPX"]
+[groups.epithelium.states.AT2]
+markers = ["SFTPC", "LAMP3", "ABCA3", "SFTPA1"]
+[groups.epithelium.states."Activated AT2"]
+species = "mouse"
+markers = ["LCN2", "LRG1", "IFITM3"]
+[groups.epithelium.states."Transitional AT2"]
+species = "human"
+markers = ["KRT8", "CLDN4", "SFTPC"]
+[groups.epithelium.states."Aberrant basaloid"]
+species = "human"
+markers = ["KRT17", "MMP7", "CDKN2A", "COL1A1"]
+[groups.epithelium.states."Krt8+ ADI"]
+species = "mouse"
+markers = ["KRT8", "CLDN4", "SPRR1A", "NDRG1", "SFN"]
+[groups.epithelium.states.Basal]
+markers = ["KRT5", "TP63", "KRT15"]
+[groups.epithelium.states.Ciliated]
+markers = ["FOXJ1", "CAPS", "TPPP3"]
+[groups.epithelium.states.Club]
+markers = ["SCGB1A1", "CYP2F1", "CYP2F2"]
+[groups.epithelium.states.Goblet]
+markers = ["MUC5B", "MUC5AC", "BPIFB1"]
+[groups.epithelium.states."SCGB3A2+ secretory"]
+species = "human"
+markers = ["SCGB3A2", "SFTPB", "CEACAM6"]
+
+# ---- macrophages ---------------------------------------------------------------------------------------------------
+[groups.macrophages]
+within = ["Macrophages"]
+
+[groups.macrophages.states."Alveolar macrophages"]
+markers = ["FABP4", "INHBA", "MARCO", "MCEMP1", "SIGLECF", "EAR2"]
+[groups.macrophages.states."Interstitial macrophages"]
+markers = ["LYVE1", "F13A1", "FOLR2", "CD163"]
+[groups.macrophages.states."SPP1+ macrophages"]
+species = "human"
+markers = ["SPP1", "CHI3L1", "MMP9", "MERTK", "LGMN"]
+[groups.macrophages.states."Monocyte-derived macrophages"]
+species = "mouse"
+markers = ["CCR2", "CX3CR1", "SPP1", "CD14"]
+[groups.macrophages.states."Arg1+ macrophages"]
+species = "mouse"
+markers = ["ARG1", "RETNLA", "MRC1"]
+[groups.macrophages.states."Mfge8+ resolution macrophages"]
+species = "mouse"
+markers = ["MFGE8", "CD5L"]
+
+# ---- mesenchyme: fibroblasts and myofibroblasts (Col1a1+ cells); shares are of both classes ---------------------------
+[groups.mesenchyme]
+within = ["Fibroblasts", "Myofibroblasts"]
+
+[groups.mesenchyme.states."Alveolar fibroblasts"]
+markers = ["NPNT", "ITGA8", "SCN7A", "SLC7A10", "CES1"]
+[groups.mesenchyme.states."Adventitial fibroblasts"]
+markers = ["PI16", "MFAP5", "SFRP2", "CD248"]
+[groups.mesenchyme.states."PLIN2+ fibroblasts"]
+species = "human"
+markers = ["PLIN2", "APOE"]
+[groups.mesenchyme.states."HAS1hi fibroblasts"]
+species = "human"
+markers = ["HAS1", "PLA2G2A"]
+[groups.mesenchyme.states."CTHRC1+ fibroblasts"]
+markers = ["CTHRC1", "POSTN", "FAP", "COL1A1", "COL3A1"]
+[groups.mesenchyme.states.Myofibroblasts]
+markers = ["ACTA2", "TAGLN", "ASPN"]
+
+# ---- endothelium (vascular; lymphatic is its own class) ---------------------------------------------------------------
+[groups.endothelium]
+within = ["Endothelial"]
+
+[groups.endothelium.states."Systemic venous EC"]
+species = "human"
+markers = ["COL15A1", "PLVAP", "VWA1"]
+[groups.endothelium.states.gCap]
+species = "human"
+markers = ["APLNR", "FCN3", "IL7R", "GPIHBP1"]
+[groups.endothelium.states.aCap]
+species = "human"
+markers = ["CA4", "EDNRB", "HPGD", "SOSTDC1"]
+[groups.endothelium.states."Arterial EC"]
+species = "human"
+markers = ["GJA5", "DKK2", "HEY1", "SEMA3G"]
+[groups.endothelium.states."Venous EC"]
+species = "human"
+markers = ["CPE", "HDAC9", "ACKR1", "VWF"]
+
+# ---- T cells -----------------------------------------------------------------------------------------------------------
+[groups.tcells]
+within = ["T cells"]
+
+[groups.tcells.states.Tregs]
+species = "human"
+markers = ["FOXP3", "IL2RA", "CTLA4"]
+[groups.tcells.states."CD4 T cells"]
+species = "human"
+markers = ["CD4", "IL7R", "CD40LG"]
+[groups.tcells.states."CD8 T cells"]
+species = "human"
+markers = ["CD8A", "CD8B", "GZMK"]
+
+# ---- dendritic cells ---------------------------------------------------------------------------------------------------
+[groups.dcs]
+within = ["Dendritic cells"]
+
+[groups.dcs.states."Langerhans DCs"]
+species = "human"
+markers = ["CD207", "CD1A"]
+[groups.dcs.states.cDC1]
+species = "human"
+markers = ["CLEC9A", "XCR1"]
+[groups.dcs.states.cDC2]
+species = "human"
+markers = ["CD1C", "FCER1A", "CLEC10A"]
+[groups.dcs.states.pDC]
+species = "human"
+markers = ["LILRA4", "CLEC4C"]
+[groups.dcs.states."Migratory DCs"]
+species = "human"
+markers = ["CCR7", "FSCN1"]
+
+# =====================================================================================================================
+# Author labels -> states. A dataset with a map is a reference for that group (unless in transfer_exclude); states its
+# map does not name are not resolved in it. Datasets whose labels leave a claimed state out are not given a map, so
+# they get transferred labels instead (derooij2023 and ediga2025 epithelium: no basaloid or SCGB3A2+ label).
+
+[author.natri2024.epithelium]
+"AT1" = "AT1"
+"AT2" = "AT2"
+"Transitional AT2" = "Transitional AT2"
+"KRT5-/KRT17+" = "Aberrant basaloid"
+"Basal" = "Basal"
+"Ciliated" = "Ciliated"
+"Differentiating ciliated" = "Ciliated"
+"Secretory - SCGB1A1+/SCGB3A2+" = "Club"
+"Secretory - SCGB1A1+/MUC5B+" = "Goblet"
+"Secretory - SCGB3A2+" = "SCGB3A2+ secretory"
+[author.natri2024.macrophages]
+# Checked 2026-12-04 (scripts/dev/states/marker_means.py): the release label "Interstitial macrophage" carries the
+# SPP1+ profile (SPP1 3.2, CHI3L1 1.6, MMP9 1.5 mean log expression; LYVE1 and F13A1 0), and "Monocyte-derived
+# macrophage" (94k cells) is a broad MARCO+ mix with no specific profile. So: interstitial -> SPP1+, MDM -> no state;
+# interstitial macrophages are not resolved in natri2024. derooij2023 keeps its own labels (its SPP1 label is weak:
+# SPP1 0.23 vs 0.03 in alveolar macrophages; marker AUROC 0.56).
+"Alveolar macrophage" = "Alveolar macrophages"
+"Interstitial macrophage" = "SPP1+ macrophages"
+[author.natri2024.mesenchyme]
+"Alveolar FB" = "Alveolar fibroblasts"
+"Adventitial FB" = "Adventitial fibroblasts"
+"PLIN2+ FB" = "PLIN2+ fibroblasts"
+"MyoFB" = "Myofibroblasts"
+"MyoFB - Activated" = "CTHRC1+ fibroblasts"
+[author.natri2024.endothelium]
+"gCap" = "gCap"
+"aCap" = "aCap"
+"Arteriole" = "Arterial EC"
+"Venule" = "Venous EC"
+"Systemic venous" = "Systemic venous EC"
+
+[author.habermann2020.epithelium]
+"AT1" = "AT1"
+"AT2" = "AT2"
+"Transitional AT2" = "Transitional AT2"
+"KRT5-/KRT17+" = "Aberrant basaloid"
+"Basal" = "Basal"
+"Ciliated" = "Ciliated"
+"Differentiating Ciliated" = "Ciliated"
+"SCGB3A2+ SCGB1A1+" = "Club"
+"MUC5B+" = "Goblet"
+"MUC5AC+ High" = "Goblet"
+"SCGB3A2+" = "SCGB3A2+ secretory"
+[author.habermann2020.mesenchyme]
+"HAS1 High Fibroblasts" = "HAS1hi fibroblasts"
+"PLIN2+ Fibroblasts" = "PLIN2+ fibroblasts"
+"Myofibroblasts" = "Myofibroblasts"
+
+[author.adams2020.epithelium]
+"ATI" = "AT1"
+"ATII" = "AT2"
+"Basal" = "Basal"
+"Ciliated" = "Ciliated"
+"Club" = "Club"
+"Goblet" = "Goblet"
+"Aberrant_Basaloid" = "Aberrant basaloid"
+[author.adams2020.endothelium]
+"VE_Peribronchial" = "Systemic venous EC"
+"VE_Arterial" = "Arterial EC"
+"VE_Venous" = "Venous EC"
+[author.adams2020.tcells]
+"T_Regulatory" = "Tregs"
+"T_Cytotoxic" = "CD8 T cells"
+"T" = "CD4 T cells"
+[author.adams2020.dcs]
+"DC_Langerhans" = "Langerhans DCs"
+"cDC1" = "cDC1"
+"cDC2" = "cDC2"
+"pDC" = "pDC"
+"DC_Mature" = "Migratory DCs"
+
+[author.derooij2023.macrophages]
+"macro_alveolar" = "Alveolar macrophages"
+"macro_alveolar_SPP1" = "SPP1+ macrophages"
+"macrophage_interstitial" = "Interstitial macrophages"
+[author.derooij2023.tcells]
+"CD4_Treg" = "Tregs"
+"CD4_naive" = "CD4 T cells"
+"CD4_EM" = "CD4 T cells"
+"CD4_Th1" = "CD4 T cells"
+"CD4_Th17" = "CD4 T cells"
+"CD8_naive" = "CD8 T cells"
+"CD8_EM" = "CD8 T cells"
+"CD8_EMRA" = "CD8 T cells"
+"CD8_RM" = "CD8 T cells"
+"CD8_MAIT" = "CD8 T cells"
+
+[author.ediga2025.endothelium]
+"CAP1" = "gCap"
+"CAP2" = "aCap"
+"Arterial Endothelial" = "Arterial EC"
+"Venous Endothelial" = "Venous EC"
+"Systemic Venous Endothelial" = "Systemic venous EC"
+
+[author.vannan2025.epithelium]
+"AT1" = "AT1"
+"AT2" = "AT2"
+"Transitional AT2" = "Transitional AT2"
+"KRT5-/KRT17+" = "Aberrant basaloid"
+"Basal" = "Basal"
+"Multiciliated" = "Ciliated"
+"Secretory" = "Club"
+"Goblet" = "Goblet"
+"RASC" = "SCGB3A2+ secretory"
+[author.vannan2025.macrophages]
+"Alveolar Macrophages" = "Alveolar macrophages"
+"SPP1+ Macrophages" = "SPP1+ macrophages"
+"Interstitial Macrophages" = "Interstitial macrophages"
+[author.vannan2025.mesenchyme]
+"Alveolar FBs" = "Alveolar fibroblasts"
+"Adventitial FBs" = "Adventitial fibroblasts"
+"Activated Fibrotic FBs" = "CTHRC1+ fibroblasts"
+"Myofibroblasts" = "Myofibroblasts"
+[author.vannan2025.tcells]
+"Tregs" = "Tregs"
+"CD4+ T-cells" = "CD4 T cells"
+"CD8+ T-cells" = "CD8 T cells"
+[author.vannan2025.dcs]
+"Langerhans cells" = "Langerhans DCs"
+"pDCs" = "pDC"
+"Migratory DCs" = "Migratory DCs"
+
+[author.strunz2020.epithelium]
+"AT1 cells" = "AT1"
+"AT2 cells" = "AT2"
+"Activated AT2 cells" = "Activated AT2"
+"Krt8 ADI" = "Krt8+ ADI"
+"Ciliated cells" = "Ciliated"
+"Ciliated cell subset" = "Ciliated"
+"Club cells" = "Club"
+"Goblet cells" = "Goblet"
+[author.strunz2020.macrophages]
+"AM (PBS)" = "Alveolar macrophages"
+"AM (Bleo)" = "Alveolar macrophages"
+"Recruited macrophages" = "Monocyte-derived macrophages"
+"M2 macrophages" = "Arg1+ macrophages"
+"Resolution macrophages" = "Mfge8+ resolution macrophages"
+"Cd163+/Cd11c- IMs" = "Interstitial macrophages"
+"Cd163-/Cd11c+ IMs" = "Interstitial macrophages"
+
+[author.mayr2024.mesenchyme]
+"Lipofibroblasts" = "Alveolar fibroblasts"
+"Adventitial fibroblasts" = "Adventitial fibroblasts"
+"Cthrc1+ Myofibroblasts" = "CTHRC1+ fibroblasts"

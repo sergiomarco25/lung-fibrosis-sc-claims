@@ -1,0 +1,52 @@
+claim_id	state	ref_state	test	note
+adams2020-C03	Goblet		share	share of epithelial cells
+adams2020-C10	Aberrant basaloid		share	share of epithelial cells
+adams2020-C14	Systemic venous EC		share	pVE (COL15A1+ peribronchial vascular EC) = systemic venous EC; share of vascular EC
+adams2020-C15	Systemic venous EC		share	as C14, against COPD
+adams2020-C23	Langerhans DCs		share	share of dendritic cells
+adams2020-C24	Tregs		share	share of T cells
+adams2020-C25	SPP1+ macrophages		share	the profibrotic IPF macrophage archetype (SPP1, LPL, LIPA) tested as SPP1+ monocyte-derived macrophages: proxy
+aran2019-C07	Monocyte-derived macrophages		share	C2/C3 profibrotic monocyte-derived macrophages; share of macrophages
+choi2020-C01	Krt8+ ADI		share	DATP = Krt8+ ADI (Strunz) = PATS; share of all epithelial cells, not of AT2-lineage cells
+choi2020-C13	Interstitial macrophages		share	day 7: early phase
+habermann2020-C02	SCGB3A2+ secretory		share	PF = IPF and other fibrotic ILD
+habermann2020-C07	Myofibroblasts		share	ACTA2+ myofibroblasts; share of fibroblasts + myofibroblasts
+habermann2020-C08	PLIN2+ fibroblasts		share	
+habermann2020-C09	HAS1hi fibroblasts		share	only Habermann's labels define the state (transferred everywhere else)
+morse2019-C08	Goblet		share	share of all cells in the paper; here of epithelial cells
+morse2019-C09	Club		share	share of all cells in the paper; here of epithelial cells
+morse2019-C11	Alveolar macrophages		share	FABP4hi = alveolar macrophages; graded lobes not available, IPF vs control
+morse2019-C14	SPP1+ macrophages		share	lower lobes not distinguished
+morse2019-C15	SPP1+ macrophages		share	lower lobes not distinguished
+reyfman2019-C01	SPP1+ macrophages		share	profibrotic macrophages (CHI3L1, SPP1, MMP9) tested as SPP1+ monocyte-derived macrophages: proxy
+reyfman2019-C24	SPP1+ macrophages		share	as C01
+reyfman2019-C25	SPP1+ macrophages		share	no-difference claim
+strunz2020-C03	Arg1+ macrophages		share	peak day 10
+strunz2020-C05	Mfge8+ resolution macrophages		share	peak day 28
+kobayashi2020-C06	Krt8+ ADI		share	PATS after bleomycin = Krt8+ ADI
+strunz2020-C08	Krt8+ ADI		share	share of epithelial cells
+truchi2025-C05	Monocyte-derived macrophages		share	AM3 (monocyte-derived alveolar macrophages) tested as monocyte-derived macrophages
+truchi2025-C06	Alveolar macrophages		share	AM1 (resident) tested as all alveolar macrophages: AM3 are alveolar too, so a proxy
+truchi2025-C21	Systemic venous EC		share	SV EC only; sCap has no human label
+tsukui2020-C01	CTHRC1+ fibroblasts		share	share of Col1a1+ cells
+tsukui2020-C04	Alveolar fibroblasts		share	Slc7a10+ alveolar fibroblasts
+tsukui2020-C15	CTHRC1+ fibroblasts		share	IPF and scleroderma lungs
+tsukui2020-C20	Alveolar fibroblasts		share	
+vannan2025-C01	SCGB3A2+ secretory		share	share of epithelial cells
+vannan2025-C25	SPP1+ macrophages		share	more affected PF vs unaffected; disease grades pooled (graded regions not used)
+choi2020-C04	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C05	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C06	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C07	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C23	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C24	Krt8+ ADI		versus	DATP vs the other epithelial cells
+choi2020-C15	Interstitial macrophages	Alveolar macrophages	versus	uninjured lung in the paper; here all units
+choi2020-C16	Alveolar macrophages	Interstitial macrophages	versus	uninjured lung in the paper; here all units
+kobayashi2020-C04	Krt8+ ADI		versus	PATS vs the other epithelial cells
+kobayashi2020-C12	Krt8+ ADI		versus	PATS vs the other epithelial cells
+kobayashi2020-C13	Krt8+ ADI		versus	PATS vs the other epithelial cells
+kobayashi2020-C23	Aberrant basaloid		versus	human PATS-like = KRT5-/KRT17+
+morse2019-C01	Alveolar macrophages	SPP1+ macrophages	versus	FABP4hi vs SPP1hi; gene directions from the claim (claims/signatures/morse2019.tsv)
+morse2019-C02	SPP1+ macrophages	Alveolar macrophages	versus	SPP1hi vs FABP4hi
+strunz2020-C16	Krt8+ ADI		versus	hallmark sets named only: no genes
+vannan2025-C19	Aberrant basaloid		versus	GO terms named only: no genes

@@ -1,0 +1,49 @@
+paper	file	source	bytes	status
+aran2019	NIHMS1512141-supplement-3.xlsx		0	missing
+aran2019	NIHMS1512141-supplement-4.xlsx	already present	0	ok
+aran2019	NIHMS1512141-supplement-5.xlsx		0	missing
+kobayashi2020	NIHMS1617203-supplement-Supplementary_tables1_2_3.xlsx		0	missing
+mayr2021	EMMM-13-e12871-s001.xlsx	europepmc	18283561	ok
+mayr2021	EMMM-13-e12871-s002.xlsx	europepmc	226401	ok
+mayr2021	EMMM-13-e12871-s004.xlsx	europepmc	1272541	ok
+mayr2021	EMMM-13-e12871-s005.xlsx	europepmc	14353028	ok
+mayr2021	EMMM-13-e12871-s007.xlsx	europepmc	22586	ok
+mayr2021	EMMM-13-e12871-s008.xlsx	europepmc	1285296	ok
+mayr2021	EMMM-13-e12871-s009.xlsx	europepmc	1029849	ok
+mayr2021	EMMM-13-e12871-s010.xlsx	europepmc	4142393	ok
+mayr2021	EMMM-13-e12871-s014.xlsx	europepmc	37422	ok
+natri2024	41588_2024_1702_MOESM4_ESM.xlsx	europepmc	852311	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_1.xlsx	europepmc	1386369	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_2.csv	europepmc	1080727	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_3.xlsx	europepmc	154224	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_4.xlsx	europepmc	9446474	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_5.xlsx	europepmc	8166270	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_6.xlsx	europepmc	54569	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_7.xlsx	europepmc	139699	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_8.xlsx	europepmc	233812	ok
+reyfman2019	rccm.201712-2410OC_reyfman_supplementary_table_9.xlsx	europepmc	23259	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_1_human_sc_integrated_marker_genes.xlsx	europepmc	1379888	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_2_murine_sc_marker_genes.csv	europepmc	1080727	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_3_human_sc_de.xlsx	europepmc	147741	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_4_bulk_cell_de_table.xlsx	europepmc	9439988	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_5_human_sc_individual_marker_genes.xlsx	europepmc	8159788	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_6_human_sc_macrophage_cluster_markers.xlsx	europepmc	48087	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_7_human_sc_macrophage_cluster_go_enrichment.xlsx	europepmc	133213	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_8_human_sc_epithelial_cluster_markers.xlsx	europepmc	227328	ok
+reyfman2019	rccm.201712-2410OC_supplementary_table_9_murine_sc_epithelial_cluster_markers.xlsx	europepmc	16775	ok
+strunz2020	41467_2020_17358_MOESM4_ESM.xlsx	europepmc	1093668	ok
+strunz2020	41467_2020_17358_MOESM5_ESM.xlsx	europepmc	27405423	ok
+strunz2020	41467_2020_17358_MOESM6_ESM.xlsx	europepmc	2279639	ok
+strunz2020	41467_2020_17358_MOESM7_ESM.xlsx	europepmc	1477657	ok
+strunz2020	41467_2020_17358_MOESM8_ESM.xlsx	europepmc	1465249	ok
+strunz2020	41467_2020_17358_MOESM9_ESM.xlsx	europepmc	306695	ok
+truchi2025	41467_2025_62431_MOESM13_ESM.xlsx	europepmc	360135	ok
+truchi2025	41467_2025_62431_MOESM2_ESM.xlsx	europepmc	61640	ok
+truchi2025	41467_2025_62431_MOESM3_ESM.xlsx	europepmc	1358572	ok
+truchi2025	41467_2025_62431_MOESM4_ESM.xlsx	europepmc	5943164	ok
+truchi2025	41467_2025_62431_MOESM5_ESM.xlsx	europepmc	6663267	ok
+truchi2025	41467_2025_62431_MOESM6_ESM.xlsx	europepmc	499592	ok
+truchi2025	41467_2025_62431_MOESM7_ESM.xlsx	europepmc	1086381	ok
+truchi2025	41467_2025_62431_MOESM8_ESM.xlsx	europepmc	10749	ok
+vannan2025	41588_2025_2080_MOESM4_ESM.xlsx	europepmc	194623	ok
+vannan2025	41588_2025_2080_MOESM5_ESM.xlsx	europepmc	4847670	ok

@@ -1,0 +1,112 @@
+# Project configuration (oktopy.config): every path, the pipeline, the release rules and facts about this field.
+# Values may use {repo} and {data_root}; relative paths are relative to this project's folder. Environment variables
+# LUNG_FIBROSIS_CLAIMS_<NAME> override paths (e.g. LUNG_FIBROSIS_CLAIMS_DATA_ROOT). Reference: docs/config.md of oktopy.
+
+[project]
+name = "lung-fibrosis-claims"
+title = "Lung fibrosis single-cell claims"
+description = "Claims of single-cell studies of lung fibrosis (human IPF and other fibrotic ILD; mouse bleomycin and other models), each re-tested donor-level across harmonised datasets and rated for certainty."
+keywords = ["lung fibrosis", "IPF", "interstitial lung disease", "bleomycin", "single-cell", "replication"]
+server_name = "lung-fibrosis-claims"
+licence = "CC BY 4.0 (data and text); code Apache-2.0"
+env_prefix = "LUNG_FIBROSIS_CLAIMS"
+# The oktopy version this project was made and checked with (oktopy warns when another version runs it)
+oktopy = "0.4.0"
+
+[server]
+# The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
+instructions = "server_instructions.md"
+examples = { claim = "example2024-C01", finding = "F-example", statement = "CS01", gene = "GENE1", cell = "All", region = "multiple", dataset = "example2024", background = "BG-example", paper = "example2024", cell_types = "All", regions = "multiple" }
+
+[claims]
+# Papers whose claims were made on another paper's cohort: paper id -> dataset id
+paper_to_dataset = { habermann2020 = "natri2024", morse2019 = "pittsburgh" }  # Morse 2019 used the Pittsburgh bank (SCxx codes)  # Habermann donors are part of the Natri release (dependent cohort)
+# How the store describes samples and claims of this field (oktopy.build_store)
+sample_type = "explant, donor or biopsy lung (human); whole lung (mouse)"
+heritability_label = "genetic risk"
+stage_available_column = "stage_available"
+staging_field = "staging"
+
+[rating]
+# Test templates of each rating family (claims/RATING.md section 2)
+effect_templates = ["composition_clr", "composition_labels", "composition_clr_sex", "sex_pathology_shift", "de_genes",
+                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes"]
+pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap"]
+# Datasets of sorted nuclei or cells, whose composition is not tissue composition
+enriched_sort = ["serezani2026", "mayr2024", "tsukui2024", "liang2022"]
+# Datasets that may share donors: dataset -> other datasets (a caveat on the rating, not merged)
+shared_banks = { unterman2024 = ["zhao2024"], zhao2024 = ["unterman2024"] }  # New Haven blood libraries
+shared_bank_caveat = "{dataset} may share donors with {others} (not verified)"
+not_assessed = "a gradient with disease stage; adjustment for age, sex and sample quality"
+# Robustness domain and age-confounding flag from the method multiverse (claims/RATING.md 2.1.0, section 4); needs
+# results/multiverse/agreement.tsv (`oktopy multiverse`). Switch on after comparing verdicts with and without it.
+robustness = false
+
+[tests]
+# Claim re-tests (oktopy.retest). Gene symbols renamed since publication: old = "new" (MARCH*/SEPT* built in)
+gene_aliases = {}
+# Contrast codes that compare two contrasts' fold changes: code = { contrasts = ["a", "b"], template = "name" }
+concordance = {}
+# genetic_enrichment claims: "module:function" of this field's package (none: such claims are not testable)
+genetic_test = ""
+# A curated signature whose rows name cell classes is applied per class (claims/SIGNATURES.md)
+signatures_per_class = true
+# Smallest gene set tested with the donor score; smaller sets of 2+ genes use the random-gene competitive test, which
+# was liberal under shuffled labels. 2 by default.
+min_score_genes = 2
+# Test each claim only in datasets of its species (claims/claim_species.tsv, inventory/papers.tsv and datasets.tsv species;
+# oktopy 0.3.3). Added 2026-12-03 after human claims were found tested in mouse data and the reverse.
+match_species = true
+# Subpopulation claims tested on state labels (config/states.toml, claims/state_claims.tsv; oktopy 0.4.0, round 4)
+states = true
+# Claims with the contrast "sex" are tested within each sex (claims/CURATED_TESTS.md); none: not testable
+# sex = { column = "sex", contrast = "case_vs_control" }
+
+[atlas]
+# The atlas page (oktopy atlas -> reports/atlas.html); every key is optional (oktopy.atlas):
+# title, headline, lead (default: the project's title and description), disease (short name of the case group),
+# case_label, scope (what the records are about, for "Ask the atlas"), examples (questions), ask_placeholder,
+# stop_words, region_groups / region_group_of (columns of the data landscape), key_findings ([{label, title, text,
+# href}]), graph_start (node ids), template (a page of the project's own), extras ("module:function" adding tables)
+title = "Lung fibrosis atlas"
+headline = "What the single-cell studies of lung fibrosis claim, and what holds up"
+lead = "Claims of single-cell studies of human IPF and other fibrotic ILD and of mouse fibrosis models (first pass)."
+disease = "ILD"
+case_label = "fibrotic ILD vs control"
+scope = "single-cell and single-nucleus studies of human pulmonary fibrosis (IPF, other fibrotic ILD) and mouse fibrosis models (bleomycin and others)"
+examples = ["Do SPP1+ macrophages expand in IPF?", "Which claims about KRT5-/KRT17+ basaloid cells hold up across datasets?",
+            "Do Krt8+ transitional cells expand after bleomycin?", "Which claims were contradicted when re-tested?"]
+ask_placeholder = "Ask a question about lung fibrosis, e.g. what happens to alveolar macrophages?"
+stop_words = ["ipf", "ild", "fibrosis", "lung", "pulmonary"]
+
+[paths]
+# Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)
+data_root = "data"
+work = "{data_root}/lung_fibrosis_claims"  # data: a link to the group data area (as ad_sc_claims); the home quota is too small for data
+
+[envs]
+# A separate Python for steps run by another interpreter (release re-rating), and an R environment folder whose
+# bin/Rscript has edgeR and data.table (empty: Rscript on PATH)
+python = "~/miniconda3/envs/rapids_singlecell/bin/python"
+r_env = "~/.local/share/mamba/envs/mast_rev"
+
+[pipeline]
+# Datasets the pipeline builds and tests, one loader each: src/lfclaims/build/<dataset>.py
+loaders = "lfclaims.build"
+datasets = ["natri2024", "adams2020", "reyfman2019", "ediga2025", "strunz2020", "truchi2025", "peyser2019", "aran2019",
+            "pittsburgh", "jaeger2022", "derooij2023", "angeleslopez2025", "serezani2026", "vannan2025", "blumhagen2026", "unterman2024", "zhao2024", "moore2026", "markov2025", "enomoto2024", "hasegawa2024", "moos2024", "wu2025", "mayr2024", "tsukui2024", "liang2022"]
+# Expansion (2026-12-03): valenzi2023 and zhou2024 enter as `pittsburgh` (shared control libraries once);
+# habermann2020 is not in the pipeline (its donors are in natri2024; loader kept to check the authors' labels)
+# Memory of per-dataset jobs on a cluster (workflow/Snakefile): default and per dataset
+default_mem_gb = 64
+mem_gb = { natri2024 = 400, adams2020 = 200, zhao2024 = 160, vannan2025 = 160, pittsburgh = 160 }
+
+[release]
+public_repository = "https://github.com/sergiomarco25/lung-fibrosis-sc-claims"
+# Datasets and papers kept out of every public export, and findings re-derived without them
+private_datasets = []
+private_papers = []
+separable_findings = []
+private_modules = []
+
+[release.rederived_findings]

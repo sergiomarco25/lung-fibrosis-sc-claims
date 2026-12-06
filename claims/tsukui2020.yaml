@@ -1,0 +1,772 @@
+- id: tsukui2020-C01
+  paper: tsukui2020
+  statement: In mouse lung, Col1a1+ fibroblast cluster 8 is almost absent from untreated lungs and comes mostly from bleomycin-treated lungs (day 14), i.e. a Cthrc1+ cluster is expanded in fibrotic lung.
+  quote: except clusters 8 and 11, which were mostly from bleomycin-treated lungs
+  location: Fig. 1e, Supplementary Fig. 1b; Results "scRNA-seq of murine lung cells in normal and fibrotic lungs"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 8 (Cthrc1+ pathologic fibroblasts)
+  claim_type: composition
+  direction: enriched
+  comparison: bleomycin vs untreated at day 14
+  genes:
+  - Cthrc1
+  gene_source: Cluster 8 markers in Fig. 4a; full lists not in the paper (check GEO GSE132771 / Source Data)
+  reported_stat: 12 clusters from 12,855 Col1a1+ cells; clusters 8 and 11 mostly bleomycin; no test, n=2 vs 2 mice
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Descriptive, cluster membership by condition
+  testable_with: rna
+  test_template: composition_donor
+  requires: cluster 8 markers (Cthrc1, Postn, Spp1, Fn1, Tnc)
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Cluster 11 is proliferating cells (Mki67, Cdc20) and is not claimed separately. Descriptive, no statistic.
+- id: tsukui2020-C02
+  paper: tsukui2020
+  statement: In mouse lung, Acta2- and Myh11-expressing clusters 5 and 7 are smooth muscle cells and cluster 9 (Mcam, Cspg4, highest Pdgfrb) are pericytes; these express lower Col1a1 than the fibroblast clusters.
+  quote: Clusters 5 and 7 expressed smooth muscle cell markers such as Acta2 and Myh11
+  location: Fig. 1f,g; Results "scRNA-seq of murine lung cells in normal and fibrotic lungs"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Smooth muscle; Pericytes
+  cell_state: clusters 5, 7 (smooth muscle); cluster 9 (pericytes)
+  claim_type: state_existence
+  direction: exists
+  comparison: cluster markers vs other Col1a1+ clusters
+  genes:
+  - Acta2
+  - Myh11
+  - Mcam
+  - Cspg4
+  - Pdgfrb
+  gene_source: text
+  reported_stat: descriptive
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. The supercluster split (Col1a1-high clusters 0,1,2,4,6,8,10 vs Acta2-high clusters 3,5,7,9) is part of the same figure. Secondary: standard cell identities.'
+- id: tsukui2020-C03
+  paper: tsukui2020
+  statement: In mouse lung, alveolar fibroblasts (clusters 0, 1, 2, 10) share markers Npnt and Ces1d, with Slc7a10 specific to cluster 0.
+  quote: Clusters 0, 1, 2, 10 shared common markers including Npnt and Ces1d
+  location: Fig. 2a; Results "Identification of fibroblast subsets in normal lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: alveolar fibroblasts (clusters 0, 1, 2, 10)
+  claim_type: state_existence
+  direction: exists
+  comparison: alveolar fibroblast clusters vs other Col1a1+ clusters
+  genes:
+  - Npnt
+  - Ces1d
+  - Slc7a10
+  gene_source: text
+  reported_stat: violin plots; no statistics
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Localisation to alveolar walls by PLISH (see localisation claim). Plin2/Lpl (lipofibroblast-like) are also expressed in clusters 0,1,2 (Supplementary Fig. 3e).
+- id: tsukui2020-C04
+  paper: tsukui2020
+  statement: In mouse lung, cluster 0 is the most prominent alveolar fibroblast cluster in untreated lungs, i.e. alveolar fibroblast cluster 0 is relatively depleted after bleomycin.
+  quote: cluster 0 was most prominent in the lungs of untreated mice
+  location: Fig. 1e, Supplementary Fig. 1b; Results "Identification of fibroblast subsets in normal lungs"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 0 (Slc7a10+ alveolar fibroblasts)
+  claim_type: composition
+  direction: depleted
+  comparison: bleomycin vs untreated at day 14
+  genes:
+  - Slc7a10
+  - Npnt
+  - Ces1d
+  gene_source: text
+  reported_stat: descriptive, no test
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Descriptive, cluster membership by condition
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Direction is inferred from "most prominent in untreated mice"; not a stated test of depletion in bleomycin.
+- id: tsukui2020-C05
+  paper: tsukui2020
+  statement: In mouse lung, adventitial fibroblasts (clusters 4 and 6) share Pi16 and Dcn; cluster 4 uniquely expresses cytokines Il33 and Ccl11 and cluster 6 uniquely expresses Adh7.
+  quote: cluster 6 uniquely expressed Adh7
+  location: Fig. 2a; Results "Identification of fibroblast subsets in normal lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: adventitial fibroblasts (clusters 4, 6)
+  claim_type: state_existence
+  direction: exists
+  comparison: adventitial clusters vs other Col1a1+ clusters
+  genes:
+  - Pi16
+  - Dcn
+  - Il33
+  - Ccl11
+  - Adh7
+  gene_source: text
+  reported_stat: violin plots; no statistics
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Sca1 (Ly6a) also marks adventitial fibroblasts (Fig. 7a).
+- id: tsukui2020-C06
+  paper: tsukui2020
+  statement: In mouse lung, peribronchial fibroblasts (cluster 3) are defined by Hhip, Aspn and Fgf18 and are negative for Pdgfra with high Cd9, distinct from airway smooth muscle (Actc1).
+  quote: Cluster 3 highly expressed Hhip, Aspn and Fgf18
+  location: Fig. 2a, Fig. 2e, Fig. 7a; Results "Identification of fibroblast subsets in normal lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: peribronchial fibroblasts (cluster 3)
+  claim_type: state_existence
+  direction: exists
+  comparison: cluster 3 vs other Col1a1+ clusters
+  genes:
+  - Hhip
+  - Aspn
+  - Fgf18
+  - Lgr5
+  - Cd9
+  gene_source: text
+  reported_stat: violin plots; no statistics
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. The authors relate cluster 3 to Lgr5+ cells of Lee et al. and to the "myofibroblasts" of Xie et al. (Hhip, Aspn); these are other papers' labels, not coded as Myofibroblasts here.
+- id: tsukui2020-C07
+  paper: tsukui2020
+  statement: In mouse lung, the markers of the "lipofibroblasts" of Xie et al. (Ear1, Ear2, Mrc1, Clec4n) are expressed by alveolar macrophages (Ptprc+ Itgax+ Siglecf+), not by fibroblasts.
+  quote: were all expressed in Ptprc (CD45)+ Itgax (CD11c)+ Siglecf+ alveolar macrophages
+  location: Supplementary Fig. 1a, 3d; Results "Population comparison to previous studies"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: alveolar macrophages
+  claim_type: state_existence
+  direction: exists
+  comparison: alveolar macrophages vs mesenchymal clusters
+  genes:
+  - Ear1
+  - Ear2
+  - Mrc1
+  - Clec4n
+  - Siglecf
+  - Itgax
+  gene_source: text; Supplementary Fig. 3d
+  reported_stat: descriptive
+  unit_of_analysis: cells
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Whole-lung (GFP+ and GFP-) clustering was used for the macrophage identification. Challenges a prior paper's lipofibroblast label; testable as expression of these genes by cell class.
+- id: tsukui2020-C08
+  paper: tsukui2020
+  statement: 'In mouse lung, collagen-producing cells in untreated lungs occupy distinct anatomical niches: alveolar fibroblasts in alveolar walls near AT2 cells, adventitial fibroblasts in bronchovascular cuffs and peribronchial fibroblasts under the airway epithelium.'
+  quote: These fibroblast subpopulations have distinct localizations in different compartments of the lung
+  location: Fig. 2b-e, Fig. 3; Results "Identification of fibroblast subsets in normal lungs"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: NA
+  comparison: alveolar vs adventitial vs peribronchial fibroblasts, localisation
+  genes:
+  - Npnt
+  - Ces1d
+  - Pi16
+  - Adh7
+  - Ccl11
+  - Hhip
+  - Aspn
+  gene_source: text
+  reported_stat: representative PLISH and cleared-lung images, n >= 2 mice
+  unit_of_analysis: tissue sections / mice (representative images)
+  method: PLISH, 3D imaging of cleared sections
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Imaging claim. Not testable with dissociated scRNA data; testable only with a mouse spatial dataset that resolves these compartments (none in the project).
+- id: tsukui2020-C09
+  paper: tsukui2020
+  statement: In mouse bleomycin lungs, cluster 8 fibroblasts specifically express Cthrc1, together with the ECM genes Postn, Spp1, Fn1 and Tnc, and have the highest Col1a1 and Col3a1.
+  quote: Cluster 8 specifically expressed Cthrc1
+  location: Fig. 4a,b; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 8 (Cthrc1+ pathologic fibroblasts)
+  claim_type: state_existence
+  direction: exists
+  comparison: cluster 8 vs other Col1a1+ clusters
+  genes:
+  - Cthrc1
+  - Postn
+  - Spp1
+  - Fn1
+  - Tnc
+  - Col1a1
+  - Col3a1
+  gene_source: text
+  reported_stat: violin plots; no statistics
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Cthrc1 was previously reported up in bulk IPF lung (their ref. 17). Spp1 and Fst are also cited as cluster 8 markers later in the text.
+- id: tsukui2020-C10
+  paper: tsukui2020
+  statement: In mouse lung, Cthrc1 marks the population with the highest collagen expression and is not significantly detected in other lung cells, whereas the myofibroblast marker Acta2 is predominantly expressed by low-collagen cells (smooth muscle, pericytes).
+  quote: the myofibroblast marker, Acta2 was predominantly expressed by low collagen-expressing cells
+  location: Supplementary Fig. 4a; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Smooth muscle; Pericytes
+  cell_state: cluster 8 vs Acta2-high clusters
+  claim_type: state_existence
+  direction: exists
+  comparison: cluster 8 (Cthrc1+, Col1a1-high) vs Acta2-high smooth muscle and pericyte clusters
+  genes:
+  - Cthrc1
+  - Col1a1
+  - Acta2
+  gene_source: text; Supplementary Fig. 4a
+  reported_stat: feature plots; no statistics
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Authors use this to argue Acta2/alpha-SMA is not a specific marker of pathologic ECM-producing cells. Testable as Acta2 vs Cthrc1/Col1a1 by cell class.
+- id: tsukui2020-C11
+  paper: tsukui2020
+  statement: In mouse bleomycin lungs, RNA velocity points into cluster 8 mostly from alveolar fibroblast cluster 2, suggesting Cthrc1+ fibroblasts arise from alveolar fibroblasts.
+  quote: Vectors pointing into cluster 8 mostly came from cluster 2
+  location: Fig. 4d; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 8 (Cthrc1+) from cluster 2 (alveolar fibroblasts)
+  claim_type: trajectory
+  direction: NA
+  comparison: along the authors' RNA velocity / Monocle trajectory (cluster 0 -> 1/2 -> 8)
+  genes: []
+  gene_source: n/a
+  reported_stat: velocity field; no statistic
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: velocyto + Monocle 2 pseudotime (clusters 0,1,2,8)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. Computational origin only; no lineage tracing (authors say so in the Discussion). Needs a mouse bleomycin dataset with spliced/unspliced counts or a pseudotime that spans alveolar fibroblasts to Cthrc1+ cells.
+- id: tsukui2020-C12
+  paper: tsukui2020
+  statement: In mouse lung, alveolar fibroblast markers (Pdgfra, Npnt, Ces1d, Tcf21) gradually decrease along pseudotime towards cluster 8 (Cthrc1+).
+  quote: alveolar fibroblast markers, such as Pdgfra, Npnt, Ces1d, and Tcf21 gradually decreased along the pseudotime
+  location: Fig. 4g,h, Supplementary Fig. 4b; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: alveolar fibroblast to cluster 8 trajectory
+  claim_type: trajectory
+  direction: associated_neg
+  comparison: along the authors' Monocle pseudotime from alveolar fibroblasts (cluster 0) to cluster 8 (higher = closer to cluster 8)
+  genes:
+  - Pdgfra
+  - Npnt
+  - Ces1d
+  - Tcf21
+  gene_source: text
+  reported_stat: smoothed expression along pseudotime; no statistic
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Monocle 2 pseudotime, cubic smoothing spline
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: 'mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. '
+- id: tsukui2020-C13
+  paper: tsukui2020
+  statement: In mouse lung, ECM genes Col1a1, Col3a1 and Col5a1 gradually increase along pseudotime from alveolar fibroblasts towards cluster 8 (Cthrc1+).
+  quote: ECM genes such as Col1a1, Col3a1, and Col5a1 gradually increased along the pseudotime
+  location: Fig. 4g,h, Supplementary Fig. 4b; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: alveolar fibroblast to cluster 8 trajectory
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' Monocle pseudotime from alveolar fibroblasts (cluster 0) to cluster 8 (higher = closer to cluster 8)
+  genes:
+  - Col1a1
+  - Col3a1
+  - Col5a1
+  gene_source: text
+  reported_stat: smoothed expression along pseudotime; no statistic
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Monocle 2 pseudotime, cubic smoothing spline
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: 'mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. '
+- id: tsukui2020-C14
+  paper: tsukui2020
+  statement: In a re-analysis of Peyser et al. mouse bleomycin lungs (GSE129605), a fraction of Col1a1+ cells with the highest collagen expression, mainly from bleomycin lungs, express cluster 8 markers Cthrc1, Tnc, Spp1 and Fst.
+  quote: expressed cluster 8 markers such as Cthrc1, Tnc, Spp1, and Fst
+  location: Supplementary Fig. 4c; Results "Cthrc1+ cells express pathologic ECM genes in fibrotic lungs"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 8-like pathologic fibroblasts
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin vs untreated, within Col1a1+ cells (Peyser GSE129605)
+  genes:
+  - Cthrc1
+  - Tnc
+  - Spp1
+  - Fst
+  - Col1a1
+  gene_source: text; Supplementary Fig. 4c
+  reported_stat: about 2000 Col1a1+ cells; no clustering-level distinct cluster
+  unit_of_analysis: cells
+  method: Seurat re-analysis (RunMultiCCA) of public data
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin i.t. (Peyser et al.); re-analysed public data (GSE129605); the authors note these cells were not resolved as a separate cluster in the original paper. Composition is within Col1a1+ cells.
+- id: tsukui2020-C15
+  paper: tsukui2020
+  statement: In human lung, COL1A1+ mesenchymal cluster 3, with the highest COL1A1 expression, is enriched in cells from fibrotic (IPF and scleroderma) lungs compared with normal lungs.
+  quote: Cluster 3 showed the highest COL1A1 expression and was enriched with cells from fibrosis patients
+  location: Fig. 5c,f, Supplementary Fig. 5b; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 3 (CTHRC1+ pathologic fibroblasts)
+  claim_type: composition
+  direction: enriched
+  comparison: fibrotic (IPF and scleroderma) vs normal donor lung
+  genes:
+  - CTHRC1
+  - COL1A1
+  - TNC
+  - POSTN
+  - COL3A1
+  gene_source: Fig. 5e-g, text; cluster markers not tabulated in the paper (check GEO GSE132771)
+  reported_stat: 7 clusters from 48,587 COL1A1+ cells; per-cluster counts by disease in Supplementary Fig. 5b; no test
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive, cluster membership by disease
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. IPF and scleroderma are not tested separately; the text says "fibrosis patients". Descriptive, n=3, 3, 2 donors.
+- id: tsukui2020-C16
+  paper: tsukui2020
+  statement: In human COL1A1+ mesenchymal cells, CTHRC1 expression correlates with COL1A1 and is largely restricted to cells from fibrotic (IPF and scleroderma) lungs rather than normal lungs.
+  quote: CTHRC1 expression correlated with COL1A1 expression and was largely restricted to cells from fibrotic lungs
+  location: Fig. 5f, Supplementary Fig. 5c; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: CTHRC1+ pathologic fibroblasts
+  claim_type: de_gene
+  direction: up
+  comparison: fibrotic (IPF and scleroderma) vs normal donor lung, within COL1A1+ cells
+  genes:
+  - CTHRC1
+  - COL1A1
+  gene_source: text
+  reported_stat: UMAP feature plots; consistent across all samples (Supplementary Fig. 5c); no test
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. The abstract states CTHRC1-expressing fibroblasts are "present uniquely in fibrotic lungs". Not a tested DE statistic.
+- id: tsukui2020-C17
+  paper: tsukui2020
+  statement: In human lung, CTHRC1+ fibroblasts also express the ECM genes TNC, POSTN and COL3A1.
+  quote: CTHRC1+ cells also expressed other ECM genes such as TNC, POSTN, and COL3A1
+  location: Fig. 5g; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: CTHRC1+ pathologic fibroblasts
+  claim_type: state_existence
+  direction: exists
+  comparison: CTHRC1+ cells vs other COL1A1+ cells
+  genes:
+  - CTHRC1
+  - TNC
+  - POSTN
+  - COL3A1
+  gene_source: text
+  reported_stat: UMAP feature plots; no statistic
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. '
+- id: tsukui2020-C18
+  paper: tsukui2020
+  statement: In human COL1A1+ mesenchymal cells, ACTA2 expression is poorly correlated with COL1A1 and is highest in smooth muscle cells and pericytes, not in CTHRC1+ pathologic fibroblasts.
+  quote: ACTA2 expression was poorly correlated with COL1A1
+  location: Fig. 5f; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Smooth muscle; Pericytes
+  cell_state: ''
+  claim_type: state_existence
+  direction: NA
+  comparison: ACTA2 vs COL1A1/CTHRC1 across COL1A1+ clusters
+  genes:
+  - ACTA2
+  - COL1A1
+  - CTHRC1
+  - MYH11
+  - MYL9
+  - RGS5
+  - MCAM
+  gene_source: text
+  reported_stat: feature plots; no statistic
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. Part of the argument that alpha-SMA is not a specific marker of pathologic fibroblasts. Direction NA because the claim is a lack of correlation; the sign of ACTA2 vs CTHRC1 has no group contrast.
+- id: tsukui2020-C19
+  paper: tsukui2020
+  statement: In human lung, pericytes (cluster 0, RGS5+ MCAM+) are more numerous in both IPF and scleroderma lungs than in normal lungs.
+  quote: We observed increased number of pericytes (cluster 0) both in IPF and scleroderma lungs
+  location: Supplementary Fig. 5b; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Pericytes
+  cell_state: cluster 0 pericytes
+  claim_type: composition
+  direction: enriched
+  comparison: IPF and scleroderma vs normal donor lung
+  genes:
+  - RGS5
+  - MCAM
+  - PDGFRB
+  gene_source: text
+  reported_stat: cell counts per cluster by disease (Supplementary Fig. 5b); no test
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. Counts of sorted cells, not proportions of lung; sorted-cell composition.
+- id: tsukui2020-C20
+  paper: tsukui2020
+  statement: In human lung, the alveolar fibroblast cluster 1 (NPNT+, CES1+) is enriched in cells from normal lungs relative to fibrotic lungs.
+  quote: Cluster 1, which was enriched with cells from normal lungs
+  location: Fig. 5e, Supplementary Fig. 5b; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 1 (alveolar fibroblasts)
+  claim_type: composition
+  direction: depleted
+  comparison: fibrotic (IPF and scleroderma) vs normal donor lung
+  genes:
+  - NPNT
+  - CES1
+  - PDGFRA
+  gene_source: text
+  reported_stat: cluster composition by disease; no test
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. Direction expressed relative to fibrotic group (depleted in fibrosis). Sorted-cell composition.
+- id: tsukui2020-C21
+  paper: tsukui2020
+  statement: In human lung, adventitial fibroblasts (cluster 4) express PI16 and DCN, and cluster 5 (FGF18, WIF1) corresponds to the mouse peribronchial fibroblasts.
+  quote: Cluster 4 expressed the markers of adventitial fibroblasts such as PI16 and DCN
+  location: Fig. 5e; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: cluster 4 (adventitial); cluster 5 (peribronchial-like)
+  claim_type: state_existence
+  direction: exists
+  comparison: cluster markers vs other COL1A1+ clusters
+  genes:
+  - PI16
+  - DCN
+  - FGF18
+  - WIF1
+  gene_source: text
+  reported_stat: feature plots; no statistic
+  unit_of_analysis: cells (clusters of pooled COL1A1+ cells; 3 normal, 3 IPF, 2 scleroderma donors)
+  method: Descriptive
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. Two subpopulations in one claim because the paper states them in consecutive sentences; split if needed.
+- id: tsukui2020-C22
+  paper: tsukui2020
+  statement: In an independent IPF Cell Atlas dataset (29 normal, 32 IPF lungs), COL1A1+ cells include a fraction, mainly from IPF lungs, that highly expresses CTHRC1, COL1A1, COL3A1, TNC and POSTN.
+  quote: which were mainly from IPF lungs, highly expressed CTHRC1 and other ECM-related genes
+  location: Supplementary Fig. 6c; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: CTHRC1+ pathologic fibroblasts
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF vs normal donor lung, within COL1A1+ cells
+  genes:
+  - CTHRC1
+  - COL1A1
+  - COL3A1
+  - TNC
+  - POSTN
+  gene_source: text; Supplementary Fig. 6c
+  reported_stat: 6,607 PDGFRB+ stromal cells (1,144 control cells from 26 subjects, 5,463 cells from 32 IPF); no test
+  unit_of_analysis: cells
+  method: Seurat re-analysis of public data (IPF Cell Atlas; GSE147066 mesenchymal subset)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; re-analysed data of Adams et al. (IPF Cell Atlas; the text gives 29 normal and 32 IPF lungs, the Methods 26 control subjects); stromal subset selected by PDGFRB, composition is within stromal cells.
+- id: tsukui2020-C23
+  paper: tsukui2020
+  statement: In Morse et al. (GSE128033; 3 normal, 3 IPF lungs), a fraction of COL1A1+ cells expresses CTHRC1 and other ECM genes but not the highest ACTA2.
+  quote: a fraction of COL1A1+ cells expressed CTHRC1 and other ECM-related genes
+  location: Supplementary Fig. 6d; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: CTHRC1+ pathologic fibroblasts
+  claim_type: state_existence
+  direction: exists
+  comparison: IPF vs normal, within COL1A1+ cells
+  genes:
+  - CTHRC1
+  - COL1A1
+  - ACTA2
+  gene_source: text; Supplementary Fig. 6d
+  reported_stat: 3 vs 3 lungs; no test
+  unit_of_analysis: cells
+  method: Seurat re-analysis of public data (GSE128033)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; re-analysed public data of Morse et al.; stated as a consistency check.
+- id: tsukui2020-C24
+  paper: tsukui2020
+  statement: In IPF lung sections, CTHRC1 RNA and protein are highest within fibroblastic foci, and alpha-SMA-positive cells are also found outside foci.
+  quote: The highest CTHRC1 RNA and protein expression was observed within fibroblastic foci
+  location: Fig. 6a,b; Results "scRNA-seq of normal and fibrotic lungs of human"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: CTHRC1+ pathologic fibroblasts
+  claim_type: spatial_colocalisation
+  direction: NA
+  comparison: fibroblastic foci vs other regions of IPF lung
+  genes:
+  - CTHRC1
+  - ACTA2
+  gene_source: text
+  reported_stat: representative images, 3 IPF (ISH/IHC), 4 IPF (sequential staining)
+  unit_of_analysis: tissue sections (representative images)
+  method: RNAscope ISH, immunohistochemistry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human; histology; scRNA samples were sorted lineage-negative (CD31/CD45/CD235a/EPCAM-) mesenchymal-enriched cells, so composition is within sorted COL1A1+ cells, not whole lung; 3 normal (rejected donor lungs), 3 IPF, 2 scleroderma explants. Histology only; testable only with spatial data resolving fibroblastic foci.
+- id: tsukui2020-C25
+  paper: tsukui2020
+  statement: In mouse lung, adventitial fibroblasts express Ly6a (Sca1) but alveolar fibroblasts do not, and peribronchial fibroblasts are Pdgfra-negative with high Cd9, so subsets can be separated by Pdgfra, Ly6a, Cd9 and Mcam.
+  quote: adventitial but not alveolar fibroblasts expressed Ly6a
+  location: Fig. 7a,b; Results "FACS purification of fibroblast subsets"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: alveolar / adventitial / peribronchial fibroblasts
+  claim_type: state_existence
+  direction: exists
+  comparison: subset surface-marker expression across Col1a1+ clusters
+  genes:
+  - Pdgfra
+  - Ly6a
+  - Cd9
+  - Mcam
+  gene_source: text
+  reported_stat: violin and UMAP plots
+  unit_of_analysis: cells (clusters of pooled Col1a1+ cells; 2 mice per group)
+  method: Seurat v2.3.4 FindAllMarkers on unsupervised clusters (CCA-aligned); no donor-level test
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin oropharyngeal aspiration, Col1a1-EGFP (Col-GFP) reporter mice, sorted GFP+ (collagen-producing) cells, 2 bleomycin (day 14) vs 2 untreated mice, female. Composition is within sorted Col1a1+ cells, not whole lung. The FACS purification and qPCR validation are technical and not coded.
+- id: tsukui2020-C26
+  paper: tsukui2020
+  statement: In mouse lung, resting alveolar, adventitial and peribronchial fibroblasts transferred into bleomycin-treated mice engraft and all upregulate Cthrc1 and Col1a1 compared with the untreated state.
+  quote: engrafted cells from all the groups upregulated Cthrc1 and Col1a1 compared to the untreated state
+  location: Fig. 7e-g, Supplementary Fig. 7b; Results "FACS purification of fibroblast subsets"
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: transferred cells in bleomycin host lung vs untreated-state donor cells
+  genes:
+  - Cthrc1
+  - Col1a1
+  gene_source: text
+  reported_stat: n=5 mice, qPCR, mean +/- SEM
+  unit_of_analysis: mice
+  method: adoptive transfer; qPCR
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; adoptive transfer of sorted Col-GFP+ subsets; qPCR and flow cytometry, no single-cell RNA readout.
+- id: tsukui2020-C27
+  paper: tsukui2020
+  statement: In mouse lung, TGF-beta induces cluster 8 markers (Col1a1, Cthrc1, Postn, Tnc) in cultured alveolar fibroblasts, whereas TNF-alpha and EGF do not.
+  quote: TGF-β stimulation induced several markers of cluster 8 cells, including Col1a1, Cthrc1, Postn, and Tnc
+  location: Supplementary Fig. 7c; Results "FACS purification of fibroblast subsets"
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: TGF-beta vs unstimulated alveolar fibroblasts in vitro
+  genes:
+  - Col1a1
+  - Cthrc1
+  - Postn
+  - Tnc
+  gene_source: text
+  reported_stat: qPCR; n not given in main text
+  unit_of_analysis: cultures
+  method: in vitro stimulation, qPCR
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; in vitro experiment, no transcriptome readout in a lung dataset.
+- id: tsukui2020-C28
+  paper: tsukui2020
+  statement: In mouse bleomycin lungs, expression of cluster 8 markers (Cthrc1, Fst, Spp1, Col1a1) in Col-GFP+ cells peaks around day 10 after bleomycin, while Pdgfra is downregulated.
+  quote: peaked around day 10 after bleomycin treatment in Col-GFP+ cells
+  location: Supplementary Fig. 8a; Results "Purified Cthrc1+ fibroblasts show pathologic phenotype"
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: trajectory
+  direction: up
+  comparison: along the bleomycin time course (peak around day 10); Pdgfra down
+  genes:
+  - Cthrc1
+  - Fst
+  - Spp1
+  - Col1a1
+  - Pdgfra
+  gene_source: text
+  reported_stat: time course of Col-GFP+ cells; no statistic in text
+  unit_of_analysis: mice
+  method: Time course (assumed qPCR on sorted GFP+ cells; legend in Supplementary Information)
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: mouse; bleomycin i.t.; time course on sorted Col-GFP+ cells. Method assumed from context since Supplementary Fig. 8a legend was not read. Pdgfra decline is folded in here.
+- id: tsukui2020-C29
+  paper: tsukui2020
+  statement: In mouse bleomycin lungs, purified Cthrc1+ cluster 8 cells show higher migration in a gap assay than alveolar or adventitial fibroblasts.
+  quote: Cluster 8 cells showed substantially higher migration capacity than alveolar or adventitial fibroblasts
+  location: Fig. 8c,d; Results "Purified Cthrc1+ fibroblasts show pathologic phenotype"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: cluster 8 vs alveolar and adventitial fibroblasts (bleomycin day 10)
+  genes:
+  - Cthrc1
+  gene_source: text
+  reported_stat: n=4 mice; ***p<0.001, two-way ANOVA with Tukey-Kramer
+  unit_of_analysis: mice
+  method: gap migration assay
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; functional assay, no RNA readout.
+- id: tsukui2020-C30
+  paper: tsukui2020
+  statement: In mouse bleomycin lungs, purified Cthrc1+ cluster 8 cells engraft better after intratracheal transfer into bleomycin hosts than alveolar or adventitial fibroblasts.
+  quote: cluster 8 cells showed markedly higher engraftment potential than either alveolar or adventitial fibroblasts
+  location: Fig. 8e,f; Results "Purified Cthrc1+ fibroblasts show pathologic phenotype"
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: cluster 8 vs alveolar and adventitial fibroblasts (transfer of day 10 cells)
+  genes:
+  - Cthrc1
+  gene_source: text
+  reported_stat: n=5-6 mice; **p<0.01, ***p<0.001, one-way ANOVA with Tukey-Kramer
+  unit_of_analysis: mice
+  method: adoptive transfer, flow cytometry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; functional assay, no RNA readout.

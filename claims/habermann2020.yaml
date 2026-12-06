@@ -1,0 +1,682 @@
+- id: habermann2020-C01
+  paper: habermann2020
+  statement: Basal cells make up a larger share of epithelial cells in PF lungs than in nonfibrotic control lungs.
+  quote: significantly increased proportions of basal cells, SCGB3A2+ secretory cells, and KRT5−/KRT17+ cells
+  location: Fig. 2C, table S4; Results, epithelial cell paragraph
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Basal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: PF vs control
+  genes: &id001 []
+  gene_source: table S4 (cell-type proportions), table S3 (annotation markers)
+  reported_stat: '*P < 0.05 Mann-Whitney U, share of all epithelial cells per lung; 20 PF vs 10 control'
+  unit_of_analysis: donors (lungs)
+  method: Mann-Whitney U on per-donor cell-type proportions (Fig. 2C legend)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Abstract: ''a remarkable shift in epithelial cell phenotypes occurs in the peripheral lung in PF''. PF pools IPF (12), cHP (3), NSIP (2), sarcoidosis (2), unclassifiable ILD (1). Controls are declined donors, 8 of 10 tobacco users.'
+- id: habermann2020-C02
+  paper: habermann2020
+  statement: SCGB3A2+ secretory cells make up a larger share of epithelial cells in PF lungs than in control lungs.
+  quote: significantly increased proportions of basal cells, SCGB3A2+ secretory cells, and KRT5−/KRT17+ cells
+  location: Fig. 2C, table S4; Results, epithelial cell paragraph
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: SCGB3A2+ secretory
+  claim_type: composition
+  direction: up
+  comparison: PF vs control
+  genes: [SCGB3A2]
+  gene_source: table S3 / fig. S6, S7 (markers); table S4
+  reported_stat: '*P < 0.05 Mann-Whitney U, share of epithelial cells; 20 PF vs 10 control'
+  unit_of_analysis: donors (lungs)
+  method: Mann-Whitney U on per-donor cell-type proportions (Fig. 2C legend)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Defined by SCGB3A2 with or without SCGB1A1; the other secretory subtypes express SCGB1A1 plus MUC5AC and/or MUC5B. Two of four secretory subtypes are SCGB3A2-defined, so a dataset needs SCGB3A2 to resolve them.
+- id: habermann2020-C03
+  paper: habermann2020
+  statement: KRT5-/KRT17+ epithelial cells make up a larger share of epithelial cells in PF lungs than in control lungs and are found nearly exclusively in PF.
+  quote: found nearly exclusively in PF lungs
+  location: Fig. 2C, fig. S6, table S4; Results, KRT5-/KRT17+ paragraph
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: composition
+  direction: up
+  comparison: PF vs control
+  genes: [KRT17, KRT5, COL1A1]
+  gene_source: table S7 (markers of KRT5-/KRT17+ cells), Fig. 4H
+  reported_stat: '*P < 0.05 Mann-Whitney U, share of epithelial cells; 20 PF vs 10 control'
+  unit_of_analysis: donors (lungs)
+  method: Mann-Whitney U on per-donor cell-type proportions (Fig. 2C legend)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Cell_type mapped to Transitional epithelial by the field rule (aberrant basaloid-type cells). Authors' name is KRT5-/KRT17+. Cells are present at low frequency in NSIP lungs (fig. S10). Too few control cells for DE testing, so near-absence in controls is part of the claim.
+- id: habermann2020-C04
+  paper: habermann2020
+  statement: AT1 cells make up a smaller share of epithelial cells in PF lungs than in control lungs.
+  quote: significantly decreased proportions of AT1 cells and transitional AT2 cells
+  location: Fig. 2C, table S4; Fig. 2K (SFTPC/AGER RNA-ISH)
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT1
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: PF vs control
+  genes: [AGER]
+  gene_source: table S3 (markers)
+  reported_stat: '*P < 0.05 Mann-Whitney U; RNA-ISH AGER+ cells per mm2 lower in PF (4 control vs 5 PF lungs)'
+  unit_of_analysis: donors (lungs)
+  method: Mann-Whitney U on per-donor cell-type proportions (Fig. 2C legend)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors say ISH AT1 (AGER) and AT2 (SFTPC) counts are lower in PF and consistent with the scRNA-seq proportions.
+- id: habermann2020-C05
+  paper: habermann2020
+  statement: Transitional AT2 cells make up a smaller share of epithelial cells in PF lungs than in control lungs.
+  quote: significantly decreased proportions of AT1 cells and transitional AT2 cells
+  location: Fig. 2C, table S4
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Transitional AT2
+  claim_type: composition
+  direction: down
+  comparison: PF vs control
+  genes: [SFTPC, AGER, CAV1]
+  gene_source: table S3 / Fig. 2A
+  reported_stat: '*P < 0.05 Mann-Whitney U, share of epithelial cells; 20 PF vs 10 control'
+  unit_of_analysis: donors (lungs)
+  method: Mann-Whitney U on per-donor cell-type proportions (Fig. 2C legend)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Transitional AT2 is an AT2/AT1 intermediate present in both control and PF; not the same as the KRT5-/KRT17+ population.
+- id: habermann2020-C06
+  paper: habermann2020
+  statement: Overall fibroblast share of cells is higher in PF lungs than in control lungs.
+  quote: the overall proportion of fibroblasts was higher in PF lungs compared to controls
+  location: table S4; Results, mesenchymal paragraph
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: PF vs control
+  genes: *id001
+  gene_source: table S3 (fibroblast markers)
+  reported_stat: not given in text (table S4)
+  unit_of_analysis: donors (lungs) per table S4 (test not described)
+  method: not stated in text
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Denominator (all cells or mesenchymal cells) is not stated in the text; sorted CD45- and CD45+ cells were mixed 2:1 at one site, so absolute shares depend on sorting.
+- id: habermann2020-C07
+  paper: habermann2020
+  statement: ACTA2+ myofibroblasts are enriched in PF lungs compared with control lungs.
+  quote: specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group
+  location: Fig. 6A, fig. S18, table S4; Results, mesenchymal paragraph
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Myofibroblasts
+  cell_state: ACTA2+ myofibroblasts
+  claim_type: composition
+  direction: enriched
+  comparison: PF vs control
+  genes: [ACTA2]
+  gene_source: Fig. 6B,C; table S3, S5
+  reported_stat: see table S4 and fig. S18
+  unit_of_analysis: donors (lungs) per table S4 (test not described)
+  method: not stated in text
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors call these myofibroblasts (ACTA2+).
+- id: habermann2020-C08
+  paper: habermann2020
+  statement: PLIN2+ lipofibroblast-like fibroblasts are enriched in PF lungs compared with control lungs.
+  quote: specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group
+  location: Fig. 6A, fig. S18, table S4; Results, mesenchymal paragraph
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: PLIN2+ fibroblasts
+  claim_type: composition
+  direction: enriched
+  comparison: PF vs control
+  genes: [PLIN2]
+  gene_source: Fig. 6B,C; table S3, S5
+  reported_stat: see table S4 and fig. S18
+  unit_of_analysis: donors (lungs) per table S4 (test not described)
+  method: not stated in text
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Table S4 / fig. S18 not read; PLIN2+ cells had too few control cells for PF vs control DE (Methods, interactome).
+- id: habermann2020-C09
+  paper: habermann2020
+  statement: A previously undescribed HAS1-high fibroblast population is enriched in PF lungs and composed entirely of cells from IPF lungs.
+  quote: HAS1hi population was composed entirely of cells from IPF lungs
+  location: Fig. 6A-C, fig. S18, table S4; Results, mesenchymal paragraph
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: HAS1hi fibroblasts
+  claim_type: composition
+  direction: enriched
+  comparison: IPF vs control
+  genes: [HAS1]
+  gene_source: Fig. 6B,C; table S5
+  reported_stat: all HAS1hi cells from IPF lungs; per-donor numbers in table S4
+  unit_of_analysis: donors (lungs) per table S4 (test not described)
+  method: not stated in text
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Introduction: ''markedly enriched in lungs from patients with IPF''. Transfer-anchor mapping failed to find HAS1hi cells in Reyfman 2019 and Morse 2019 data (Methods), so replication may fail for annotation reasons.'
+- id: habermann2020-C10
+  paper: habermann2020
+  statement: HAS1-high fibroblasts are defined by a distinct expression signature, with HAS1 and stress, IL4/IL13 and EMT-associated (TWIST, SNAI1) programmes up relative to other mesenchymal cells.
+  quote: enrichment for pathways associated with cellular stress, interleukin-4 (IL4)/IL13 signaling
+  location: Fig. 6C, fig. S19, table S5; Results, mesenchymal paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts
+  cell_state: HAS1hi fibroblasts
+  claim_type: de_pathway
+  direction: up
+  comparison: HAS1hi fibroblasts vs other mesenchymal cells
+  genes: [HAS1, TWIST1, SNAI1]
+  gene_source: table S5 (HAS1hi markers, FDR<0.05, logFC>0.4); fig. S19 pathway members
+  reported_stat: WebGestalt PANTHER enrichment of genes with FDR<0.05, logFC>0.4 and >0.1 increase in fraction of cells
+  unit_of_analysis: cells
+  method: negative binomial DE, then over-representation analysis
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Member genes of the enriched pathways must be taken from table S5 / fig. S19; the pathway names alone are not enough.
+- id: habermann2020-C11
+  paper: habermann2020
+  statement: KRT5-/KRT17+ epithelial cells form a distinct population that expresses COL1A1, FN1 and other collagen and ECM genes while keeping epithelial identity.
+  quote: a previously undescribed KRT5−/KRT17+ epithelial cell population expressing collagen and other ECM components
+  location: Fig. 1F, Fig. 4A,H; Results, ECM and KRT5-/KRT17+ paragraphs
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: state_existence
+  direction: exists
+  comparison: KRT5-/KRT17+ cells vs other epithelial cells
+  genes: [KRT17, COL1A1, FN1, CDH2, EPCAM, NKX2-1]
+  gene_source: table S7 (240 genes up vs other epithelial cells, logFC>0.5, FDR<0.1); Fig. 4H
+  reported_stat: 240 genes up-regulated vs other epithelial cells (logFC>0.5, FDR<0.1)
+  unit_of_analysis: cells
+  method: negative binomial DE (Seurat FindMarkers)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Abstract: ''KRT5−/KRT17+ pathologic, ECM-producing epithelial cell population''. Validated by RNA-ISH (KRT17/COL1A1 overlap). Same cells as aberrant basaloid cells of Adams 2020 by marker overlap, per the field rule.'
+- id: habermann2020-C12
+  paper: habermann2020
+  statement: KRT5-/KRT17+ cells express distal epithelial genes (SOX9, NAPSA, ITGB6), and are the main source of MMP7, integrin avb6 (ITGB6) and CDKN2A.
+  quote: highly expressed CDKN2A (encoding for p16), suggesting cell cycle arrest and/or a senescent phenotype
+  location: Fig. 1E, Fig. 4H, table S7; Results, KRT5-/KRT17+ paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: state_existence
+  direction: exists
+  comparison: KRT5-/KRT17+ cells vs other epithelial cells
+  genes: [SOX9, NAPSA, ITGB6, MMP7, CDKN2A]
+  gene_source: table S7; Fig. 4H
+  reported_stat: top discriminating genes of 240 up (logFC>0.5, FDR<0.1)
+  unit_of_analysis: cells
+  method: negative binomial DE (Seurat FindMarkers)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Senescence is inferred from CDKN2A expression only.
+- id: habermann2020-C13
+  paper: habermann2020
+  statement: KRT5-/KRT17+ cells express the basal transcription factor TP63 but lack KRT5 and the canonical fibroblast markers ACTA2, PDGFRA and S100A4.
+  quote: lacked ACTA2, PDGFRA, S100A4, or other canonical fibroblast markers
+  location: Fig. 4A,H-J; Results, KRT5-/KRT17+ paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: state_existence
+  direction: exists
+  comparison: KRT5-/KRT17+ cells vs basal and mesenchymal cells
+  genes: [TP63, KRT5, ACTA2, PDGFRA, S100A4]
+  gene_source: Fig. 4H-J; table S7
+  reported_stat: RNA-ISH and scRNA-seq expression
+  unit_of_analysis: cells
+  method: expression pattern, RNA-ISH
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Includes negative markers (absent KRT5, ACTA2, PDGFRA); a test should check absence as well as presence.
+- id: habermann2020-C14
+  paper: habermann2020
+  statement: Compared with basal cells, KRT5-/KRT17+ cells up-regulate cell adhesion and motility, p53 and integrin signalling, and MAPK/GSK3B/PKC-alpha target programmes.
+  quote: increased expression of cell adhesion and motility programs, increased p53 and integrin signaling pathways
+  location: Fig. 4K; Results, KRT5-/KRT17+ paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: de_pathway
+  direction: up
+  comparison: KRT5-/KRT17+ cells vs basal cells
+  genes: *id001
+  gene_source: Fig. 4K; 227 up genes (logFC>0.5, FDR<0.1) listed in supplementary tables
+  reported_stat: 227 genes up vs basal cells; WebGestalt GO BP, PANTHER pathways, kinase targets
+  unit_of_analysis: cells
+  method: DE then over-representation analysis (WebGestalt 2019)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Needs the member genes of the enriched sets; the 227-gene list was not located in the text.
+- id: habermann2020-C15
+  paper: habermann2020
+  statement: MUC5B is expressed mainly by a distinct SCGB1A1+ secretory population, not only by SPDEF-high MUC5AC+ goblet-like cells.
+  quote: the expression of the airway mucin MUC5B is not restricted to a SPDEFhi, “Goblet”-like cell
+  location: Fig. 2A, fig. S7; Discussion
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: SCGB1A1+ MUC5B+ secretory
+  claim_type: state_existence
+  direction: exists
+  comparison: secretory subtypes
+  genes: [MUC5B, MUC5AC, SCGB1A1, SPDEF]
+  gene_source: Fig. 2A; fig. S7
+  reported_stat: four secretory subtypes in 37,325 epithelial cells
+  unit_of_analysis: cells
+  method: clustering and marker expression
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Stated in the Discussion as a result of the data; also matches a cited independent report on normal lung.
+- id: habermann2020-C16
+  paper: habermann2020
+  statement: SCGB3A2+ secretory cells (SCGB3A2 without SCGB1A1) express a subset of alveolar programmes including NKX2-1, HOPX, CAV1, surfactant genes and MHC class II.
+  quote: SCGB3A2+ cells expressed a subset of alveolar programs including NKX2-1, HOPX, CAV1
+  location: fig. S7; Results, secretory paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: SCGB3A2+ secretory
+  claim_type: state_existence
+  direction: exists
+  comparison: SCGB3A2+ vs SCGB3A2+/SCGB1A1+ secretory cells
+  genes: [NKX2-1, HOPX, CAV1, SCGB3A2]
+  gene_source: fig. S7
+  reported_stat: not reported in text
+  unit_of_analysis: cells
+  method: DE between secretory subtypes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: HOPX was later called non-specific in diseased lung by the authors (Discussion).
+- id: habermann2020-C17
+  paper: habermann2020
+  statement: A transitional AT2 state, with lower AT2 programme expression and a subset of AT1 markers (CAV1, AGER), exists in both control and PF lungs.
+  quote: a population of cells that express some features of both AT2 and AT1 cells
+  location: Fig. 2A,B, Fig. 3C; Results and Discussion
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: Transitional AT2
+  claim_type: state_existence
+  direction: exists
+  comparison: transitional AT2 vs AT2 and AT1 cells
+  genes: [SFTPC, AGER, CAV1]
+  gene_source: Fig. 2A; table S3
+  reported_stat: confirmed by SFTPC+/AGER+ RNA-ISH cells in control and PF
+  unit_of_analysis: cells
+  method: clustering, RNA-ISH
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors cite a similar indeterminate population in earlier work and homology to mouse transitional states.
+- id: habermann2020-C18
+  paper: habermann2020
+  statement: Transitional AT2 cells lie on an AT2-to-AT1 pseudo-time trajectory, with AT1 markers rising along it.
+  quote: represents a state during the differentiation trajectory from AT2 to AT1
+  location: Fig. 3A,B, fig. S9; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial; AT1
+  cell_state: Transitional AT2
+  claim_type: trajectory
+  direction: NA
+  comparison: along the authors' AT2 to AT1 Slingshot trajectory
+  genes: [SFTPC, AGER, CAV1]
+  gene_source: Fig. 3B
+  reported_stat: three trajectory methods concordant (fig. S9); 14,462 cells
+  unit_of_analysis: cells
+  method: Slingshot on UMAP and PCA; linear PC ordering
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: 'Inference from pseudo-time only; authors state that experimental validation is required. Direction NA: the claim is an ordering, not a group difference.'
+- id: habermann2020-C19
+  paper: habermann2020
+  statement: SCGB3A2+ secretory cells up-regulate AT1 and AT2 programmes along a trajectory through transitional AT2 cells towards AT1 cells.
+  quote: SCGB3A2+ cells up-regulating AT1 and AT2 programs
+  location: Fig. 3A,B; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Secretory; Transitional epithelial; AT1
+  cell_state: SCGB3A2+ secretory
+  claim_type: trajectory
+  direction: NA
+  comparison: along the authors' SCGB3A2+ to AT1 Slingshot trajectory
+  genes: [SCGB3A2, SFTPC, AGER]
+  gene_source: Fig. 3B
+  reported_stat: not reported (smoothed expression, 99% CI)
+  unit_of_analysis: cells
+  method: Slingshot pseudo-time
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Authors only hypothesise that SCGB3A2+ cells can generate AT1 cells.
+- id: habermann2020-C20
+  paper: habermann2020
+  statement: In PF lungs KRT5-/KRT17+ cells lie at the end of a pseudo-time trajectory from transitional AT2 cells, which arise from either AT2 or SCGB3A2+ cells.
+  quote: KRT5−/KRT17+ cells may be derived from transitional AT2 cells
+  location: Fig. 5A,B, figs. S12-S14; Results
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; AT2; Secretory
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: trajectory
+  direction: NA
+  comparison: along the authors' AT2 or SCGB3A2+ to KRT5-/KRT17+ trajectory in PF lungs
+  genes: [KRT17, COL1A1, SOX9]
+  gene_source: Fig. 5D,E; table S8 (trajectory-associated genes)
+  reported_stat: 6,406 and 4,611 PF cells; GAM FDR<0.01 for 400 top genes
+  unit_of_analysis: cells
+  method: Slingshot; GAM regression on pseudo-time; TooManyCells as orthogonal check
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Origin of KRT5-/KRT17+ cells is explicitly left open by the authors.
+- id: habermann2020-C21
+  paper: habermann2020
+  statement: NR1D1 is expressed in control AT2 and transitional AT2 cells but nearly undetectable in the corresponding PF cells.
+  quote: significant up-regulation of NR1D1 in AT2 and transitional AT2 cells from control lungs
+  location: Fig. 5F, table S5; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial
+  cell_state: Transitional AT2
+  claim_type: de_gene
+  direction: down
+  comparison: PF vs control
+  genes: [NR1D1]
+  gene_source: table S5
+  reported_stat: adjusted P<0.01 (negative binomial, cell level)
+  unit_of_analysis: cells
+  method: negative binomial test per cell type (Seurat FindMarkers)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Direction is down in PF relative to control (up in control). Cell-level test.
+- id: habermann2020-C22
+  paper: habermann2020
+  statement: SOX4 and SOX9 are associated with the transitional AT2 to KRT5-/KRT17+ trajectory, with SOX4 high in SCGB3A2+ and transitional AT2 cells and SOX9 high in KRT5-/KRT17+ cells.
+  quote: SOX4 expression in transitional AT2 cells, high expression of SOX4 in SCGB3A2+ cells
+  location: Fig. 5F; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; Secretory
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: trajectory
+  direction: associated_pos
+  comparison: along the authors' trajectory to KRT5-/KRT17+ cells (increasing pseudo-time)
+  genes: [SOX4, SOX9, NR1D1]
+  gene_source: Fig. 5D-F; table S8, S9 (TFBS enrichment)
+  reported_stat: TFBS enrichment (HOMER) for SOX family and NR1D1 in promoters of trajectory genes
+  unit_of_analysis: cells
+  method: GAM on pseudo-time; HOMER motif enrichment
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Regulatory role is inferred from motifs and expression, not tested.
+- id: habermann2020-C23
+  paper: habermann2020
+  statement: Donor-level mean expression of SOX4 and SOX9 correlates with CDKN1A in transitional AT2 and KRT5-/KRT17+ cells.
+  quote: associations between SOX4 and SOX9 and a number of genes with known function in PF
+  location: Fig. 5G, fig. S17; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: other
+  direction: associated_pos
+  comparison: across individuals, SOX4/SOX9 vs target genes (e.g. CDKN1A)
+  genes: [SOX4, SOX9, CDKN1A]
+  gene_source: fig. S17
+  reported_stat: linear regression P<0.05 (nominal) across individuals with both genes detected
+  unit_of_analysis: donors (mean per cell type)
+  method: linear regression on per-donor means (zeros removed)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Gene-gene correlation within one cell state; no re-test template. Sign of correlation is not stated in the text (read from Fig. 5G).
+- id: habermann2020-C24
+  paper: habermann2020
+  statement: Hundreds of genes are differentially expressed between PF and control lungs in each cell type with more than 50 cells in both groups.
+  quote: we identified hundreds of differentially expressed genes in each cell type
+  location: Fig. 1D, tables S5, S6; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: PF vs control
+  genes: *id001
+  gene_source: table S5 (PF vs control per cell type; IPF vs non-IPF), table S6 (latent-variable check)
+  reported_stat: negative binomial, logFC>0.25, adjusted P<0.01; cell types with >=50 cells in PF and control
+  unit_of_analysis: cells
+  method: negative binomial test per cell type (Seurat FindMarkers); processing site and flow cell as latent variables gave no marked change
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Count of DEGs is cell-level and inflated by pseudoreplication; the donor-level test will find fewer.
+- id: habermann2020-C25
+  paper: habermann2020
+  statement: MMP7, the best validated IPF biomarker, is increased in PF in many cell types, whereas CDKN2A change is restricted to fewer cell types.
+  quote: MMP7, one of the most highly validated biomarkers for IPF
+  location: Fig. 1E, table S5; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: PF vs control
+  genes: [MMP7, CDKN2A]
+  gene_source: table S5
+  reported_stat: adjusted P<0.01 in at least one cell type for all selected genes except SMAD3
+  unit_of_analysis: cells
+  method: negative binomial test per cell type
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Direction up for MMP7 assumed from the biomarker context; text does not give the sign per cell type. CDKN2A restriction is in the same sentence.
+- id: habermann2020-C26
+  paper: habermann2020
+  statement: ECM genes previously reported as increased in IPF lungs are largely expressed in fibroblast subpopulations and are differentially expressed in PF in at least one cell type.
+  quote: these ECM genes were largely expressed in fibroblast subpopulations
+  location: Fig. 1F, fig. S5; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Myofibroblasts
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: PF vs control
+  genes: []
+  gene_source: Fig. 1F gene list (collagens, basement membrane components); table S5
+  reported_stat: all except COL6A1, COL6A2, LAMA3, LAMA5, LAMB2 DE in at least one cell type
+  unit_of_analysis: cells
+  method: negative binomial test per cell type
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Gene list is in the Fig. 1F heatmap, not in the text; the sign (up) follows 'previously shown to be increased in PF lungs'.
+- id: habermann2020-C27
+  paper: habermann2020
+  statement: Matrix-driven integrin signalling is the central route by which fibroblast lineages signal to epithelial cells in PF lungs, and the ligand-receptor networks are enriched for PF-vs-control DE genes.
+  quote: matrix-driven signaling through integrin receptors as the central mechanisms through which fibroblast lineages interact
+  location: Fig. 6M,N, fig. S20, table S10; Results
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Fibroblasts; Myofibroblasts; Epithelial (other)
+  cell_state: ''
+  claim_type: communication
+  direction: enriched
+  comparison: fibroblast ligands to epithelial receptors in PF lungs
+  genes: *id001
+  gene_source: table S10 (iTALK ligand-receptor pairs)
+  reported_stat: permutation P<0.05 for most fibroblast-epithelial pairs (1000 random LR samples)
+  unit_of_analysis: cells (cell-type mean expression)
+  method: iTALK ligand-receptor pairs, top 20% expression; permutation enrichment for DE genes
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: HAS1hi cells excluded from the interactome on spatial grounds. Epithelial-to-fibroblast signalling involves growth factors, cytokines, chemokines, integrins and Wnt co-receptors.
+- id: habermann2020-C28
+  paper: habermann2020
+  statement: The KRT5-/KRT17+, SCGB3A2+, transitional AT2 and PLIN2+ cell types can be recovered in published IPF scRNA-seq data (Reyfman 2019, Morse 2019).
+  quote: We recapitulated the cell types identified by these two studies
+  location: figs. S21, S22, table S11; Results, last paragraph
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial; Secretory; Fibroblasts
+  cell_state: KRT5-/KRT17+; SCGB3A2+; transitional AT2; PLIN2+
+  claim_type: state_existence
+  direction: exists
+  comparison: transfer-anchor annotation of GSE122960 and GSE128033
+  genes: [KRT17, SCGB3A2, PLIN2]
+  gene_source: figs. S21, S22 (top 20 markers per cell type)
+  reported_stat: not reported in text
+  unit_of_analysis: cells
+  method: Seurat TransferAnchors label transfer
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Re-analysis of public data (Reyfman 2019 GSE122960, Morse 2019 GSE128033). HAS1hi cells could not be detected in either by transfer anchors.
+- id: habermann2020-C29
+  paper: habermann2020
+  statement: MUC5B+ cells are increased and SFTPC+/AGER+ alveolar epithelial cells decreased in PF lungs by RNA-ISH, with the secretory mix shifting towards MUC5B+ cells and away from SCGB1A1+/SCGB3A2+ cells.
+  quote: significant increase in MUC5B+ cells
+  location: Fig. 2G-M; Results
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Secretory
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: PF vs control
+  genes: [MUC5B, SCGB1A1, SCGB3A2]
+  gene_source: Fig. 2G-K
+  reported_stat: Mann-Whitney U on positive cells per mm2, 4 control vs 5 PF lungs; two-way ANOVA for co-expression
+  unit_of_analysis: lungs (fields pooled)
+  method: Mann-Whitney U; two-way ANOVA
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Imaging readout of marker-positive cell density in matched FFPE tissue; the scRNA-seq correlate (secretory shares) is covered by the composition claims. Basal and SCGB3A2+ shares in ISH were variable.
+- id: habermann2020-C30
+  paper: habermann2020
+  statement: HAS1+ fibroblasts localise to the subpleural region and are found deeper from the pleural surface in PF than in control lungs, whereas myofibroblasts sit in subepithelial regions around airways and PLIN2+ fibroblasts lie diffusely in the interstitium.
+  quote: HAS1+ cells were found near exclusively in subpleural regions
+  location: Fig. 6D-K; Results
+  centrality: main
+  modality: imaging
+  region: lung
+  cell_type: Fibroblasts; Myofibroblasts
+  cell_state: HAS1hi; ACTA2+ myofibroblasts; PLIN2+
+  claim_type: spatial_colocalisation
+  direction: NA
+  comparison: PF (n=6) vs control (n=2) for HAS1+ depth
+  genes: [HAS1, PLIN2, ACTA2, COL1A1]
+  gene_source: Fig. 6G-K
+  reported_stat: maximal depth of HAS1+ cells, control n=2 vs PF n=6 (test not given)
+  unit_of_analysis: lungs
+  method: RNA-ISH and immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Needs spatial data with pleural distance annotation; no re-testable RNA readout in dissociated data. Very small n.
+- id: habermann2020-C31
+  paper: habermann2020
+  statement: KRT17+/COL1A1+ cells are present in a lung biopsy from an asymptomatic individual with a family history of IPF and mild reticular CT changes, suggesting they appear early in disease.
+  quote: this unique cell type is present during early disease pathogenesis
+  location: Fig. 4F, fig. S11; Results
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: KRT5-/KRT17+ epithelial cells
+  claim_type: other
+  direction: exists
+  comparison: early (asymptomatic familial IPF biopsy) vs explanted PF
+  genes: [KRT17, COL1A1]
+  gene_source: Fig. 4F
+  reported_stat: single transbronchial biopsy (one of n=3 familial-risk individuals)
+  unit_of_analysis: individual biopsies
+  method: RNA-ISH
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Single early-stage observation; no early-disease scRNA-seq in this dataset.

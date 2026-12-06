@@ -1,0 +1,579 @@
+- id: natri2024-C01
+  paper: natri2024
+  statement: Of 6,995 genes tested, 95% have a cis-eQTL (are eGenes) in at least one of 38 lung cell types, so most expressed genes are under detectable genetic control in some cell type.
+  quote: 6,637 (95%) were eGenes in at least one cell type
+  location: Results 'Most eQTLs are shared between cell types'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: eQTL discovery across 38 cell types
+  genes: []
+  gene_source: authors' eQTL result tables (Supplementary Tables 3-5; Methods)
+  reported_stat: 6,637 of 6,995 genes; 114 donors, 437,618 cells in 38 cell types
+  unit_of_analysis: donors
+  method: Pseudobulk cis-eQTL per cell type (LIMIX linear mixed model), joint analysis with mashr (LFSR)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'Genotype-based eQTL claim; needs matched genotypes, not testable with expression data alone. Abstract: 66 pulmonary fibrosis and 48 unaffected donors.'
+- id: natri2024-C02
+  paper: natri2024
+  statement: The number of eGenes per cell type is greater for more abundant cell types and correlates positively with the number of donors used for mapping.
+  quote: The number of eGenes found per cell type was greater for more abundant cell types
+  location: Fig. 2a,b; Results 'Most eQTLs are shared between cell types'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: associated_pos
+  comparison: number of eGenes vs number of donors with at least 5 cells
+  genes: []
+  gene_source: ''
+  reported_stat: R = 0.66, P = 6.6e-6 (38 cell types)
+  unit_of_analysis: cell types
+  method: Pearson correlation
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Statement about statistical power of eQTL mapping, not a biological finding about disease.
+- id: natri2024-C03
+  paper: natri2024
+  statement: The relationships between regulatory (eQTL effect) patterns across lung cell types largely mirror the transcriptional similarity of the cell types.
+  quote: largely reflected the differences in expression patterns across cell types
+  location: Fig. 2c,d; Results 'Most eQTLs are shared between cell types'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: PCA of pseudobulk expression vs PCA of mashr effect sizes
+  genes: []
+  gene_source: ''
+  reported_stat: PCA over 6,995 genes and 50,389 top eQTLs
+  unit_of_analysis: cell types
+  method: PCA comparison (descriptive)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Descriptive; no test statistic.
+- id: natri2024-C04
+  paper: natri2024
+  statement: 'Top eQTLs are largely shared between lung cell types: median pairwise sharing is 93.5% (range 55-99.3%), highest among epithelial and endothelial lineages.'
+  quote: the median pairwise sharing of top eQTLs was 93.5%
+  location: Fig. 3; Results 'Most eQTLs are shared between cell types'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: pairwise cell type comparison
+  genes: []
+  gene_source: ''
+  reported_stat: median 93.5% (min 55%, max 99.3%); 50,389 top eQTLs; epithelial/endothelial interlineage median 97.9%
+  unit_of_analysis: eQTLs
+  method: Sharing = significant in both (LFSR<=0.1) and mashr effect within a factor of 0.5
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Genetic-architecture claim.
+- id: natri2024-C05
+  paper: natri2024
+  statement: Of the top eQTLs, 34,030 are global, 14,027 multi-cell-type and only 2,332 are unique to a single cell type; unique eQTLs have larger effects and lie further from the TSS.
+  quote: unique to a specific cell type (n = 2,332)
+  location: Results 'Most eQTLs are shared between cell types'; Supplementary Fig. 10
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: global vs multi-cell-type vs unique eQTL classes
+  genes: []
+  gene_source: ''
+  reported_stat: 34,030 global; 14,027 multi-cell-type; 2,332 unique
+  unit_of_analysis: eQTLs
+  method: mashr classification (significant in >=36 of 38 cell types = global)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Authors caution the larger effect of unique eQTLs may reflect limited power.
+- id: natri2024-C06
+  paper: natri2024
+  statement: 'Multi-cell-type eQTLs fall into lineage-specific classes: eQTLs active mainly in epithelial cell types (cluster 3, enriched for regulation of JUN kinase), in myeloid and immune cells (clusters 1, 4, 7; cholesterol and lipid processes), and with opposite effects between epithelial and immune lineages (cluster 2).'
+  quote: The eQTLs in cluster 3 were primarily active in the epithelial cell types
+  location: Fig. 4; Results 'Most eQTLs are shared between cell types'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Epithelial (other); Macrophages; Immune (other)
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: clusters of sign-adjusted eQTL effects across cell types
+  genes: []
+  gene_source: Supplementary Table 5 (3,725 pruned multi-cell-type eQTLs)
+  reported_stat: 7 clusters; GO enrichment P<0.01 (TopGO Fisher)
+  unit_of_analysis: eQTLs
+  method: Unsupervised clustering; TopGO Fisher's exact on eGenes
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: GO enrichment of eGenes of genetic effects, not an expression difference between groups. cell_type given as the lineages named.
+- id: natri2024-C07
+  paper: natri2024
+  statement: Disease-state interaction eQTLs (int-eQTLs, 83,596 detected across 33 cell types) show substantially less lineage and cell-type sharing than ordinary eQTLs, that is, they are highly cell-type-specific.
+  quote: substantially less lineage and cell type sharing of int-eQTLs
+  location: Fig. 5a; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: ILD vs unaffected interaction eQTLs vs non-interaction eQTLs
+  genes: []
+  gene_source: ''
+  reported_stat: 83,596 int-eQTLs; 75,482 top int-eQTLs; permuted disease labels gave 829 (about 1% false positives)
+  unit_of_analysis: donors (pseudobulk per cell type)
+  method: LIMIX interaction QTL with binary disease status, then mashr
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Genotype x disease interaction; cannot be tested without genotypes.
+- id: natri2024-C08
+  paper: natri2024
+  statement: Top int-eQTLs lie further from the TSS and have larger effect sizes and higher minor allele frequencies than non-interaction eQTLs.
+  quote: Compared to the top non-int-eQTLs, int-eQTLs were further from the TSS
+  location: Fig. 5b; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: int-eQTLs vs top sc-eQTLs
+  genes: []
+  gene_source: ''
+  reported_stat: mean |beta| 0.66 vs 0.10; mean MAF 0.37 vs 0.29; both P = 2.2e-16 (t-test)
+  unit_of_analysis: eQTLs
+  method: Two-sided t-test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Large-n eQTL-level tests; the authors discuss that power may drive the effect size difference.
+- id: natri2024-C09
+  paper: natri2024
+  statement: A large share of int-eGenes (43%) are differentially expressed between ILD and unaffected samples in the same cell type, and about half of those (50.8%) are higher in ILD.
+  quote: 43% of int-eGenes were differentially expressed
+  location: Fig. 5c; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: ILD vs unaffected, per cell type
+  genes: []
+  gene_source: Fig. 5c source data; per-cell-type DE lists not named in text (check Supplementary Tables 1-9 and authors' code)
+  reported_stat: 43% of int-eGenes with adjusted P<0.1; 50.8% of these higher in ILD
+  unit_of_analysis: cells
+  method: Wilcoxon rank-sum (presto wilcoxauc) on cells, adjusted P<0.1
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Cell-level Wilcoxon, so donor-level re-test will be more conservative. Direction NA because the claim is about the overlap and a near-even up/down split; test as roughly half of DE genes up in ILD. Cell types: 33 across all lineages.'
+- id: natri2024-C10
+  paper: natri2024
+  statement: About 21% of int-eGenes are widely expressed in both ILD and unaffected cells and show no notable expression difference (log fold change < 0.2), so their eQTL effect differs without a change in mean expression.
+  quote: did not exhibit notable differences in expression levels (log fold change < 0.2)
+  location: Fig. 5c,d; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: ILD vs unaffected, per cell type
+  genes: []
+  gene_source: Fig. 5c
+  reported_stat: 21% of int-eGenes; expressed in >30% of cells in both groups; logFC<0.2
+  unit_of_analysis: cells
+  method: Wilcoxon / log fold change threshold
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim for a gene subset defined by the eQTL analysis, whose list is not in the text.
+- id: natri2024-C11
+  paper: natri2024
+  statement: The int-eQTL for DSP (lead SNP rs2003916) shows differential effect between ILD and unaffected donors in four epithelial cell types, although the SNP is not associated with IPF risk in the GWAS meta-analysis.
+  quote: differential effects between individuals with ILD and unaffected donors
+  location: Fig. 5d; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; AT1; Transitional epithelial; Epithelial (other)
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: ILD vs unaffected genotype interaction
+  genes:
+  - DSP
+  gene_source: ''
+  reported_stat: GWAS P = 0.15 for rs2003916
+  unit_of_analysis: donors
+  method: Interaction eQTL
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Which four epithelial cell types are in Fig. 5d; cell_type is the epithelial set, not verified from the figure. Genotype needed.
+- id: natri2024-C12
+  paper: natri2024
+  statement: Int-eQTL SNPs of genes expressed equally in ILD and unaffected cells are enriched for 42 transcription factor motifs, including WT1, SOX, HOX, PAX family members, ERG and NF1.
+  quote: We identified 42 significantly enriched transcription factor motifs (q < 0.05)
+  location: Fig. 5e; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: int-eSNPs of equally expressed eGenes vs matched non-int-eQTLs
+  genes:
+  - WT1
+  - SOX10
+  - ERG
+  - NF1
+  - PAX7
+  - HOXA11
+  - HOXD12
+  - NKX6-1
+  - SCRT1
+  gene_source: Supplementary Table 6
+  reported_stat: 42 motifs, q<0.05
+  unit_of_analysis: eQTLs
+  method: HOMER findMotifsGenome
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Sequence-motif claim; genotype and genome needed.
+- id: natri2024-C13
+  paper: natri2024
+  statement: Of 37 transcription factor genes disrupted by int-eQTLs and tested for expression, 30 are differentially expressed between ILD and unaffected samples in at least one cell type, and 43% of these are higher in ILD.
+  quote: 30 were differentially expressed between ILD and unaffected samples
+  location: Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: ILD vs unaffected, per cell type
+  genes: []
+  gene_source: Supplementary Table 6 (TF list); per-cell-type DE not given in text
+  reported_stat: 30 of 37 TF genes, adjusted P<0.1; 43.0% higher in ILD across cell types with significant DE
+  unit_of_analysis: cells
+  method: Wilcoxon rank-sum (presto)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Gene list is the 37 TFs from Supplementary Table 6 (not read). Mixed up/down, direction NA.
+- id: natri2024-C14
+  paper: natri2024
+  statement: Seven transcription factors implicated by int-eQTL motif enrichment (WT1, SOX10, PAX7, HOXA11, HOXD12, NKX6-1, SCRT1) are not differentially expressed between ILD and unaffected samples.
+  quote: The seven that were equally expressed between cases and controls
+  location: Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: ILD vs unaffected, per cell type
+  genes:
+  - WT1
+  - SOX10
+  - PAX7
+  - HOXA11
+  - HOXD12
+  - NKX6-1
+  - SCRT1
+  gene_source: text
+  reported_stat: adjusted P > 0.1
+  unit_of_analysis: cells
+  method: Wilcoxon rank-sum (presto)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim; several of these genes are barely expressed in lung, so a null is expected from low expression as well.
+- id: natri2024-C15
+  paper: natri2024
+  statement: The enriched transcription factors are not differentially expressed between rs2003916 genotype groups in epithelial cell types, so the int-eQTL effect is not due to their expression levels.
+  quote: We found no differential expression of the significantly enriched transcription factors
+  location: Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2; AT1; Transitional epithelial; Epithelial (other)
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: rs2003916 0/0 vs carriers
+  genes: []
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: Differential expression by genotype
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Requires genotypes; the comparison is by rs2003916 genotype, not disease.
+- id: natri2024-C16
+  paper: natri2024
+  statement: Single-cell eQTLs of every class, and int-eQTLs, are enriched among GTEx lung eQTLs, but cell-type-unique eQTLs (11.7%) and int-eQTLs (13.4%) are least often found in bulk lung.
+  quote: only 11.7% of sc-eQTLs unique to a single cell type
+  location: Fig. 5f; Results 'Disease-specific eQTLs are highly cell-type specific'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: single-cell eQTLs vs GTEx lung bulk eQTLs
+  genes: []
+  gene_source: ''
+  reported_stat: Fisher's exact P < 2.2e-16 for enrichment; 11.7% and 13.4% GTEx-significant at P<1e-6
+  unit_of_analysis: eQTLs
+  method: Fisher's exact test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Compares with an external bulk eQTL resource.
+- id: natri2024-C17
+  paper: natri2024
+  statement: All major classes of single-cell eQTLs are enriched among loci implicated by the IPF GWAS meta-analysis, as are GTEx bulk lung eQTLs.
+  quote: All major classes of eQTLs were enriched among loci implicated
+  location: Results 'Cell-type-specific patterns of colocalization at GWAS loci'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: eQTLs vs IPF GWAS loci (P<1e-6)
+  genes: []
+  gene_source: ''
+  reported_stat: globally shared P<5.09e-64; multi-cell-type P<1.83e-98; unique P=0.0525; GTEx P=2.2e-111
+  unit_of_analysis: SNPs
+  method: Fisher's exact test against matched null eQTLs
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Unique-to-one-cell-type class was only borderline (P = 0.0525).
+- id: natri2024-C18
+  paper: natri2024
+  statement: Disease interaction eQTLs are not more enriched among IPF GWAS risk loci than a matched null set of non-significant eQTLs.
+  quote: disease interaction eQTLs were not more enriched among IPF GWAS loci
+  location: Results 'Cell-type-specific patterns of colocalization at GWAS loci'; Discussion
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: int-eQTLs vs null eQTLs at IPF GWAS loci
+  genes: []
+  gene_source: ''
+  reported_stat: not enriched (authors interpret as a role in progression rather than initiation)
+  unit_of_analysis: SNPs
+  method: Fisher's exact test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: No-difference claim on a genetic test.
+- id: natri2024-C19
+  paper: natri2024
+  statement: Risk variants for IPF are most likely to be eQTLs in alveolar type 2 cells, followed by myeloid cells including resident and recruited macrophages.
+  quote: risk variants were most likely to be eQTLs in alveolar type 2 cells
+  location: Fig. 6; Discussion
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Macrophages; Monocytes
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: IPF GWAS risk variants across cell types
+  genes: []
+  gene_source: Supplementary Table 7
+  reported_stat: ''
+  unit_of_analysis: SNPs
+  method: Overlap of GWAS loci (P<1e-6) with eQTLs per cell type
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Genetic enrichment test needs summary statistics and genotypes; the field's genetic_enrichment test may apply (check config) but this claim is left not_testable.
+- id: natri2024-C20
+  paper: natri2024
+  statement: Five loci show colocalisation between IPF risk loci and cell-type eQTLs (posterior probability for a shared causal variant > 0.6), including MUC5B, DSP, KANSL1 and JAML.
+  quote: We identified five loci with evidence of colocalization
+  location: Fig. 6; Results 'Cell-type-specific patterns of colocalization at GWAS loci'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: exists
+  comparison: eQTL vs IPF GWAS colocalisation
+  genes:
+  - MUC5B
+  - DSP
+  - KANSL1
+  - KANSL1-AS1
+  - JAML
+  gene_source: Supplementary Table 8
+  reported_stat: PP.H4 > 0.6; 2,092 genes tested, three IPF GWAS
+  unit_of_analysis: loci
+  method: coloc v5 with mashr LFSR in place of P
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Seven colocalisations in bulk GTEx lung (Discussion).
+- id: natri2024-C21
+  paper: natri2024
+  statement: The MUC5B IPF risk eQTL colocalises in SCGB1A1+/MUC5B+ and SCGB3A2+ secretory cells, implicating these as the cell types where the risk variant acts.
+  quote: implicating these as the most likely cell types in which the risk variant functions
+  location: Fig. 6; Supplementary Figs. 17,18
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Secretory
+  cell_state: SCGB1A1+/MUC5B+; SCGB3A2+
+  claim_type: genetic_enrichment
+  direction: exists
+  comparison: MUC5B eQTL vs IPF GWAS
+  genes:
+  - MUC5B
+  - SCGB1A1
+  - SCGB3A2
+  gene_source: ''
+  reported_stat: colocalised with IPF meta-analysis and UKBB, not with East Asian IPF GWAS
+  unit_of_analysis: donors
+  method: coloc
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Genetic claim; MUC5B expression in secretory cells is testable in principle but the claim is about the variant.
+- id: natri2024-C22
+  paper: natri2024
+  statement: The DSP IPF risk eQTL colocalises in alveolar type 2, transitional alveolar type 2 and alveolar type 1 cells (IPF GWAS meta-analysis), and in AT2 cells for the UKBB and East Asian GWAS.
+  quote: alveolar type 2, transitional alveolar type 2 and alveolar type 1 cells
+  location: Fig. 6; Supplementary Fig. 21
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2; Transitional epithelial; AT1
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: exists
+  comparison: DSP eQTL vs IPF GWAS
+  genes:
+  - DSP
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: donors
+  method: coloc
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Transitional AT2 mapped to Transitional epithelial.
+- id: natri2024-C23
+  paper: natri2024
+  statement: The KANSL1 eQTL colocalises with the IPF GWAS meta-analysis and UKBB in ciliated epithelial cells; the KANSL1-AS1 eQTL colocalises widely across epithelial, immune and endothelial cells.
+  quote: The eQTL for KANSL1 colocalized with the meta-analysis and UKBB in ciliated epithelial cells
+  location: Fig. 6
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Ciliated
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: exists
+  comparison: KANSL1 eQTL vs IPF GWAS
+  genes:
+  - KANSL1
+  - KANSL1-AS1
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: donors
+  method: coloc
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Authors note both genes are lowly expressed and highly correlated, limiting cell-type specificity.
+- id: natri2024-C24
+  paper: natri2024
+  statement: An eQTL for JAML in several myeloid cell types colocalises with an IPF GWAS locus that did not reach genome-wide significance.
+  quote: an eQTL for the gene JAML was significantly colocalized with a locus
+  location: Results 'Cell-type-specific patterns of colocalization at GWAS loci'; Supplementary Fig. 19
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages; Monocytes; Dendritic cells
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: exists
+  comparison: JAML eQTL vs IPF GWAS
+  genes:
+  - JAML
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: donors
+  method: coloc
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Myeloid cell types as named in text ('a number of myeloid lineage cell types').
+- id: natri2024-C25
+  paper: natri2024
+  statement: Childhood-onset asthma eQTL colocalisations are mostly specific to immune cells, particularly monocytes and monocyte-derived macrophages, with none in epithelial cells, unlike IPF.
+  quote: most of the significant colocalizations being specific to immune cells
+  location: Fig. 6; Results 'Cell-type-specific patterns of colocalization at GWAS loci'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Monocytes; Macrophages; Immune (other)
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: childhood-onset asthma GWAS vs IPF GWAS colocalisation
+  genes: []
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: donors
+  method: coloc
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Re-analysis of public asthma GWAS.

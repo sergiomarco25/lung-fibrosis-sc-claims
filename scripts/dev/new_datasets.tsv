@@ -1,0 +1,18 @@
+pittsburgh		lung	scRNA	7 IPF + 12 SSc-ILD	14	GSE214085;GSE244781	open	raw/valenzi2023;raw/zhou2024			expansion 2026-12-03: Valenzi 2023 + Zhou 2024, shared control libraries taken once; Pittsburgh bank (Morse 2019)	human
+jaeger2022		airway	scRNA	9 UIP	6 non-UIP (no healthy controls)	GSE141939	open	raw/jaeger2022			expansion 2026-12-03: airway brushings	human
+derooij2023		lung	snRNA	6 IPF	12 (autopsy)	GSE159585	open	raw/derooij2023			expansion 2026-12-03: controls are autopsy lungs	human
+angeleslopez2025		lung	scRNA (Flex, FFPE)	6 IPF	9	GSE283885	open	raw/angeleslopez2025			expansion 2026-12-03	human
+serezani2026		lung	scRNA (CD3+ sorted)	9 IPF + 10 other ILD	10	GSE326573	open	raw/serezani2026			expansion 2026-12-03: sorted T cells	human
+unterman2024		blood	scRNA	25 IPF	13	GSE233844	open	raw/unterman2024			expansion 2026-12-03: PBMC	human
+zhao2024		blood;BAL	scRNA	21 IPF + 37 fHP (blood); 10 IPF + 5 fHP (BAL)	15 (blood)	GSE271789	open	raw/zhao2024			expansion 2026-12-03: pooled, demuxlet	human
+moore2026		BAL	scRNA	12 sarcoidosis	4	GSE288459	open	raw/moore2026			expansion 2026-12-03	human
+markov2025		BAL	scRNA	9 SSc-ILD	5	GSE303859	open	raw/markov2025			expansion 2026-12-03: FACS confounded with disease	human
+vannan2025	vannan2025	lung	Xenium (343 genes)	12 IPF + 13 other ILD	9	GSE250346	open	raw/vannan2025			expansion 2026-12-03: targeted panel; cores summed per donor	human
+blumhagen2026		lung	CosMx (974 genes)	15 IPF	13	GSE282639	open	raw/blumhagen2026			expansion 2026-12-03: targeted panel, markers only	human
+enomoto2024		lung	scRNA	30 bleomycin mice (d3-d63)	5	GSE264278	open	raw/enomoto2024			expansion 2026-12-03: sample tags	mouse
+hasegawa2024		lung	sci-RNA-seq	9 silica mice (d7-d56)	3	GSE274372	open	raw/hasegawa2024			expansion 2026-12-03: silica model	mouse
+moos2024		lung	scRNA	5 Sftpc I73T mice	3 (oil)	GSE247520	open	raw/moos2024			expansion 2026-12-03: genetic AT2 model	mouse
+wu2025		lung	snRNA	3 bleomycin mice (d14)	3	GSE273467	open	raw/wu2025			expansion 2026-12-03: bleomycin libraries in another batch	mouse
+mayr2024		lung	scRNA (Tcf21 lineage, sorted)	4 bleomycin mice (d14)	4	GSE207687	open	raw/mayr2024			expansion 2026-12-03: sorted mesenchyme	mouse
+tsukui2024		lung	scRNA (sorted mesenchyme)	9 bleomycin mice (d7-d21)	3	GSE210341	open	raw/tsukui2024			expansion 2026-12-03: sorted mesenchyme	mouse
+liang2022		lung	scRNA (sorted epithelium)	14 bleomycin mice (young/aged, d4/d14)	6	GSE157995	open	raw/liang2022			expansion 2026-12-03: sorted epithelium	mouse

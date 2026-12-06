@@ -1,0 +1,700 @@
+- id: kobayashi2020-C01
+  paper: kobayashi2020
+  statement: In day-10 mouse alveolar organoids a Cldn4+Krt19+Sfn+ epithelial population, an intermediate between AEC2 and AEC1, exists and is named PATS (pre-alveolar type-1 transitional cell state).
+  quote: we identified a population of alveolar epithelial cells expressing Cldn4, Krt19, and Sfn
+  location: Fig. 1b,c; Results 'Single-cell transcriptomics reveals previously unknown alveolar epithelial cell states in ex vivo organoids'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: state_existence
+  direction: exists
+  comparison: PATS vs other epithelial clusters in day-10 organoids
+  genes:
+  - Cldn4
+  - Krt19
+  - Sfn
+  gene_source: Fig. 1c-d, Extended Data 1d (marker heatmap / volcano); no supplementary table cited in text
+  reported_stat: 5,163 epithelial cells of 10,948 organoid cells; no donor-level statistics
+  unit_of_analysis: cells
+  method: Seurat v3 clustering and marker detection; immunofluorescence validation (Fig. 1e,f)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; organoid (AEC2 + PDGFRa+ fibroblasts), GSE141634. Organoid-derived state; testable as marker signature in mouse lung injury data. Human gene symbols are uppercase.
+- id: kobayashi2020-C02
+  paper: kobayashi2020
+  statement: The Ctgf+ subset of PATS is enriched for Ctgf, Clu, Sox4 and Actn1.
+  quote: One subset (Ctgf+ cells) is enriched for Ctgf, Clu, Sox4 and Actn1
+  location: Fig. 1b-d; Extended Data 1d
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS Ctgf+ subset
+  claim_type: state_existence
+  direction: exists
+  comparison: Ctgf+ PATS vs other epithelial clusters in organoids
+  genes:
+  - Ctgf
+  - Clu
+  - Sox4
+  - Actn1
+  gene_source: text; Fig. 1d volcano
+  reported_stat: not reported in text
+  unit_of_analysis: cells
+  method: Seurat marker detection
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; organoid. Ctgf (CCN2) is called CTGF/CCN2 in human data.
+- id: kobayashi2020-C03
+  paper: kobayashi2020
+  statement: The Lgals3+ subset of PATS is enriched for Lgals3, Csrp1, S100a14 and Cldn18, and also for AEC1 markers Ager, Emp2 and Hopx.
+  quote: while the other (Lgals3+ cells) is enriched for Lgals3, Csrp1, S100a14, and Cldn18
+  location: Fig. 1b-d; Extended Data 1d
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS Lgals3+ subset
+  claim_type: state_existence
+  direction: exists
+  comparison: Lgals3+ PATS vs other epithelial clusters in organoids
+  genes:
+  - Lgals3
+  - Csrp1
+  - S100a14
+  - Cldn18
+  - Ager
+  - Emp2
+  - Hopx
+  gene_source: text; Fig. 1d volcano
+  reported_stat: not reported in text
+  unit_of_analysis: cells
+  method: Seurat marker detection
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; organoid. The authors read the AEC1 genes in this subset as a lineage step towards AEC1.
+- id: kobayashi2020-C04
+  paper: kobayashi2020
+  statement: Krt8 expression is higher in PATS than in other epithelial populations of organoids and LPS-injured mouse lung.
+  quote: elevated levels of Krt8 expression in scRNA-seq data from organoids and LPS injury
+  location: Extended Data 2d; Results 'PATS emerge in vivo after alveolar injury'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: de_gene
+  direction: up
+  comparison: PATS vs other epithelial clusters (organoid and LPS-injured lung)
+  genes:
+  - Krt8
+  gene_source: text; Extended Data 2d violin plots
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: violin plots, no test stated
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; LPS data re-analysed from public GSE130148 plus own organoid data. Krt8 and Sfn shown together in the legend.
+- id: kobayashi2020-C05
+  paper: kobayashi2020
+  statement: A population enriched for the PATS genes Cldn4, Sox4, Lgals3 and Fn1 is unique to LPS-injured mouse lung and absent from control lung.
+  quote: enriched for genes expressed in PATS, including Cldn4, Sox4, Lgals3, and Fn1
+  location: Extended Data 1e; Results 'PATS emerge in vivo after alveolar injury'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: LPS-injured vs control mouse lung
+  genes:
+  - Cldn4
+  - Sox4
+  - Lgals3
+  - Fn1
+  gene_source: text; Extended Data 1e
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: UMAP projection of re-analysed data
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; re-analysed public LPS scRNA-seq (GSE130148, i.t. LPS) not the authors' own data. Injury model differs from bleomycin.
+- id: kobayashi2020-C06
+  paper: kobayashi2020
+  statement: PATS cells (Ctgf-GFP+ epithelial cells co-expressing CLDN4, LGALS3, SFN and KRT8) appear in mouse alveoli after bleomycin injury and are absent in uninjured lung.
+  quote: our data reveal that PATS cells emerge in alveoli after bleomycin injury in vivo
+  location: Fig. 2b,c; Extended Data 2b; Results 'PATS emerge in vivo after alveolar injury'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin vs PBS at day 12 (Ctgf-GFP mice)
+  genes:
+  - Cldn4
+  - Lgals3
+  - Sfn
+  - Krt8
+  - Ctgf
+  gene_source: text
+  reported_stat: n=3 mice; KRT8 overlap significantly increased (stat not in text)
+  unit_of_analysis: mice (immunofluorescence fields)
+  method: immunofluorescence, Student t-test (Methods)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin i.t. (2.5 U/kg intranasal per Methods), day 12. Protein/IF readout; the RNA test is the share of marker-defined transitional cells in bleomycin scRNA-seq.
+- id: kobayashi2020-C07
+  paper: kobayashi2020
+  statement: PATS-marker cells (CLDN4, SFN, KRT19, LGALS3) also arise after selective AEC1 ablation by diphtheria toxin at day 6 and are gone by day 28, so PATS emergence is a general feature of alveolar
+    regeneration.
+  quote: suggest emergence of PATS is a general mechanism in alveolar regeneration
+  location: Fig. 2d-f; Extended Data 3a-e
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: AEC1 ablation (DT) at day 6 vs control; day 28 vs day 6
+  genes:
+  - Cldn4
+  - Sfn
+  - Krt19
+  - Lgals3
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: mice (immunofluorescence)
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; Ager-CreER;R26R-DTR genetic ablation model. Immunostaining only, no RNA readout in a standard injury dataset.
+- id: kobayashi2020-C08
+  paper: kobayashi2020
+  statement: AEC2 lineage tracing shows PATS marker-positive cells (LGALS3, SFN, CLDN4) derive from AEC2 after bleomycin and pneumonectomy.
+  quote: PATS cells originate from AEC2s
+  location: Fig. 2g-j; Results 'Lineage tracing reveals that PATS originate from AEC2'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: trajectory
+  direction: exists
+  comparison: AEC2 lineage (Sftpc-CreER;tdTomato) at day 10 after bleomycin vs PBS
+  genes:
+  - Lgals3
+  - Sfn
+  - Cldn4
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: mice
+  method: lineage tracing plus immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; lineage tracing has no counterpart in dissociated expression data.
+- id: kobayashi2020-C09
+  paper: kobayashi2020
+  statement: After bleomycin, lineage-labeled AEC2 cells show CLDN4+ cells enriched on day 8, CLDN4+LGALS3+ on day 10 and LGALS3+ on day 12, matching round, stretched and elongated morphologies.
+  quote: significant enrichment of CLDN4+ cells on day-8, CLDN4+LGALS3+ on day-10, and LGALS3+ on day-12
+  location: Fig. 2k-m; Results 'Lineage tracing reveals that PATS originate from AEC2'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: trajectory
+  direction: exists
+  comparison: along the bleomycin time course (days 8, 10, 12)
+  genes:
+  - Cldn4
+  - Lgals3
+  gene_source: text
+  reported_stat: significant (p not in text)
+  unit_of_analysis: mice (immunofluorescence counts)
+  method: immunofluorescence scoring, t-test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; protein IF and cell morphology. The authors note a distinct LGALS3+ population is not seen in scRNA-seq, attributed to LGALS3 protein perdurance.
+- id: kobayashi2020-C10
+  paper: kobayashi2020
+  statement: RNA velocity of organoid and LPS scRNA-seq runs from the Ctgf+ PATS subset through the Lgals3+ PATS subset to AEC1.
+  quote: strong RNA velocities (trajectory) originating from the Ctgf+ population to AEC1
+  location: Fig. 3a-c; Results 'Lineage tracing analysis reveals PATS cells generate AEC1'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: trajectory
+  direction: exists
+  comparison: AEC2 to Ctgf+ PATS to Lgals3+ PATS to AEC1, RNA velocity
+  genes:
+  - Ctgf
+  - Lgals3
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: Velocyto (spliced/unspliced ratios)
+  testable_with: rna
+  test_template: trajectory
+  requires: splicing-aware data or pseudotime
+  notes: mouse; organoid and LPS data. Needs a dataset with a comparable AEC2-to-AEC1 pseudotime.
+- id: kobayashi2020-C11
+  paper: kobayashi2020
+  statement: Krt19-CreER lineage tracing after bleomycin shows Krt19-expressing cells give rise to AGER+ AEC1 cells by day 12.
+  quote: numerous Krt19-tdt+ cells co-expressing AGER, a marker for AEC1 on day-12
+  location: Fig. 3d-g; Extended Data 4
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: trajectory
+  direction: exists
+  comparison: Krt19-tdt lineage, bleomycin day 12 vs PBS
+  genes:
+  - Krt19
+  - Ager
+  gene_source: text
+  reported_stat: n=3 mice; p=0.0318 one-tailed Mann-Whitney (Extended Data 4b,d)
+  unit_of_analysis: mice
+  method: one-tailed Mann-Whitney
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; lineage tracing.
+- id: kobayashi2020-C12
+  paper: kobayashi2020
+  statement: Pathway analysis shows TP53, TNF/NF-kB, ErbB, HIF1, Hippo/YAP, tight junction, cytoskeletal and TGFb signalling are activated in PATS compared with other epithelial populations.
+  quote: TP53, TNF/NF-κB, ErbB, HIF1, Hippo/YAP, cell cycle arrest, cytoskeletal dynamics, tight junction and TGFβ signalling
+  location: Fig. 4a-d; Extended Data 5a; Results 'Conserved transcriptional programs and pathways in PATS'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: de_pathway
+  direction: up
+  comparison: PATS vs AEC2, AEC2pro and AEC1 (organoids and LPS lung)
+  genes:
+  - Trp53
+  - Cdkn1a
+  - Mdm2
+  - Tgfb1
+  - Ctgf
+  - Yap1
+  - Hif1a
+  gene_source: Fig. 4b-d and Extended Data 5a gene sets; Enrichr input lists not given in the text (check Source Data)
+  reported_stat: 4,573 organoid and 13,204 LPS-lung epithelial cells (Extended Data 5a)
+  unit_of_analysis: cells
+  method: Enrichr pathway enrichment on PATS-conserved genes; z-scored target gene heatmaps
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; organoid plus re-analysed LPS data. Member genes of each pathway need to be pulled from Fig. 4 / Extended Data 5.
+- id: kobayashi2020-C13
+  paper: kobayashi2020
+  statement: PATS are enriched for senescence and DNA-damage-response genes compared with other epithelial populations.
+  quote: significant enrichment for genes representative of senescence and DNA damage response pathways
+  location: Fig. 4c-f; Extended Data 5; Results 'Conserved transcriptional programs and pathways in PATS'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: de_pathway
+  direction: up
+  comparison: PATS vs AEC2, AEC2pro and AEC1 (organoids and LPS lung)
+  genes:
+  - Cdkn1a
+  - Cdkn2a
+  - Trp53
+  - Sox4
+  gene_source: Fig. 4c-f; gene lists not tabulated in the text
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: Enrichr / gene set heatmaps
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; organoid plus LPS data. A senescence signature (e.g. Cdkn1a, Cdkn2a, Gdf15) must be defined by the tester.
+- id: kobayashi2020-C14
+  paper: kobayashi2020
+  statement: In bleomycin-injured but not control alveoli, senescence markers (X-gal activity, CDKN1A/p21) and DNA damage (gH2AX) mark stretched PATS cells, and the same holds in the AEC1-ablation model.
+  quote: numerous β-galactosidase active cells, based on X-gal derived blue color deposition
+  location: Fig. 5a-k; Results 'PATS cells naturally exhibit DNA damage and senescence'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin vs PBS; AEC1 ablation vs control
+  genes:
+  - Cdkn1a
+  - H2afx
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: mice (staining)
+  method: X-gal histochemistry and immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; histology and protein only. RNA-level senescence enrichment in PATS is claim C13.
+- id: kobayashi2020-C15
+  paper: kobayashi2020
+  statement: In 2D-cultured AEC2, AGER+ cells that have stretched carry gH2AX DNA damage on day 5 but not on day 2, so stretching during AEC2 to AEC1 differentiation causes DNA damage.
+  quote: AGER+ cells are also positive for the DNA damage marker, γH2AX
+  location: Fig. 5l,m; Results 'PATS cells are vulnerable to mechanical stretch-induced DNA damage'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: other
+  direction: associated_pos
+  comparison: day 5 vs day 2 after plating in 2D culture
+  genes:
+  - H2afx
+  - Ager
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: cultures
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; in vitro culture, no tissue readout.
+- id: kobayashi2020-C16
+  paper: kobayashi2020
+  statement: Pharmacological TP53 activation (Nutlin-3a) increases differentiation of Sftpc-lineage cells into AGER+ AEC1 after bleomycin, in vivo and in organoids.
+  quote: Nultin-3a treatment led to significantly greater differentiation of Sftpc-tdt+ cells into AEC1
+  location: Fig. 6a-c; Extended Data 6a,b
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: other
+  direction: up
+  comparison: Nutlin-3a vs DMSO after bleomycin (day 20)
+  genes:
+  - Trp53
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: mice
+  method: immunofluorescence quantification
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; drug perturbation.
+- id: kobayashi2020-C17
+  paper: kobayashi2020
+  statement: 'Genetic deletion of Trp53 in AEC2 blocks AEC1 differentiation after bleomycin: lineage-labeled cells stay in a CLDN4+ PATS state and lose AGER and LGALS3.'
+  quote: TP53 deficient AEC2s are stuck in PATS and unable to progress to AEC1
+  location: Fig. 6d-i; Extended Data 6c-e
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: other
+  direction: enriched
+  comparison: Trp53 fl/fl vs Trp53+/+ after bleomycin (day 12)
+  genes:
+  - Trp53
+  - Cdkn1a
+  - Cldn4
+  - Lgals3
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: mice
+  method: immunofluorescence quantification
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; conditional knockout. Cdkn1a reduction in knockout lungs is a perturbation readout, not a tissue-state claim.
+- id: kobayashi2020-C18
+  paper: kobayashi2020
+  statement: In PATS, active promoters (H3K4me3) are enriched for TP53, ETS1, NF1, ATF3 and SOX4 motifs, and TP53 ChIP shows binding at 22 of 28 PATS target gene loci (Fn1, Sfn, Actn1, Nupr1, Ctgf, Cdkn1a,
+    Krt19).
+  quote: strong enrichment of TP53 on many (22 of the 28) PATS target genes
+  location: Fig. 6j,k; Extended Data 7
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS
+  claim_type: chromatin
+  direction: enriched
+  comparison: PATS vs homeostatic AEC2 (histone marks); TP53 binding in PATS
+  genes:
+  - Fn1
+  - Sfn
+  - Actn1
+  - Nupr1
+  - Myl12a
+  - Ctgf
+  - Cdkn1a
+  - Krt19
+  - Mdm2
+  gene_source: text; GSE141635 (ChIP-seq)
+  reported_stat: n=2 replicates per population; HOMER motif enrichment
+  unit_of_analysis: sorted cell populations
+  method: Mint-ChIP, HOMER
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; ChIP-seq. The project has no ChIP or matching ATAC data for sorted PATS.
+- id: kobayashi2020-C19
+  paper: kobayashi2020
+  statement: A PATS-like cell cluster, previously annotated KRT5-/KRT17+, is highly enriched in human IPF lungs relative to healthy lungs and does not overlap with AEC1 or AEC2 cells.
+  quote: a distinct cell cluster that is highly enriched in IPF samples
+  location: Fig. 7a-c; Results 'PATS associated gene expression signatures and signalling pathways are enriched in human fibrotic lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes:
+  - KRT17
+  - SFN
+  - SOX4
+  - FN1
+  gene_source: GSE135893 (Habermann et al. 2020); cluster markers in Extended Data 8a
+  reported_stat: 11,725 epithelial cells after excluding non-epithelial and airway cells; sample counts not in text
+  unit_of_analysis: cells shown; donor-level counts not tested
+  method: UMAP, cluster annotation; immunofluorescence validation
+  testable_with: rna
+  test_template: composition_donor
+  requires: author cell labels or marker-based definition
+  notes: human; re-analysed public IPF data (Habermann 2020, Vanderbilt and NTI explants vs declined donor lungs); reuses_data_of habermann2020. KRT5-/KRT17+ cells are the authors' name for the aberrant
+    basaloid population.
+- id: kobayashi2020-C20
+  paper: kobayashi2020
+  statement: The IPF-enriched human cluster shares transcripts SFN, SOX4 and FN1 with mouse PATS.
+  quote: differential gene expression analysis revealed a striking resemblance of transcripts, including Sfn, Sox4 and Fn1
+  location: Fig. 7a,b; Extended Data 8a
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: state_existence
+  direction: exists
+  comparison: PATS-like cluster vs AEC1 and AEC2 in IPF/control lungs
+  genes:
+  - SFN
+  - SOX4
+  - FN1
+  gene_source: Extended Data 8a heatmap (marker genes of each population)
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: cluster marker detection
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; re-analysed GSE135893. Text writes mouse-style gene names for human genes.
+- id: kobayashi2020-C21
+  paper: kobayashi2020
+  statement: Besides the shared genes, the PATS-like human cluster is enriched for CALD1, PRSS2, MMP7 and S100A2.
+  quote: Other transcripts highly enriched in the PATS-like population are CALD1, PRSS2, MMP7, and S100A2
+  location: Extended Data 8a,b
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: state_existence
+  direction: exists
+  comparison: PATS-like cluster vs AEC1 and AEC2
+  genes:
+  - CALD1
+  - PRSS2
+  - MMP7
+  - S100A2
+  gene_source: text; Extended Data 8a
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: cluster marker detection
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: human; re-analysed GSE135893.
+- id: kobayashi2020-C22
+  paper: kobayashi2020
+  statement: The human PATS-like cluster is enriched for p53 signalling (CDKN1A, CDKN2A, MDM2), DNA-damage checkpoint (RPS27L, PLK3) and cellular senescence (TGFB2, HIPK2) genes, higher in IPF than in healthy
+    lungs.
+  quote: enrichment for components of p53 signalling (CDKN1A, CDKN2A, MDM2), DNA-damage checkpoint (RPS27L, PLK3)
+  location: Fig. 7j; Extended Data 9a-e
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: de_pathway
+  direction: up
+  comparison: PATS-like cells vs AEC1/AEC2; IPF vs healthy within each type (Extended Data 9c-e)
+  genes:
+  - CDKN1A
+  - CDKN2A
+  - MDM2
+  - RPS27L
+  - PLK3
+  - TGFB2
+  - HIPK2
+  gene_source: Fig. 7j and Extended Data 9a-e; GO/KEGG input lists not tabulated in the text
+  reported_stat: 11,725 cells
+  unit_of_analysis: cells
+  method: Enrichr KEGG and GO enrichment; violin plots by disease
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: human; re-analysed GSE135893.
+- id: kobayashi2020-C23
+  paper: kobayashi2020
+  statement: The human PATS-like cluster is enriched for focal adhesion, tight junction and regulation-of-actin-cytoskeleton genes, resembling mouse PATS.
+  quote: enriched for components of focal adhesion, tight junction, and regulation of actin cytoskeleton
+  location: Extended Data 9a,b
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: de_pathway
+  direction: up
+  comparison: PATS-like cells vs AEC1/AEC2
+  genes: []
+  gene_source: Extended Data 9a (KEGG terms)
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: Enrichr KEGG
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: human; re-analysed GSE135893. KEGG member genes must be supplied by the tester.
+- id: kobayashi2020-C24
+  paper: kobayashi2020
+  statement: AREG, TGFB1, TGFB2 and TIMP1 are enriched in the human PATS-like cells.
+  quote: enrichment for AREG, TGFB1, TGFB2 and TIMP1, known regulators of fibrosis, in PATS-like cells
+  location: Fig. 7k
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: de_gene
+  direction: up
+  comparison: PATS-like cells vs other alveolar epithelial cells (IPF lung)
+  genes:
+  - AREG
+  - TGFB1
+  - TGFB2
+  - TIMP1
+  gene_source: text; Fig. 7k
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: differential expression between clusters
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: human; re-analysed GSE135893.
+- id: kobayashi2020-C25
+  paper: kobayashi2020
+  statement: TP63, KRT17 and COL1A1 are found in the human PATS-like cells but not in mouse PATS.
+  quote: TP63, KRT17, and COL1A1, which are found only in human PATS-like cells
+  location: Discussion; Extended Data 8
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: de_gene
+  direction: up
+  comparison: human PATS-like cells vs AEC1/AEC2 (species difference vs mouse PATS)
+  genes:
+  - TP63
+  - KRT17
+  - COL1A1
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: cluster markers; immunofluorescence for KRT17 and TP63
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: human; stated in Discussion from the Results; the human-only claim is testable only as enrichment in human transitional cells.
+- id: kobayashi2020-C26
+  paper: kobayashi2020
+  statement: PATS-like markers SFN, CLDN4, KRT17 and TP63 are expressed in fibrotic (severe) regions of IPF lungs but not in healthy lungs or the non-fibrotic regions of IPF lungs, where they coincide with
+    COL1A1 and myofibroblasts and with AGER loss.
+  quote: expression of PATS-like markers specifically in fibrotic regions of IPF lungs
+  location: Fig. 7d-i; Extended Data 8c-h
+  centrality: main
+  modality: imaging
+  region: lung_more_affected; lung_less_affected
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: fibrotic vs non-fibrotic region within IPF; IPF vs healthy
+  genes:
+  - SFN
+  - CLDN4
+  - KRT17
+  - TP63
+  - COL1A1
+  - ACTA2
+  - AGER
+  gene_source: text
+  reported_stat: quantified (Fig. 7e,g,i); n and p not in the text
+  unit_of_analysis: tissue regions (immunofluorescence)
+  method: immunofluorescence quantification
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: paired more/less fibrotic samples
+  notes: 'human; protein IF; the RNA analogue is the share of transitional cells in more vs less fibrotic regions. Original wording: fibrotic and non-fibrotic regions of IPF lungs. Indirect match to lung_more_affected
+    / lung_less_affected.'
+- id: kobayashi2020-C27
+  paper: kobayashi2020
+  statement: Markers of senescence (X-gal activity, CDKN1A/p21) and DNA damage (gH2AX) are specific to the PATS-like population in IPF and absent in healthy lungs.
+  quote: specific expression of these markers in the PATS-like population in IPF
+  location: Fig. 7l-o; Extended Data 9f-h
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: PATS-like (KRT5-/KRT17+)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF vs healthy lung
+  genes:
+  - CDKN1A
+  - H2AX
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: tissue (staining)
+  method: X-gal and immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human; histology/protein. The RNA-level equivalent is in the pathway claim of Extended Data 9.

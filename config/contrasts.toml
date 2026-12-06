@@ -1,0 +1,78 @@
+# Contrasts: which donor (human) or animal (mouse) x region units are case and which are reference (oktopy.contrasts).
+# Each side (case, ref) is a table of conditions on the unit metadata; a unit belongs to a side when all hold.
+#   column = "value" | ["a", "b"] | { contains = "x" } ;  stage = { min = 3, max = 4.9 }  (stage defined below)
+# Any top-level list is a named group.
+#
+# Species stay apart through the disease values: human datasets use control / IPF / ILD_other / COPD, mouse datasets
+# use control / bleomycin / bleomycin_nintedanib. A human contrast finds no units in mouse data and the reverse, so
+# human claims are tested in human data and mouse claims in mouse data (decision 2026-12-03, default for review;
+# cross-species tests through orthologs are a later, indirect layer).
+# disease_raw keeps each dataset's own label (e.g. "SSc-ILD", "cHP", "PBS", "saline").
+
+[stage]
+# Days after injury (mouse time courses); controls count as day 0. Human datasets carry no stage.
+name = "stage"
+columns = ["stage"]
+group_column = "disease"
+zero_group = "control"
+contrast = "injury_day"
+label = "days after bleomycin"
+
+# --- human ---
+[contrasts.IPF_vs_control]
+case = { disease = "IPF" }
+ref = { disease = "control" }
+
+[contrasts.ILD_vs_control]
+# any fibrotic ILD (IPF and the other fibrotic ILDs together)
+case = { disease = ["IPF", "ILD_other"] }
+ref = { disease = "control" }
+
+[contrasts.ILDother_vs_control]
+case = { disease = "ILD_other" }
+ref = { disease = "control" }
+
+[contrasts.IPF_vs_COPD]
+case = { disease = "IPF" }
+ref = { disease = "COPD" }
+
+# --- mouse ---
+[contrasts.bleo_fibrotic_vs_control]
+# the fibrotic phase, days 10-28 (decision 2026-12-03: main mouse contrast, d14-d21 in most papers)
+case = { disease = "bleomycin", stage = { min = 10, max = 28 } }
+ref = { disease = "control" }
+
+[contrasts.bleo_early_vs_control]
+# the injury / inflammatory phase, days 1-9
+case = { disease = "bleomycin", stage = { min = 1, max = 9.9 } }
+ref = { disease = "control" }
+
+[contrasts.bleo_late_vs_control]
+# resolution, after day 28
+case = { disease = "bleomycin", stage = { min = 28.1 } }
+ref = { disease = "control" }
+
+[contrasts.nintedanib_vs_bleo]
+case = { disease = "bleomycin_nintedanib" }
+ref = { disease = "bleomycin" }
+
+[contrasts.aged_vs_young_bleo]
+case = { disease = "bleomycin", age_group = "aged" }
+ref = { disease = "bleomycin", age_group = "young" }
+
+[contrasts.aged_vs_young_control]
+case = { disease = "control", age_group = "aged" }
+ref = { disease = "control", age_group = "young" }
+
+[contrasts.IPF_vs_ILDother]
+case = { disease = "IPF" }
+ref = { disease = "ILD_other" }
+
+# Other mouse models (expansion 2026-12-03). Days are in obs `model_day`, not `stage` (stage is days after bleomycin).
+[contrasts.silica_vs_control]
+case = { disease = "silica" }
+ref = { disease = "control" }
+
+[contrasts.I73T_vs_control]
+case = { disease = "Sftpc_I73T" }
+ref = { disease = "control" }

@@ -1,0 +1,1030 @@
+- id: truchi2025-C01
+  paper: truchi2025
+  statement: 'Fibrosis resolution is delayed in aged mice: at day 28 after bleomycin, young lungs show reduced fibrosis while old lungs still show a strong fibrotic pattern.'
+  quote: a shift of fibrosis resolution between young and aged mice
+  location: Fig. 1B,C; Supp. Fig. S1A; Results 'Aging is associated with a delay in the resolution of lung fibrosis'
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes: []
+  gene_source: text
+  reported_stat: hydroxyproline (BLM n>=6, PBS n=4), H&E and Sirius red; two-way ANOVA Holm-Sidak
+  unit_of_analysis: mice
+  method: two-way ANOVA
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Hydroxyproline and histology readouts,
+    no RNA readout; not testable from expression data.
+- id: truchi2025-C02
+  paper: truchi2025
+  statement: In Visium sections, topics of fibrotic tissue (fibroblast and macrophage markers) drop from day 14 to day 28 in young lungs and less so in aged lungs, so fibrotic tissue persists more in aged
+    lungs at day 28.
+  quote: showed a reduced representation of topics related to fibrotic tissue compared to day 14
+  location: Fig. 1D-F; Supp. Fig. S1B,C; Supp. Table S1
+  centrality: main
+  modality: spatial-Visium
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes: []
+  gene_source: Supplementary Table S1 (topic DEGs)
+  reported_stat: STdeconvolve, 14 topics, 10,813 spots; young n=1, old n=2 sections per time point
+  unit_of_analysis: tissue sections (spots)
+  method: STdeconvolve topic proportions per section, descriptive
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Spatial; topics 1, 13, 14 are fibrotic,
+    4-6 regenerative or normal alveoli. Topics are study-specific deconvolution outputs, one young and two old sections; not testable as a gene-level or cell-level contrast.
+- id: truchi2025-C03
+  paper: truchi2025
+  statement: Plasma cell infiltration (antigen presentation and immunoglobulin topic 8) is higher in aged than young bleomycin lungs at day 28.
+  quote: Lung sections of old mice were also specifically enriched for the topic 8
+  location: Fig. 1F; Results 'Aging is associated with a delay in the resolution of lung fibrosis'
+  centrality: secondary
+  modality: spatial-Visium
+  region: lung
+  cell_type: Plasma cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes: []
+  gene_source: Supplementary Table S1
+  reported_stat: topic 8 proportion per section; young n=1, old n=2
+  unit_of_analysis: tissue sections (spots)
+  method: STdeconvolve topic proportions per section, descriptive
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Authors interpret topic 8 as immune
+    cell (plasma cell) infiltration; testable indirectly as plasma cell share in scRNA-seq. Single young section, descriptive only.
+- id: truchi2025-C04
+  paper: truchi2025
+  statement: Inflammatory topic 13 persists at day 28 in old bleomycin lungs (6% and 10% of spots) but is cleared in the young lung (2% of spots).
+  quote: This topic persisted at day 28 in both lung sections from old mice
+  location: Results 'Lrg1pos PCEC dynamics are delayed in fibrotic aged mouse lungs'; Fig. 1E,F
+  centrality: secondary
+  modality: spatial-Visium
+  region: lung
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes: []
+  gene_source: text
+  reported_stat: 6% and 10% (old) vs 2% (young) of deconvoluted spots
+  unit_of_analysis: tissue sections (spots)
+  method: descriptive
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Topic 13 carries cytokine, complement
+    and MHC genes and Lrg1; study-specific topic, n=1 young and 2 old sections.
+- id: truchi2025-C05
+  paper: truchi2025
+  statement: Recruited monocyte-derived alveolar macrophages (AM3) increase after bleomycin versus PBS.
+  quote: rapid influx of recruited monocyte-derived macrophages AM3 populations
+  location: Results 'Time-resolved scRNA-seq captures cellular heterogeneity'; Supp. Fig. S2D
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: AM3 (monocyte-derived alveolar macrophages)
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS along the time course (day 14, 28, 60)
+  genes: []
+  gene_source: Supplementary Table S2 (cluster markers)
+  reported_stat: n=3 mice per group; frequency relative to all cells of each mouse
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Time point of the influx is not stated
+    in the text ('rapid'); read as early (day 14). Authors' macrophage subsets AM1, AM2, AM3 are defined in this dataset only.
+- id: truchi2025-C06
+  paper: truchi2025
+  statement: Tissue-resident alveolar macrophages (AM1) decrease after bleomycin versus PBS.
+  quote: a drop of the tissue-resident AM1
+  location: Results 'Time-resolved scRNA-seq captures cellular heterogeneity'; Supp. Fig. S2D
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: AM1 (tissue-resident alveolar macrophages)
+  claim_type: composition
+  direction: down
+  comparison: bleomycin vs PBS along the time course (day 14, 28, 60)
+  genes: []
+  gene_source: Supplementary Table S2 (cluster markers)
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Time point not stated in text; read
+    as early (day 14).
+- id: truchi2025-C07
+  paper: truchi2025
+  statement: The dynamics of macrophage subsets after bleomycin are very similar in young and old mice, so no macrophage subpopulation differs between ages (no difference claim).
+  quote: a very similar dynamics of macrophage subsets in young and old animals
+  location: Supp. Fig. S2E,F; Results 'Time-resolved scRNA-seq captures cellular heterogeneity'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: aged vs young bleomycin along the time course (day 14, 28, 60)
+  genes: []
+  gene_source: Supplementary Table S2 (cluster markers)
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. No-difference claim: macrophage subset
+    shares (AM1, AM2, AM3 and others) unchanged between young and old BLM. Authors conclude no macrophage subset explains the delayed resolution.'
+- id: truchi2025-C08
+  paper: truchi2025
+  statement: Systemic venous endothelial cells (SV EC, Col15a1pos Ackr1pos) increase after lung injury, bleomycin versus PBS.
+  quote: which are rising up following lung injury
+  location: Fig. 2D-G; Table 1; Results 'Lung injury shifts PCEC towards Lrg1pos subpopulations'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: SV EC (systemic venous EC)
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Col15a1
+  - Ackr1
+  - Amigo2
+  - Il1r1
+  - Mmp16
+  - Selp
+  gene_source: Table 1 (SV EC markers); Supplementary Table S2
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Peak at day 14 in young mice; abundance
+    over time in Fig. 2E / 4A. SV EC are near absent in PBS.
+- id: truchi2025-C09
+  paper: truchi2025
+  statement: A Col15a1pos systemic capillary EC subpopulation (sCap) exists in bleomycin lungs, expressing capillary markers (Aplnr, Rgcc, Kit, Sox11) plus systemic markers (Col15a1, Hspg2, Gja1, Vwa1,
+    Lamb1) but lacking venous markers.
+  quote: We referred the third subcluster as sCap
+  location: Fig. 2D-G; Table 1; Results 'Lung injury shifts PCEC towards Lrg1pos subpopulations'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap (systemic capillary EC)
+  claim_type: state_existence
+  direction: exists
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Aplnr
+  - Rgcc
+  - Kit
+  - Sox11
+  - Col15a1
+  - Hspg2
+  - Gja1
+  - Vwa1
+  - Lamb1
+  - Spry1
+  - Filip1
+  - Ndrg1
+  - Nr5a2
+  - Galnt15
+  - Meox1
+  - Abcb1a
+  - Ccnd1
+  - Fscn1
+  - Ivns1abp
+  - Trp53i11
+  gene_source: Table 1 and Table 2; Supplementary Table S2
+  reported_stat: RNA FISH validation of Col15a1/Aplnr co-expression (Fig. 2H)
+  unit_of_analysis: cells
+  method: subclustering and Wilcoxon markers
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Corresponds to systemic capillary EC
+    described in COVID-19 and IPF by others (ref 17). Gene list is from Table 1; venous-specific markers absent.
+- id: truchi2025-C10
+  paper: truchi2025
+  statement: sCap are almost absent in PBS lungs and increase after bleomycin.
+  quote: the emergence of sCap in mouse lungs following BLM-induced injury
+  location: Fig. 2D-H; Fig. 4A
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap (systemic capillary EC)
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Col15a1
+  - Aplnr
+  - Hspg2
+  - Gja1
+  gene_source: Table 1
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. The paper words it 'emergence of sCap
+    ... following BLM-induced injury' (Results 'Lung injury shifts PCEC...'); quote trimmed.
+- id: truchi2025-C11
+  paper: truchi2025
+  statement: Two Lrg1pos capillary subpopulations, Lrg1pos gCap and Lrg1pos aCap, emerge in bleomycin lungs with signatures characterised by Lrg1 overexpression.
+  quote: the emergence of three additional capillary subpopulations in BLM-injured lungs
+  location: Fig. 2D-F; Supp. Fig. S3A; Table 1
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap
+  claim_type: state_existence
+  direction: exists
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Lrg1
+  - Ackr3
+  - Adam15
+  - Ankrd37
+  - Gadd45g
+  - Ntrk2
+  - Tgfbr2
+  - Adamts1
+  - Cmah
+  - Cxcl12
+  - Scn3b
+  - Tiam1
+  - Adora2a
+  - Bdkrb2
+  - Bnip3
+  - Fgfr1
+  - Meox1
+  - Ncam1
+  - Serpine1
+  - Tnfrsf11b
+  gene_source: Table 1 (markers of Lrg1pos gCap and aCap)
+  reported_stat: RNA FISH Lrg1/Aplnr (gCap) and Lrg1/Ednrb (aCap) validation (Supp. Fig. S3C)
+  unit_of_analysis: cells
+  method: subclustering and Wilcoxon markers
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Three additional capillary subpopulations:
+    Lrg1pos gCap, Lrg1pos aCap, sCap (sCap is claim C09/C10). Lrg1pos populations mostly found at day 14 and 28.'
+- id: truchi2025-C12
+  paper: truchi2025
+  statement: Lrg1pos gCap and Lrg1pos aCap are more abundant in bleomycin than PBS lungs at day 14.
+  quote: mostly found at day 14 and day 28 following BLM treatment
+  location: Fig. 2E; Fig. 4A
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap
+  claim_type: composition
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Lrg1
+  gene_source: Table 1
+  reported_stat: n=3 mice per group; peak at day 14 in young mice
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Also elevated at day 28; in young mice
+    the peak is at day 14.
+- id: truchi2025-C13
+  paper: truchi2025
+  statement: Lrg1 expression is strongly increased in most endothelial subpopulations at the peak of fibrosis (day 14 bleomycin vs PBS).
+  quote: dramatically increased in most EC subpopulations
+  location: Supp. Fig. S3B; Results 'Lung injury shifts PCEC towards Lrg1pos subpopulations'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Lrg1
+  gene_source: text
+  reported_stat: dot plot, no statistic reported in text
+  unit_of_analysis: mice (pseudobulk) in the DE tables; cells in the dot plot
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Independent validation on a public
+    mouse BLM scRNA-seq dataset (ref 37) in gCap and aCap. At baseline Lrg1 is restricted to SV EC, PV EC, neutrophils, LCM.
+- id: truchi2025-C14
+  paper: truchi2025
+  statement: Lrg1 expression is also increased in alveolar macrophage subsets at the peak of fibrosis (bleomycin vs PBS, day 14).
+  quote: as well as in alveolar macrophages subsets
+  location: Supp. Fig. S3B
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Lrg1
+  gene_source: text
+  reported_stat: dot plot, no statistic in text
+  unit_of_analysis: mice (pseudobulk)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. '
+- id: truchi2025-C15
+  paper: truchi2025
+  statement: 'Lrg1 expression in gCap, aCap and arterial EC peaks later in old than young mice: higher at day 28 in old versus young bleomycin lungs.'
+  quote: Lrg1 expression peak was time-shifted at day 28
+  location: Supp. Fig. S3E
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap; aCap; arterial EC
+  claim_type: de_gene
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes:
+  - Lrg1
+  gene_source: text
+  reported_stat: no statistic in text; n=3 mice per group
+  unit_of_analysis: mice (pseudobulk)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. The kinetics are described as similar
+    in most other subpopulations. Day 14 is expected lower in old; text states only the shift to day 28.
+- id: truchi2025-C16
+  paper: truchi2025
+  statement: Receptors Ackr3, Il1r1, Itgb1, Nrp2, Scarb1, Sdc4, Tgfbr2 and the metalloprotease Mmp14 are upregulated in gCap of bleomycin versus PBS lungs.
+  quote: Ackr3, Il1r1, Itgb1, Nrp2, Scarb1, Sdc4 and Tgfbr2 were all upregulated
+  location: Supp. Fig. S5B,C; Results 'Lrg1pos PCEC signaling is associated with vascular remodeling'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: up
+  comparison: bleomycin vs PBS (gCap, day 14/28)
+  genes:
+  - Ackr3
+  - Il1r1
+  - Itgb1
+  - Nrp2
+  - Scarb1
+  - Sdc4
+  - Tgfbr2
+  - Mmp14
+  gene_source: Supplementary Table S3 (BLM vs PBS DEGs per population)
+  reported_stat: adjusted p<0.05, DESeq2
+  unit_of_analysis: mice (pseudobulk per mouse)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Mmp14 upregulation is a separate sentence
+    (''validated the upregulation of Mmp14 in BLM-treated gCap''). BLM pseudobulks: day 14 and 28.'
+- id: truchi2025-C17
+  paper: truchi2025
+  statement: Bmpr2, Tgfbr3 and Smad6 are downregulated in gCap of bleomycin versus PBS lungs, suggesting inhibition of BMP9-mediated quiescence signalling.
+  quote: Bmpr2 and Tgfbr3 were downregulated in BLM-treated compared to control gCap
+  location: Supp. Fig. S5B,C
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: down
+  comparison: bleomycin vs PBS (gCap, day 14/28)
+  genes:
+  - Bmpr2
+  - Tgfbr3
+  - Smad6
+  gene_source: Supplementary Table S3
+  reported_stat: adjusted p<0.05, DESeq2
+  unit_of_analysis: mice (pseudobulk per mouse)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Smad6 downregulation is a separate
+    sentence ('Smad6 was significantly downregulated in BLM-treated gCap'). Acvrl1, Eng, Id1 show a similar trend only.
+- id: truchi2025-C18
+  paper: truchi2025
+  statement: Lrg1pos PCEC subpopulations share an angiogenesis-associated programme (ECM-associated genes, transcription factors, cytokines and receptors) after bleomycin.
+  quote: Expression of markers associated with angiogenesis was shared by all three Lrg1pos PCEC subpopulations
+  location: Fig. 3A-D; Results 'Lrg1pos PCEC signaling is associated with vascular remodeling'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap; sCap
+  claim_type: de_pathway
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Hif1a
+  - Sox17
+  - Vegfa
+  - Lrg1
+  - Col4a1
+  - Col4a2
+  - Sparc
+  - Cd34
+  - Emp1
+  gene_source: Table 1 and Table 2; Fig. 3D gene lists; IPA of Supplementary Table S3
+  reported_stat: IPA right-tailed Fisher test, BH
+  unit_of_analysis: mice (DE) ; IPA on marker lists
+  method: IPA on DESeq2 markers
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Pathway names (mTOR, TGF-beta, ILK,
+    wound healing, angiogenesis) come from IPA on marker lists; a gene set for the test must be built from Table 1 and Supplementary Table S3.
+- id: truchi2025-C19
+  paper: truchi2025
+  statement: Hypoxia-regulated genes are elevated in Lrg1pos PCEC after bleomycin, strongest in Lrg1pos aCap.
+  quote: elevated expression of hypoxia-regulated genes with Lrg1pos aCap showing the strongest signature
+  location: Fig. 3C; Results 'Lrg1pos PCEC signaling is associated with vascular remodeling'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos aCap; Lrg1pos gCap
+  claim_type: de_pathway
+  direction: up
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Hif1a
+  - Epas1
+  - Sox17
+  - Vegfa
+  gene_source: Fig. 3C gene list (not in text)
+  reported_stat: dot plot
+  unit_of_analysis: cells (dot plot)
+  method: descriptive
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Hif1a, Sox17 and Vegfa validated by
+    RNAscope FISH in Lrg1pos gCap in young day 14 BLM (Fig. 3E).
+- id: truchi2025-C20
+  paper: truchi2025
+  statement: Ligands such as Vegfa and Cxcl12 are predicted to signal in an autocrine manner to Lrg1pos PCEC, together with ligands from macrophages, neutrophils, mast cells and alveolar epithelial and
+    mesenchymal cells.
+  quote: Vegfa and Cxcl12 ligands were among the top predicted ligands
+  location: Fig. 3F,G; Supp. Fig. S5A
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap; sCap
+  claim_type: communication
+  direction: exists
+  comparison: bleomycin vs PBS at day 14
+  genes:
+  - Vegfa
+  - Cxcl12
+  - Fgf2
+  - Il1b
+  - Tgfb1
+  - Apoe
+  - Bmp4
+  - Adam17
+  - Hgf
+  - Bmpr2
+  - Tgfbr2
+  - Tgfb3
+  - Fgfr1
+  - Fgfr3
+  gene_source: Supp. Fig. S5A; Fig. 3F
+  reported_stat: NicheNet ligand activity
+  unit_of_analysis: cells
+  method: NicheNet
+  testable_with: rna
+  test_template: communication_liana
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Prediction only; no functional test
+    in vivo. Fgfr1 and Fgfr3 more specific to Lrg1pos aCap.
+- id: truchi2025-C21
+  paper: truchi2025
+  statement: In human IPF (re-analysed Habermann atlas), COL15A1pos sCap and SV EC are more abundant than in control lungs.
+  quote: increase of both COL15A1pos sCap and SV EC
+  location: Fig. 2I-L; Results 'Lung injury shifts PCEC towards Lrg1pos subpopulations'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap; SV EC
+  claim_type: composition
+  direction: up
+  comparison: IPF vs control
+  genes:
+  - COL15A1
+  - ACKR1
+  - VWA1
+  - APLNR
+  gene_source: Table 1 human equivalents; Fig. 2J,K
+  reported_stat: n=? donors in the Habermann subset (IPF vs normal); IF in n=5
+  unit_of_analysis: donors
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Human data re-analysed (Habermann IPF Cell Atlas, ref 36, IPF vs normal cells only; 25,816 cells after subsampling). Same edgeR approach as mouse. Immunofluorescence for COL15A1 in IPF vs normal
+    tissue (Fig. 2L).
+- id: truchi2025-C22
+  paper: truchi2025
+  statement: LRG1 is only weakly expressed in human IPF systemic EC and almost absent in IPF gCap and aCap, unlike the mouse bleomycin response (no LRG1 induction in IPF capillary EC).
+  quote: almost no expression in either gCap or aCap from IPF samples
+  location: Fig. 2J; Discussion (limitations)
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: IPF vs control
+  genes:
+  - LRG1
+  gene_source: text
+  reported_stat: dot plot
+  unit_of_analysis: donors (pseudobulk)
+  method: descriptive
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Human data re-analysed (Habermann atlas). Authors conclude LRG1 is not a relevant vascular marker of IPF; null-type claim (no up-regulation in gCap/aCap), checkable as LRG1 IPF vs control in endothelial
+    classes.
+- id: truchi2025-C23
+  paper: truchi2025
+  statement: A conserved pathological signature of 505 genes, including pro-angiogenic genes, is modulated in sCap in both bleomycin mouse and IPF lungs, with up-regulated Col15a1/COL15A1, Aplnr, Cd34,
+    Hif1a, Col4a1, Col4a2 and Gja1.
+  quote: a common modulation of 505 genes
+  location: Fig. 3H; Table 2; Supplementary Table S6
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap
+  claim_type: de_gene
+  direction: up
+  comparison: bleomycin vs PBS (mouse) and IPF vs control (human)
+  genes:
+  - COL15A1
+  - APLNR
+  - BDKRB2
+  - CD34
+  - COL4A1
+  - COL4A2
+  - GJA1
+  - HIF1A
+  - COL18A1
+  - ADAMTS7
+  - BACE2
+  gene_source: Table 2 (commonly regulated genes, sCap); Supplementary Table S6
+  reported_stat: 505 commonly modulated genes
+  unit_of_analysis: mice / donors (pseudobulk)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Human side re-analysed from Habermann
+    IPF atlas; control sCap pseudobulk built from physiological gCap per donor, an unusual construction. Gene list in Table 2 gives direction per gene (full table in text).
+- id: truchi2025-C24
+  paper: truchi2025
+  statement: The same sCap signature shows conserved down-regulation, including FOXF1, SMAD6, GATA2, EPAS1 and BMP9-signalling genes, in bleomycin mouse and IPF lungs.
+  quote: common inhibition of multiple transcription factors, including FOXF1, SMAD6 and GATA2
+  location: Fig. 3H; Table 2
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap
+  claim_type: de_gene
+  direction: down
+  comparison: bleomycin vs PBS (mouse) and IPF vs control (human)
+  genes:
+  - FOXF1
+  - SMAD6
+  - GATA2
+  - EPAS1
+  - ACKR4
+  - ADRB2
+  - CEBPB
+  gene_source: Table 2; Supplementary Table S6
+  reported_stat: common DEGs
+  unit_of_analysis: mice / donors (pseudobulk)
+  method: pseudobulk per mouse, DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. As C23; downregulated entries of Table
+    2.
+- id: truchi2025-C25
+  paper: truchi2025
+  statement: The abundance of Lrg1pos gCap, Lrg1pos aCap, sCap, proliferating EC and SV EC is lower in old than young mice at day 14 after bleomycin, because their peak is delayed.
+  quote: a sharp increase of their abundances at D14 post BLM instillation
+  location: Fig. 4A; Results 'Lrg1pos PCEC dynamics are delayed in fibrotic aged mouse lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap; sCap; Prolif. EC; SV EC
+  claim_type: composition
+  direction: down
+  comparison: aged vs young bleomycin at day 14
+  genes:
+  - Lrg1
+  - Col15a1
+  - Mki67
+  gene_source: Table 1
+  reported_stat: n=3 mice per group; no p-values in text
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. The text says young mice have a sharp
+    rise at D14; old mice peak at D28 and appear weaker. The day-14 old-versus-young direction is inferred from this and from Fig. 4A.
+- id: truchi2025-C26
+  paper: truchi2025
+  statement: The abundance of Lrg1pos gCap, Lrg1pos aCap, sCap, proliferating EC and SV EC peaks at day 28 in old mice, so it is higher in old than young mice at day 28 after bleomycin.
+  quote: the abundance peak of these populations was systematically delayed at D28
+  location: Fig. 4A,D; Results 'Lrg1pos PCEC dynamics are delayed in fibrotic aged mouse lungs'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: Lrg1pos gCap; Lrg1pos aCap; sCap; Prolif. EC; SV EC
+  claim_type: composition
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes:
+  - Lrg1
+  - Col15a1
+  - Aplnr
+  - Ednrb
+  gene_source: Table 1
+  reported_stat: n=3 mice per group; FISH replicated in independent cohorts (3 fields per mouse)
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Authors add that the old peak appears
+    weaker than the young day-14 peak; the direction here is for the same day (28). FISH of Lrg1/Aplnr and Lrg1/Ednrb cells confirms persistence at day 28 and 60 in old mice.
+- id: truchi2025-C27
+  paper: truchi2025
+  statement: PV EC and arterial EC abundances rise at day 14 in young but not in old bleomycin mice.
+  quote: PV EC and Arterial EC abundances in young mice at D14 but not in old
+  location: Fig. 4A
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: PV EC; Arterial EC
+  claim_type: composition
+  direction: down
+  comparison: aged vs young bleomycin at day 14
+  genes: []
+  gene_source: Supplementary Table S2 (cluster markers)
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. '
+- id: truchi2025-C28
+  paper: truchi2025
+  statement: gCap and aCap relative frequencies stay unchanged after bleomycin compared with physiological condition (no difference claim); injury induces neovascularisation reflected by proliferating EC.
+  quote: the relative frequencies of both gCap and aCap remained the same than in physiological condition
+  location: Fig. 4A; Results 'Lrg1pos PCEC dynamics are delayed in fibrotic aged mouse lungs'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap; aCap
+  claim_type: composition
+  direction: NA
+  comparison: bleomycin vs PBS along the time course (day 14, 28, 60)
+  genes: []
+  gene_source: Supplementary Table S2 (cluster markers)
+  reported_stat: n=3 mice per group
+  unit_of_analysis: mice
+  method: edgeR NB GLM quasi-likelihood F-test on per-mouse cell proportions (BH)
+  testable_with: rna
+  test_template: composition_donor
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. No-difference claim: gCap and aCap
+    shares unchanged (Lrg1pos subpopulations excluded). Whether Lrg1pos gCap/aCap are pooled into gCap/aCap in this statement is not explicit.'
+- id: truchi2025-C29
+  paper: truchi2025
+  statement: A gene-level bleomycin-induced fibrosis score in gCap and aCap is higher at day 28 in old than young mice, confirming the delayed dynamics.
+  quote: We confirmed these observations at the gene-level by calculating a score
+  location: Fig. 4B; Supp. Fig. S6A-H
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap; aCap
+  claim_type: de_pathway
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes: []
+  gene_source: 'Genes up in BLM vs PBS per population (adj p<0.05, log2FC>0.5, baseMean>10 gCap / >5 aCap): Supplementary Table S3'
+  reported_stat: AddModuleScore, Wilcoxon between age groups
+  unit_of_analysis: cells (Wilcoxon on cell scores)
+  method: AddModuleScore; Wilcoxon
+  testable_with: rna
+  test_template: geneset_shift
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Test treats cells as independent; replicate
+    with per-mouse mean scores. The day-14 direction (lower in old) is implied by the delayed dynamics.
+- id: truchi2025-C30
+  paper: truchi2025
+  statement: Col15a1 expression in endothelium is elevated at day 28 and day 60 in old bleomycin lungs but returns to baseline by day 28 in young lungs.
+  quote: in old mice we still observed its expression at day 28 and day 60
+  location: Fig. 4C
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: aged vs young bleomycin at day 28
+  genes:
+  - Col15a1
+  gene_source: text
+  reported_stat: RNA FISH, qualitative
+  unit_of_analysis: mice (n=3)
+  method: in situ hybridisation
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Readout is RNA FISH in independent
+    cohorts; scRNA-seq Col15a1 pseudobulk in endothelial classes can retest it.
+- id: truchi2025-C31
+  paper: truchi2025
+  statement: In bleomycin lungs, old gCap show a pro-inflammatory signature (MHC class II genes, Cd74, H2-Ab1, Cd52, Gbp4) compared with young gCap.
+  quote: an enriched pro-inflammatory signature in old gCap
+  location: Fig. 5A,B,C; Supplementary Table S4
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: up
+  comparison: aged vs young bleomycin at day 14 and 28 pooled
+  genes:
+  - Cd74
+  - Cd52
+  - Gbp4
+  - H2-Ab1
+  gene_source: Supplementary Table S4 (old vs young gCap, fibrotic)
+  reported_stat: DESeq2 adj p<0.05, |log2FC|>0.5, baseMean>5; 6 young and 6 old pseudobulks
+  unit_of_analysis: mice (pseudobulk per mouse and day)
+  method: DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Pseudobulk pools gCap and Lrg1pos gCap
+    within mouse at days 14 and 28; Cd74 co-localisation with Lrg1 by RNAscope.
+- id: truchi2025-C32
+  paper: truchi2025
+  statement: In bleomycin lungs, young gCap express more of the vascular-homeostasis transcription factors Klf2, Klf10 and Peg3 than old gCap.
+  quote: in young gCap an enrichment of transcription factors associated with vascular homeostasis and repair
+  location: Fig. 5B; Supplementary Table S4
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: down
+  comparison: aged vs young bleomycin at day 14 and 28 pooled
+  genes:
+  - Klf2
+  - Klf10
+  - Peg3
+  gene_source: Supplementary Table S4
+  reported_stat: DESeq2 adj p<0.05
+  unit_of_analysis: mice (pseudobulk)
+  method: DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age (young/old), day (14/28/60), treatment (BLM/PBS) per mouse
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Direction relative to aged: lower
+    in old.'
+- id: truchi2025-C33
+  paper: truchi2025
+  statement: In PBS control lungs, old gCap show up-regulated inflammatory, immune response, ECM organisation and IPF-signalling programmes compared with young gCap.
+  quote: ECM organization and IPF signaling pathway in aged mice
+  location: Fig. 5D-F; Supplementary Table S5
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_pathway
+  direction: up
+  comparison: aged vs young PBS
+  genes: []
+  gene_source: Supplementary Table S5 (old vs young gCap, PBS); Fig. 5F pathway terms
+  reported_stat: DESeq2 adj p<0.05, |log2FC|>0.5; 9 vs 9 pseudobulks (days 14, 28, 60 pooled)
+  unit_of_analysis: mice (pseudobulk)
+  method: DESeq2 Wald test, BH; functional enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: age in non-fibrotic control mice
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Control gCap include all PBS days (day
+    14, 28, 60). Gene sets need to be built from Supplementary Table S5.
+- id: truchi2025-C34
+  paper: truchi2025
+  statement: Old gCap in PBS control lungs overexpress macrovascular genes Vwf, Slc6a2, Prss23 and Plat compared with young gCap.
+  quote: old gCap overexpressed Vwf, Slc6a2, Prss23 and Plat
+  location: Fig. 5D,E
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: up
+  comparison: aged vs young PBS
+  genes:
+  - Vwf
+  - Slc6a2
+  - Prss23
+  - Plat
+  gene_source: Supplementary Table S5
+  reported_stat: DESeq2 adj p<0.05; 9 pseudobulks per age
+  unit_of_analysis: mice (pseudobulk)
+  method: DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age in control mice
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. '
+- id: truchi2025-C35
+  paper: truchi2025
+  statement: Aplnr expression is decreased in old compared with young gCap in PBS control lungs.
+  quote: decrease in Aplnr expression compared to young gCap
+  location: Fig. 5E,F
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: down
+  comparison: aged vs young PBS
+  genes:
+  - Aplnr
+  gene_source: Supplementary Table S5
+  reported_stat: DESeq2 adj p<0.05
+  unit_of_analysis: mice (pseudobulk)
+  method: DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age in control mice
+  notes: mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Authors also predict reduced apelin
+    signalling in old gCap.
+- id: truchi2025-C36
+  paper: truchi2025
+  statement: Part of the ageing signature of PBS gCap (21 genes including Lrg1, Col15a1, Ntrk2, Ndrg1, Ankrd37) is also up-regulated by bleomycin, so old control gCap resemble an injury-activated state.
+  quote: this aging signature contained 21 genes significantly deregulated in gCap following BLM challenge
+  location: Fig. 5G
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: gCap
+  claim_type: de_gene
+  direction: up
+  comparison: aged vs young PBS
+  genes:
+  - Lrg1
+  - Col15a1
+  - Ntrk2
+  - Ndrg1
+  - Ankrd37
+  gene_source: Fig. 5G (21 genes); Supplementary Tables S3 and S5
+  reported_stat: log2FC age (PBS) vs log2FC bleomycin (gCap); 21 genes
+  unit_of_analysis: mice (pseudobulk)
+  method: DESeq2 Wald test, BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: age in control mice
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Quote trimmed: ''this aging signature
+    contained 21 genes significantly deregulated''. Joint direction: up in old vs young PBS and up in BLM vs PBS.'
+- id: truchi2025-C37
+  paper: truchi2025
+  statement: 'RNA velocity places sCap, Lrg1pos gCap and physiological gCap on one trajectory: sCap initiate a differentiation process, passing through Lrg1pos gCap before ending as physiological gCap (young
+    day 14; the same in old day 28).'
+  quote: transiting through Lrg1pos gCap before ending up to physiological gCap
+  location: Fig. 6A-D; Supp. Fig. S7A
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Endothelial
+  cell_state: sCap; Lrg1pos gCap; gCap
+  claim_type: trajectory
+  direction: exists
+  comparison: along RNA-velocity latent time (bleomycin and PBS lungs, young day 14 and old day 28)
+  genes:
+  - Smad1
+  - Sparc
+  - Col4a1
+  - Ndrg1
+  - Igfbp7
+  - Ackr3
+  - Emp1
+  - Cmah
+  - Vwf
+  - Smad7
+  - Npr3
+  - Hpgd
+  - Clec1a
+  - Bmp6
+  - Itga1
+  gene_source: text; Fig. 6C,D heatmaps
+  reported_stat: generalized RNA velocity, latent time
+  unit_of_analysis: cells
+  method: generalised RNA velocity, diffusion map
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: 'mouse; bleomycin (BLM) aerosolised, male C57BL/6, young 7 weeks vs old 18 months, whole-lung scRNA-seq with cell hashing, n=3 mice per age x treatment x day. Computed on one time point per age
+    (3 BLM and 3 PBS mice). Genes: decreasing Smad1, Sparc, Col4a1, Ndrg1, Igfbp7; transient Ackr3, Emp1, Cmah, Vwf, Smad7; increasing Npr3, Hpgd, Clec1a, Bmp6, Itga1. Needs spliced/unspliced counts.'
+- id: truchi2025-C38
+  paper: truchi2025
+  statement: LRG1 expression in endothelial cells shifts TGF-beta signalling from SMAD2/3 towards SMAD1/5 and raises VEGF and sprouting (in vitro, HMEC1 and primary human lung microvascular EC).
+  quote: LRG1 expression preferentially promoted SMAD1/5 phosphorylation
+  location: Supp. Fig. S4A-E
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: LRG1 overexpression vs control
+  genes: []
+  gene_source: text
+  reported_stat: western blot, VEGF qPCR, spheroid sprouting
+  unit_of_analysis: in vitro cultures
+  method: in vitro overexpression
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Human cell lines, protein and functional assays only; no RNA claim in a patient or mouse dataset.

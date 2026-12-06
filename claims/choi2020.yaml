@@ -1,0 +1,766 @@
+- id: choi2020-C01
+  paper: choi2020
+  statement: Lineage-labeled AT2 cells of bleomycin-injured mouse lung contain a distinct AT2-derived population, damage-associated transient progenitors (DATPs), that is absent in uninjured lung and present
+    on day 14.
+  quote: a distinct AT2-lineage population, damage-associated transient progenitors (DATPs)
+  location: Fig. 1b,c; Abstract; Results 'Reprograming of AT2 Cells during Alveolar Regeneration after Tissue Injury'
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: bleomycin day 14 vs PBS
+  genes:
+  - Cldn4
+  - Krt8
+  - Ndrg1
+  - Sprr1a
+  gene_source: text; Fig. 1D, Figure S1C (cluster markers)
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells (clusters), no donor-level statistics
+  method: Seurat/Scanpy clustering of lineage-labeled cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: DATP markers
+  notes: mouse; bleomycin day 14 vs PBS (day-28 recovery in C11). Only AT2-lineage cells were sequenced so shares are among lineage-labeled cells. Called transition progenitors in Results and transient
+    progenitors in the Abstract.
+- id: choi2020-C02
+  paper: choi2020
+  statement: DATPs are marked by Cldn4, Krt8, Ndrg1, Sprr1a and AW112010.
+  quote: DATPs expressed specific markers such as Cldn4, Krt8, Ndrg1, Sprr1a, and AW112010
+  location: Fig. 1d; Figure S1C
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: state_existence
+  direction: exists
+  comparison: DATPs vs other AT2-lineage clusters
+  genes:
+  - Cldn4
+  - Krt8
+  - Ndrg1
+  - Sprr1a
+  - AW112010
+  gene_source: text; Figure S1C heatmap
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: cluster marker detection
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells. AW112010 has no human ortholog name.
+- id: choi2020-C03
+  paper: choi2020
+  statement: DATPs share features of the AT1 lineage but express canonical AT1 markers Pdpn, Hopx and Cav-1 at much lower levels than mature AT1 cells.
+  quote: much lower expression of canonical AT1 markers, including Pdpn, Hopx, and Cav-1
+  location: Fig. 1d; Figure S1C
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_gene
+  direction: down
+  comparison: DATPs vs mature AT1 cells
+  genes:
+  - Pdpn
+  - Hopx
+  - Cav1
+  gene_source: text; Figure S1C
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: cluster marker comparison
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells. Cav-1 is Cav1.
+- id: choi2020-C04
+  paper: choi2020
+  statement: DATPs are enriched for p53 signalling genes (Trp53, Mdm2, Ccnd1, Gdf15).
+  quote: p53 signaling (e.g., Trp53, Mdm2, Ccnd1, and Gdf15)
+  location: Figure S1D; Results 'Reprograming of AT2 Cells'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_pathway
+  direction: up
+  comparison: DATPs vs other AT2-lineage clusters
+  genes:
+  - Trp53
+  - Mdm2
+  - Ccnd1
+  - Gdf15
+  gene_source: text; Figure S1D GO terms
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: GO enrichment of cluster genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C05
+  paper: choi2020
+  statement: DATPs are enriched for inhibitors of proliferation (Cdkn1a, Cdkn2a).
+  quote: inhibition of proliferation (e.g., Cdkn1a and Cdkn2a)
+  location: Figure S1D
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_gene
+  direction: up
+  comparison: DATPs vs other AT2-lineage clusters
+  genes:
+  - Cdkn1a
+  - Cdkn2a
+  gene_source: text; Figure S1D
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: GO enrichment of cluster genes
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C06
+  paper: choi2020
+  statement: DATPs are enriched for hypoxia genes (Hif1a, Ndrg1).
+  quote: hypoxia (Hif1a and Ndrg1)
+  location: Figure S1D; Fig. 4f
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_pathway
+  direction: up
+  comparison: DATPs vs other AT2-lineage clusters
+  genes:
+  - Hif1a
+  - Ndrg1
+  gene_source: text; Figure S1D
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: GO enrichment of cluster genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C07
+  paper: choi2020
+  statement: DATPs are enriched for interferon-gamma signalling genes (Ifngr1, Ly6a, Irf7, Cxcl16).
+  quote: interferon-gamma signaling pathway (e.g., Ifngr1, Ly6a/Sca-1, Irf7, and Cxcl16)
+  location: Figure S1D
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_pathway
+  direction: up
+  comparison: DATPs vs other AT2-lineage clusters
+  genes:
+  - Ifngr1
+  - Ly6a
+  - Irf7
+  - Cxcl16
+  gene_source: text; Figure S1D
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: GO enrichment of cluster genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C08
+  paper: choi2020
+  statement: Primed AT2 (pAT2) cells emerge after bleomycin as a second AT2-like state with reduced AT2 identity genes (Etv5, Abca3, Cebpa) and reduced lipid-metabolism genes (Acly, Hmgcr, Hmgcs1) relative
+    to homeostatic AT2 cells.
+  quote: lower expression of genes that are involved in the lipid metabolism shown in homeostatic AT2
+  location: Fig. 1d; Figure S1C
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: pAT2
+  claim_type: state_existence
+  direction: down
+  comparison: pAT2 vs homeostatic AT2 (hAT2), bleomycin day 14
+  genes:
+  - Etv5
+  - Abca3
+  - Cebpa
+  - Acly
+  - Hmgcr
+  - Hmgcs1
+  gene_source: text; Figure S1C
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: cluster marker comparison
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells. Direction is for the named genes in pAT2 vs hAT2; Sftpc stays comparable.
+- id: choi2020-C09
+  paper: choi2020
+  statement: pAT2 cells are enriched for inflammatory response genes (Ptges, Lcn1, Orm1, Tmem173, Ifitm2/3).
+  quote: enriched expression of genes induced by an inflammatory response, such as Ptges, Lcn1, Orm1
+  location: Fig. 1d; Figure S1C
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: pAT2
+  claim_type: de_gene
+  direction: up
+  comparison: pAT2 vs hAT2, bleomycin day 14
+  genes:
+  - Ptges
+  - Lcn1
+  - Orm1
+  - Tmem173
+  - Ifitm2
+  - Ifitm3
+  gene_source: text; Figure S1C
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: cluster marker comparison
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C10
+  paper: choi2020
+  statement: The share of homeostatic AT2 cells among lineage-labeled cells falls sharply on day 14 after bleomycin relative to PBS.
+  quote: this AT2 cluster had become dramatically reduced
+  location: Fig. 1c
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: hAT2
+  claim_type: composition
+  direction: down
+  comparison: bleomycin day 14 vs PBS
+  genes: []
+  gene_source: text; Fig. 1C
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells (cluster shares)
+  method: cluster distribution by time point
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells; lineage-labeled share, not whole-lung share.
+- id: choi2020-C11
+  paper: choi2020
+  statement: On day 28 after bleomycin, mature AT1 and homeostatic AT2 populations are increased while cAT2, pAT2 and DATPs are diminished relative to day 14, a return to homeostasis.
+  quote: substantial increases in the mature AT1 and hAT2 populations, whereas cAT2, pAT2, and DATPs
+  location: Fig. 1c; Results 'Reprograming of AT2 Cells'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: composition
+  direction: down
+  comparison: bleomycin day 28 vs day 14
+  genes: []
+  gene_source: text; Fig. 1C
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells (cluster shares)
+  method: cluster distribution by time point
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin lineage-labeled cells. Mature AT1 and hAT2 increases are part of the same sentence; pAT2 is part of the group of diminished states.
+- id: choi2020-C12
+  paper: choi2020
+  statement: Transitions along the AT2-lineage trajectory run from AT2 through pAT2 and DATPs to AT1 cells (PAGA and pseudotime), with cAT2 closest to pAT2.
+  quote: AT2 transitions into AT1 cells via pAT2 cells and DATPs
+  location: Fig. 1e,f
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: trajectory
+  direction: exists
+  comparison: AT2 to pAT2 to DATP to AT1 pseudotime, bleomycin time course
+  genes:
+  - Sftpc
+  - Cldn4
+  - Krt8
+  - Pdpn
+  - Hopx
+  gene_source: text; Fig. 1F pseudotime heatmap
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: PAGA and diffusion pseudotime (Scanpy)
+  testable_with: rna
+  test_template: trajectory
+  requires: pseudotime-ordered AT2 and AT1 cells
+  notes: mouse; bleomycin lineage-labeled cells.
+- id: choi2020-C13
+  paper: choi2020
+  statement: Interstitial macrophages increase and alveolar macrophages decrease in the lung on day 7 after bleomycin, returning to baseline by day 28.
+  quote: the number and frequency of interstitial macrophages (IMs) were increased significantly
+  location: Figure S2B-D; Results 'IL-1β Secreted from Interstitial Macrophages'
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: interstitial macrophages
+  claim_type: composition
+  direction: up
+  comparison: bleomycin day 7 vs PBS
+  genes: []
+  gene_source: text; Figure S2B-D
+  reported_stat: not reported in text
+  unit_of_analysis: mice
+  method: flow cytometry
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: mouse; bleomycin. Measured by flow cytometry, which has no modality code. The alveolar macrophage decrease is the companion statement in the same sentence and is recorded in the notes rather than
+    as a separate claim.
+- id: choi2020-C14
+  paper: choi2020
+  statement: IL-1b expression in macrophages is increased on day 14 after bleomycin and returns to homeostatic levels by day 28.
+  quote: IL-1β, which is specifically detected in macrophages, was increased on day 14 after injury
+  location: Figure S2H,I
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: bleomycin day 14 vs PBS (non-lineage-labeled cells)
+  genes:
+  - Il1b
+  gene_source: text; Figure S2H,I
+  reported_stat: not reported in text
+  unit_of_analysis: cells
+  method: scRNA-seq of non-lineage-labeled cells from the same mice
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; bleomycin, non-labeled lung cells sequenced in parallel (same GEO series as the lineage-labeled data).
+- id: choi2020-C15
+  paper: choi2020
+  statement: Il1b is highly and specifically expressed in interstitial macrophages relative to alveolar macrophages in uninjured lung.
+  quote: IL-1β is highly and specifically expressed in IMs, whereas IL-18 is enriched in AMs
+  location: Figure S2J
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: interstitial macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: interstitial vs alveolar macrophages, uninjured lung
+  genes:
+  - Il1b
+  gene_source: text; Figure S2J
+  reported_stat: not reported in text
+  unit_of_analysis: cell preparations from mice (qPCR)
+  method: qPCR on sorted IMs and AMs
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; qPCR validation.
+- id: choi2020-C16
+  paper: choi2020
+  statement: Il18 is enriched in alveolar macrophages relative to interstitial macrophages in uninjured lung.
+  quote: IL-18 is enriched in AMs
+  location: Figure S2J
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Macrophages
+  cell_state: alveolar macrophages
+  claim_type: de_gene
+  direction: up
+  comparison: alveolar vs interstitial macrophages, uninjured lung
+  genes:
+  - Il18
+  gene_source: text; Figure S2J
+  reported_stat: not reported in text
+  unit_of_analysis: cell preparations from mice (qPCR)
+  method: qPCR on sorted IMs and AMs
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; qPCR validation.
+- id: choi2020-C17
+  paper: choi2020
+  statement: IL-1b treatment of AT2 organoids raises the pAT2 fraction (to about 77%) and the DATP fraction, driving AT2 cells toward the AT1 fate.
+  quote: IL-1β treatment increased the pAT2 fraction to ∼77%
+  location: Fig. 2f-k; Results 'IL-1β Secreted from Interstitial Macrophages Triggers Reprogramming of AT2 Cells'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP; pAT2
+  claim_type: composition
+  direction: up
+  comparison: IL-1b-treated vs control organoids
+  genes:
+  - Il1b
+  - Etv5
+  - Abca3
+  - Cldn4
+  - Krt8
+  gene_source: text; GSE144468
+  reported_stat: 1,286 control and 2,584 IL-1b-treated epithelial cells
+  unit_of_analysis: organoid cells
+  method: scRNA-seq clusters, qPCR, flow cytometry (n=5)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; ex vivo organoid, cytokine perturbation; no tissue readout.
+- id: choi2020-C18
+  paper: choi2020
+  statement: 'DATPs, marked by Krt8 and Cldn4, derive from AT2 cells: about 10% of AT2-lineage cells are Krt8+ on day 14 after bleomycin and are negative for SPC and Pdpn.'
+  quote: approximately 10% of AT2 lineage-labeled cells express Krt8 on 14 days after bleomycin injury
+  location: Fig. 3a-d
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: trajectory
+  direction: exists
+  comparison: AT2 lineage (SPC-CreERT2) at day 14 after bleomycin
+  genes:
+  - Krt8
+  - Sftpc
+  - Pdpn
+  gene_source: text
+  reported_stat: n=4 sections
+  unit_of_analysis: tissue sections
+  method: lineage tracing and immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin; lineage tracing and IF.
+- id: choi2020-C19
+  paper: choi2020
+  statement: 'Ndrg1 and Krt8 lineage tracing shows DATPs give rise to AT1 cells: about 30% of AT1 cells are Ndrg1-lineage labeled on day 28, and none are labeled in PBS lungs.'
+  quote: approximately 30% of AT1 cells were lineage-labeled by Ndrg1
+  location: Fig. 3e-k; Figure S4
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: trajectory
+  direction: exists
+  comparison: Ndrg1 lineage, bleomycin day 28 vs PBS
+  genes:
+  - Ndrg1
+  - Krt8
+  gene_source: text
+  reported_stat: n=2 PBS, n=3 bleomycin sections; p<0.001
+  unit_of_analysis: tissue sections
+  method: lineage tracing, Student t-test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; bleomycin; lineage tracing.
+- id: choi2020-C20
+  paper: choi2020
+  statement: 'DATPs can dedifferentiate: a significant number of SPC+ AT2 cells are Ndrg1- or Krt8-lineage labeled on day 28, and isolated Krt8+ DATPs form organoids containing SPC+ AT2 cells.'
+  quote: a significant number of SPC+ AT2 cells were lineage-labeled by Ndrg1 and Krt8
+  location: Fig. 3j,l; Figure S4G-M
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: trajectory
+  direction: exists
+  comparison: Ndrg1/Krt8 lineage, bleomycin day 28
+  genes:
+  - Ndrg1
+  - Krt8
+  - Sftpc
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: tissue sections and organoids
+  method: lineage tracing, organoid culture
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; lineage tracing and organoid assay.
+- id: choi2020-C21
+  paper: choi2020
+  statement: Deleting the IL-1 receptor Il1r1 in AT2 cells prevents DATP generation on day 10 and reduces lineage-labeled AT1 cells on day 21 after bleomycin.
+  quote: Il1r1-deficient AT2 cells failed to differentiate into DATPs on day 10 after injury
+  location: Fig. 4a-e
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: other
+  direction: down
+  comparison: Il1r1 fl/fl vs haplodeficient AT2 cells after bleomycin
+  genes:
+  - Il1r1
+  gene_source: text
+  reported_stat: n=3 (DATPs, day 10); n=6 (AT1, day 21), sections
+  unit_of_analysis: tissue sections
+  method: immunofluorescence of lineage-labeled cells
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; conditional knockout.
+- id: choi2020-C22
+  paper: choi2020
+  statement: Il1r1 expression rises in cycling AT2 cells specifically at G2/M, where pAT2 signatures are acquired.
+  quote: Il1r1 expression was upregulated specifically in G2/M phase
+  location: Figure S5F,G
+  centrality: secondary
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: cAT2; pAT2
+  claim_type: de_gene
+  direction: up
+  comparison: G2/M vs S phase within cycling AT2 cells (bleomycin day 14)
+  genes:
+  - Il1r1
+  - Abca3
+  - Ptges
+  gene_source: text; Figure S5G
+  reported_stat: 12,086 lineage-labeled cells in 5 clusters; per-cluster shares by time point (Fig. 1B,C); mouse numbers not given in the text
+  unit_of_analysis: cells
+  method: cell-cycle-phase stratified expression
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; claim concerns cell-cycle phase inside one cell state, so there is no donor-level contrast in a case-control dataset.
+- id: choi2020-C23
+  paper: choi2020
+  statement: DATPs show higher expression of glycolysis genes (Pgk1, Pkm, Slc16a3) than other clusters.
+  quote: genes involved in the glycolysis pathway, such as Pgk1, Pkm, and Slc16a3
+  location: Fig. 4f; Results 'Hif1α Signaling Is Integral for DATP Cell Conversion'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_pathway
+  direction: up
+  comparison: DATPs vs other AT2-lineage and organoid clusters
+  genes:
+  - Pgk1
+  - Pkm
+  - Slc16a3
+  gene_source: text; Fig. 4F
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: cluster expression heatmap
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: mouse; in vivo and organoid scRNA-seq.
+- id: choi2020-C24
+  paper: choi2020
+  statement: Hif1a expression is enriched in DATPs.
+  quote: Hif1α, a critical regulator of aerobic glycolysis metabolism, was enriched in DATPs
+  location: Fig. 4f
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: de_gene
+  direction: up
+  comparison: DATPs vs other clusters
+  genes:
+  - Hif1a
+  gene_source: text; Fig. 4F
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: cluster expression heatmap
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: mouse; in vivo and organoid scRNA-seq.
+- id: choi2020-C25
+  paper: choi2020
+  statement: Inhibiting Hif1a (digoxin in organoids, Hif1a deletion in AT2 cells) impairs DATP generation and AT1 differentiation.
+  quote: Hif1α-deficient AT2 cells failed to generate DATPs on day 10 after injury
+  location: Fig. 4g-i; Figure S6
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: other
+  direction: down
+  comparison: Hif1a fl/fl vs control after bleomycin; digoxin vs vehicle in organoids
+  genes:
+  - Hif1a
+  gene_source: text
+  reported_stat: not reported in text
+  unit_of_analysis: tissue sections and organoids
+  method: immunofluorescence, organoid assays
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; pharmacological and genetic perturbation.
+- id: choi2020-C26
+  paper: choi2020
+  statement: Il1r1 lineage labels about 15% of AT2 cells in uninjured lung, rising to about 60% on day 14 after bleomycin, and about 80% of DATPs, so DATPs arise mainly from Il1r1+ AT2 cells.
+  quote: DATPs mainly originate from Il1r1+AT2 cells
+  location: Fig. 5a-j
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: Il1r1+ AT2
+  claim_type: trajectory
+  direction: exists
+  comparison: Il1r1 lineage, bleomycin day 14 vs PBS
+  genes:
+  - Il1r1
+  gene_source: text
+  reported_stat: p<0.001; three experiments
+  unit_of_analysis: tissue sections
+  method: Il1r1-CreERT2 lineage tracing
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; lineage tracing. Authors list limits of tamoxifen washout in Limitations.
+- id: choi2020-C27
+  paper: choi2020
+  statement: Il1r1+ AT2 cells have a distinct open-chromatin landscape (inflammation, IL-1 signalling, AP-1, CREB, NF-kB motifs) relative to bulk AT2 cells.
+  quote: Il1r1 expression marks epigenetically distinct AT2 cell subtypes
+  location: Fig. 6a-e; Figure S7
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: AT2
+  cell_state: Il1r1+ AT2
+  claim_type: chromatin
+  direction: enriched
+  comparison: Il1r1+ AT2 vs bulk AT2 cells (ATAC-seq)
+  genes:
+  - Il1r1
+  gene_source: GSE144598 (ATAC-seq); regions listed in Fig. 6/Figure S7
+  reported_stat: duplicates
+  unit_of_analysis: sorted populations
+  method: ATAC-seq, HOMER motifs
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; ATAC of sorted subsets, no matching dataset.
+- id: choi2020-C28
+  paper: choi2020
+  statement: In IL-1b-treated organoids AT1-like cells fail to upregulate mature AT1 markers (Aqp5, Vegfa, Cav-1, Spock2) and instead express DATP genes (Cldn4, AW112010, Lhfp), so sustained IL-1b stalls
+    DATP to AT1 maturation.
+  quote: sustained IL-1β treatment in AT2 organoids causes accumulation of DATPs
+  location: Fig. 7a-h
+  centrality: headline
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP
+  claim_type: other
+  direction: up
+  comparison: sustained IL-1b vs control organoids; rescue by withdrawal or 2-DG
+  genes:
+  - Aqp5
+  - Vegfa
+  - Cav1
+  - Spock2
+  - Cldn4
+  - Lhfp
+  gene_source: text; GSE144468
+  reported_stat: not reported
+  unit_of_analysis: organoid cells and cultures
+  method: scRNA-seq, qPCR, immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: mouse; organoid perturbation. A chronic-inflammation tissue model is not provided.
+- id: choi2020-C29
+  paper: choi2020
+  statement: KRT8+CLDN4+ DATP-like cells are present next to HTII-280+ AT2 cells in the alveolar regions of IPF lungs but not in alveoli of normal donor lungs.
+  quote: abundant KRT8+CLDN4+ DATP-like cells next to HTII-280+ AT2 cells in alveolar regions of IPF
+  location: Fig. 7i-k
+  centrality: headline
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP-like (KRT8+CLDN4+)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: IPF vs normal donor
+  genes:
+  - KRT8
+  - CLDN4
+  gene_source: text
+  reported_stat: IPF n=5, normal donors n=3 (Fig. 7 legend); no statistics
+  unit_of_analysis: patients (immunofluorescence)
+  method: immunofluorescence
+  testable_with: rna
+  test_template: composition_donor
+  requires: markers KRT8, CLDN4
+  notes: human; protein IF on tissue; the RNA test is the share of KRT8+CLDN4+ transitional cells in IPF vs control.
+- id: choi2020-C30
+  paper: choi2020
+  statement: Most markers specific to the human IPF-associated KRT17+ population (Adams, Habermann, Wu) are also highly expressed in mouse DATPs.
+  quote: most markers that are specific to KRT17+ cells were also highly expressed in DATPs
+  location: Figure S7H; Results 'Chronic Inflammation Mediated by Sustained IL-1β Levels'
+  centrality: main
+  modality: scRNA
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP; KRT17+ aberrant cells
+  claim_type: state_existence
+  direction: exists
+  comparison: DATP vs other AT2-lineage clusters, human KRT17+ markers
+  genes:
+  - KRT17
+  gene_source: marker lists of the KRT17+ population from Adams 2019 / Habermann 2019 (Figure S7H)
+  reported_stat: not reported
+  unit_of_analysis: cells
+  method: marker overlap between published human clusters and mouse DATPs
+  testable_with: rna
+  test_template: state_signature
+  requires: KRT17+ marker list
+  notes: mouse, cross-species; uses published marker lists from other studies as the reference.
+- id: choi2020-C31
+  paper: choi2020
+  statement: DATP-like KRT8+CLDN4+ cells also occur within lung adenocarcinoma tumours in patient samples.
+  quote: KRT8+CLDN4+ DATP-like cells can be observed within the tumor in patient tissue samples
+  location: Figure S7I
+  centrality: secondary
+  modality: imaging
+  region: lung
+  cell_type: Transitional epithelial
+  cell_state: DATP-like (KRT8+CLDN4+)
+  claim_type: state_existence
+  direction: exists
+  comparison: lung adenocarcinoma tumour tissue
+  genes:
+  - KRT8
+  - CLDN4
+  gene_source: text
+  reported_stat: not reported
+  unit_of_analysis: patient samples (immunofluorescence)
+  method: immunofluorescence
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: human; tumour tissue, outside the fibrosis scope.
