@@ -78,6 +78,8 @@ examples = ["Do SPP1+ macrophages expand in IPF?", "Which claims about KRT5-/KRT
             "Do Krt8+ transitional cells expand after bleomycin?", "Which claims were contradicted when re-tested?"]
 ask_placeholder = "Ask a question about lung fibrosis, e.g. what happens to alveolar macrophages?"
 stop_words = ["ipf", "ild", "fibrosis", "lung", "pulmonary"]
+dataset_kind = "single-cell, single-nucleus and spatial"
+data_note = "Human datasets are explant, donor, biopsy, bronchoalveolar lavage and blood samples; mouse datasets are whole lungs or sorted lung cells after bleomycin or other injury. Ancestry is rarely reported, so the human conclusions mostly describe cohorts of unknown or predominantly European ancestry."
 
 [paths]
 # Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)
