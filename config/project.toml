@@ -11,7 +11,7 @@ server_name = "lung-fibrosis-claims"
 licence = "CC BY 4.0 (data and text); code Apache-2.0"
 env_prefix = "LUNG_FIBROSIS_CLAIMS"
 # The oktopy version this project was made and checked with (oktopy warns when another version runs it)
-oktopy = "0.4.0"
+oktopy = "0.5.0"
 
 [server]
 # The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
