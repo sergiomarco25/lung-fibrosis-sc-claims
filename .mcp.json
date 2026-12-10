@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lung-fibrosis-claims": {
+      "type": "stdio",
+      "command": "oktopy",
+      "args": ["serve"],
+      "env": {
+        "LUNG_FIBROSIS_CLAIMS_STORE_DB": "claims/store/claim_store.sqlite"
+      }
+    }
+  }
+}

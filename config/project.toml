@@ -16,7 +16,7 @@ oktopy = "0.5.1"
 [server]
 # The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
 instructions = "server_instructions.md"
-examples = { claim = "example2024-C01", finding = "F-example", statement = "CS01", gene = "GENE1", cell = "All", region = "multiple", dataset = "example2024", background = "BG-example", paper = "example2024", cell_types = "All", regions = "multiple" }
+examples = { claim = "adams2020-C07", finding = "F-example", statement = "CS-H11", gene = "SPP1", cell = "AT2", region = "lung", dataset = "adams2020", background = "BG-example", paper = "adams2020", cell_types = "AT2, Transitional epithelial", regions = "lung" }
 
 [claims]
 # Papers whose claims were made on another paper's cohort: paper id -> dataset id

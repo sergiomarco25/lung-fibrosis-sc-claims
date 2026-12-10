@@ -18,6 +18,52 @@ fields: Parkinson's disease (https://github.com/sergiomarco25/pd-sc-claims) and 
   its rating and its re-tests, the datasets, genes and a knowledge graph.
 - Ask: open an issue with the question form.
 - Results, the effort it took and the choices made: `EFFORT.md`; round 4 (subpopulations): `reports/states/README.md`.
+- Use it in Claude: the MCP server below.
+
+## Use it in Claude
+The atlas (https://sergiomarco25.github.io/lung-fibrosis-sc-claims/) is for reading; the MCP server lets Claude (or
+any MCP client) answer questions from the same claim store and cite claim and statement ids. The server needs no
+data download: the store is in this repository (`claims/store/claim_store.sqlite`), and the server uses only the
+Python standard library (3.9 or later).
+
+```bash
+git clone https://github.com/sergiomarco25/lung-fibrosis-sc-claims
+cd lung-fibrosis-sc-claims
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt   # oktopy at the pinned version (needs git)
+```
+
+**Claude Code.** `.mcp.json` declares the server, so starting `claude` in this folder with the venv active offers it
+(accept "lung-fibrosis-claims" when asked). To add it by hand instead, run in this folder:
+
+```bash
+claude mcp add lung-fibrosis-claims -e LUNG_FIBROSIS_CLAIMS_STORE_DB="$PWD/claims/store/claim_store.sqlite" -- "$PWD/.venv/bin/oktopy" --project "$PWD" serve
+```
+
+**Claude Desktop.** Add to `claude_desktop_config.json` (Settings > Developer > Edit Config), with `/path/to` replaced
+by the folder you cloned into, then restart Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "lung-fibrosis-claims": {
+      "command": "/path/to/lung-fibrosis-sc-claims/.venv/bin/oktopy",
+      "args": ["--project", "/path/to/lung-fibrosis-sc-claims", "serve"],
+      "env": {"LUNG_FIBROSIS_CLAIMS_STORE_DB": "/path/to/lung-fibrosis-sc-claims/claims/store/claim_store.sqlite"}
+    }
+  }
+}
+```
+
+Questions to try:
+- "Do SPP1+ macrophages expand in IPF lungs, and in which datasets was that tested?"
+- "Which claims about KRT5-/KRT17+ aberrant basaloid cells hold up, and with what certainty?"
+- "What carries over from the bleomycin mouse model to human IPF, and what does not?"
+- "Which claims are contradicted, and why?"
+
+The server reads the store only; its one writing tool, `add_question`, appends a question to `claims/questions.yaml`
+in your clone (set `LUNG_FIBROSIS_CLAIMS_MCP_READONLY=1` to turn it off). After `oktopy store` in a full run, copy
+the new `results/store/claim_store.sqlite` (path: `oktopy config --show`) to `claims/store/` to update it.
 
 ## Status (round 4, 2026-12-04)
 
