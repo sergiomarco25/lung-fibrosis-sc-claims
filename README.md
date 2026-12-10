@@ -10,7 +10,7 @@ move as these are fixed.
 A claim store for one field: published conclusions extracted as structured claims (`claims/<paper>.yaml`), re-tested
 in every harmonised dataset of their species, rated for certainty (`claims/RATING.md`) and served to people and AI
 tools. Made with `oktopy new` on 2026-12-03; the engine is the `oktopy` package
-(https://github.com/sergiomarco25/oktopy), pinned in `requirements.txt` and `[project] oktopy` (0.5.0). Sister
+(https://github.com/sergiomarco25/oktopy), pinned in `requirements.txt` and `[project] oktopy` (0.5.1). Sister
 fields: Parkinson's disease (https://github.com/sergiomarco25/pd-sc-claims) and Alzheimer's disease
 (https://github.com/sergiomarco25/ad-sc-claims).
 
