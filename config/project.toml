@@ -11,7 +11,7 @@ server_name = "lung-fibrosis-claims"
 licence = "CC BY 4.0 (data and text); code Apache-2.0"
 env_prefix = "LUNG_FIBROSIS_CLAIMS"
 # The oktopy version this project was made and checked with (oktopy warns when another version runs it)
-oktopy = "0.5.1"
+oktopy = "0.6.0"
 
 [server]
 # The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
@@ -61,6 +61,26 @@ match_species = true
 states = true
 # Claims with the contrast "sex" are tested within each sex (claims/CURATED_TESTS.md); none: not testable
 # sex = { column = "sex", contrast = "case_vs_control" }
+
+[tests.cross_species]
+# Context only, never in the rating (oktopy 0.6.0, 2026-12-10, the user's choice): each claim is also tested in the
+# other species' datasets on the counterpart comparison below. Claims with the contrast "within" keep it; claims
+# with any other contrast (stage, ageing, nintedanib, silica, I73T) have no counterpart and are not tested.
+# Genes match by symbol, case-insensitively (SPP1 -> Spp1). To review: bleomycin days 10-28 as the model of fibrotic
+# ILD and IPF.
+contrasts = { IPF_vs_control = "bleo_fibrotic_vs_control", ILD_vs_control = "bleo_fibrotic_vs_control", bleo_fibrotic_vs_control = "IPF_vs_control" }
+
+[groups]
+# Each claim's result per group of datasets and whether the groups differ (oktopy.groups, context only).
+# name = column of inventory/datasets.tsv; "region" = the regions each test used.
+by = { species = "species", tissue = "region", assay = "modality" }
+
+[groups.labels.assay]
+# regular expression -> group label, first match wins
+"Xenium|CosMx" = "imaging panel"
+"sorted" = "scRNA, sorted cells"
+"snRNA" = "snRNA"
+"sc|sci" = "scRNA"
 
 [atlas]
 # The atlas page (oktopy atlas -> reports/atlas.html); every key is optional (oktopy.atlas):

@@ -10,12 +10,16 @@ move as these are fixed.
 A claim store for one field: published conclusions extracted as structured claims (`claims/<paper>.yaml`), re-tested
 in every harmonised dataset of their species, rated for certainty (`claims/RATING.md`) and served to people and AI
 tools. Made with `oktopy new` on 2026-12-03; the engine is the `oktopy` package
-(https://github.com/sergiomarco25/oktopy), pinned in `requirements.txt` and `[project] oktopy` (0.5.1). Sister
+(https://github.com/sergiomarco25/oktopy), pinned in `requirements.txt` and `[project] oktopy` (0.6.0). Sister
 fields: Parkinson's disease (https://github.com/sergiomarco25/pd-sc-claims) and Alzheimer's disease
 (https://github.com/sergiomarco25/ad-sc-claims).
 
 - Browse: the atlas at https://sergiomarco25.github.io/lung-fibrosis-sc-claims/ (`docs/index.html`): every claim with
   its rating and its re-tests, the datasets, genes and a knowledge graph.
+- Compare groups: each claim's re-tests can be grouped by species, tissue and assay, each group with its own result
+  and a test of whether the groups differ (`[groups]`). Human claims are also tested in the mouse datasets and mouse
+  claims in the human ones, on the counterpart comparison (IPF or fibrotic ILD vs control <-> bleomycin days 10-28 vs
+  control; `[tests.cross_species]`). These are context only: they never change a claim's rating.
 - Ask: open an issue with the question form.
 - Results, the effort it took and the choices made: `EFFORT.md`; round 4 (subpopulations): `reports/states/README.md`.
 - Use it in Claude: the MCP server below.
