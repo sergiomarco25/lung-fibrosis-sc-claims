@@ -112,3 +112,26 @@ separable_findings = []
 private_modules = []
 
 [release.rederived_findings]
+
+[synthesis]
+# Statements over groups of claims, rated from their members, divided by stratum, and the landing narrative
+# (oktopy docs/synthesis.md). The atlas opens on the summary. Strata: first match wins; claims match when every
+# ';'-separated value of each named column is listed; the rest (human and mouse together) go to "across".
+statements = "claims/synthesis.yaml"
+narrative = "claims/narrative.md"
+across_label = "Human and mouse compared"
+[[synthesis.strata]]
+id = "human_lung"
+label = "Human lung tissue"
+claims = {organisms = ["human"], regions = ["lung", "airway", "lung_less_affected", "lung_more_affected"]}
+datasets = {organism = ["Homo sapiens"], regions = ["lung", "airway"]}
+[[synthesis.strata]]
+id = "human_fluids"
+label = "Human lavage and blood"
+claims = {organisms = ["human"], regions = ["BAL", "blood", "lung"]}
+datasets = {organism = ["Homo sapiens"], regions = ["BAL", "blood"]}
+[[synthesis.strata]]
+id = "mouse"
+label = "Mouse models"
+claims = {organisms = ["mouse"]}
+datasets = {organism = ["Mus musculus"]}
