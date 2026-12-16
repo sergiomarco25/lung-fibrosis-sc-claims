@@ -28,10 +28,18 @@ stage_available_column = "stage_available"
 staging_field = "staging"
 
 [rating]
+# 2026-12-11 (the user: verdicts felt arbitrary, one dataset could contradict a claim): verdicts from the support
+# score and its leave-one-dataset-out range (rules 3.0.0, claims/RATING.md section 7; oktopy 0.7)
+scheme = "score"
 # Test templates of each rating family (claims/RATING.md section 2)
 effect_templates = ["composition_clr", "composition_labels", "composition_clr_sex", "sex_pathology_shift", "de_genes",
-                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes"]
-pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap"]
+                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes",
+                    "design_share", "design_composition_distance", "design_neighbours", "design_measure_association",
+                    "design_pseudotime_trend", "design_pseudotime_order", "design_path_order", "design_path_trend",
+                    "design_path_gene_order", "design_donor_gene_correlation", "design_cell_gene_correlation",
+                    "design_class_ranking", "design_coexpression", "design_state_versus", "design_majority"]
+pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap",
+                     "design_existence_in_group", "design_classifier"]
 # Datasets of sorted nuclei or cells, whose composition is not tissue composition
 enriched_sort = ["serezani2026", "mayr2024", "tsukui2024", "liang2022"]
 # Datasets that may share donors: dataset -> other datasets (a caveat on the rating, not merged)
@@ -59,6 +67,10 @@ min_score_genes = 2
 match_species = true
 # Subpopulation claims tested on state labels (config/states.toml, claims/state_claims.tsv; oktopy 0.4.0, round 4)
 states = true
+# Curated design tests (oktopy.designs, 2026-12-11): claims listed in claims/design_tests.tsv (spatial niches and
+# neighbourhoods, percent pathology, the airspace pseudotime, paths between labelled states, gene-gene correlation,
+# ranking between classes, co-expression, presence in controls, a composition classifier); claims/CURATED_TESTS.md
+designs = true
 # Claims with the contrast "sex" are tested within each sex (claims/CURATED_TESTS.md); none: not testable
 # sex = { column = "sex", contrast = "case_vs_control" }
 
@@ -66,14 +78,41 @@ states = true
 # Context only, never in the rating (oktopy 0.6.0, 2026-12-10, the user's choice): each claim is also tested in the
 # other species' datasets on the counterpart comparison below. Claims with the contrast "within" keep it; claims
 # with any other contrast (stage, ageing, nintedanib, silica, I73T) have no counterpart and are not tested.
-# Genes match by symbol, case-insensitively (SPP1 -> Spp1). To review: bleomycin days 10-28 as the model of fibrotic
+# Until 2026-12-11 genes matched by symbol (SPP1 -> Spp1); now by orthologue (below). To review: bleomycin days 10-28 as the model of fibrotic
 # ILD and IPF.
-contrasts = { IPF_vs_control = "bleo_fibrotic_vs_control", ILD_vs_control = "bleo_fibrotic_vs_control", bleo_fibrotic_vs_control = "IPF_vs_control" }
+# 2026-12-11 (the user: mouse models do not all behave alike): a human claim is tested in every mouse model the data
+# hold, each kept apart (bleomycin days 10-28, silica, Sftpc I73T), and each mouse model's claims in human IPF.
+# 2026-12-11 (the user: translate genes and states from the literature, not by spelling): genes by one-to-one
+# orthologue (MGI HOM_MouseHumanSequence.rpt, downloaded 2026-12-11 with approval); states by the curated
+# counterparts in config/state_correspondence.tsv (unlisted states are not tested in the other species)
+orthology = "raw/orthology/mgi/HOM_MouseHumanSequence.rpt"
+states = "config/state_correspondence.tsv"
+# 2026-12-11 (the user: cross-species testing should show): with the support score these tests get a rating of their
+# own per target model (claims/store/claim_rating_species.tsv), shown beside each claim's own rating, never in it
+contrasts = { IPF_vs_control = ["bleo_fibrotic_vs_control", "silica_vs_control", "I73T_vs_control"], ILD_vs_control = ["bleo_fibrotic_vs_control", "silica_vs_control", "I73T_vs_control"], bleo_fibrotic_vs_control = "IPF_vs_control", silica_vs_control = "IPF_vs_control", I73T_vs_control = "IPF_vs_control" }
 
 [groups]
 # Each claim's result per group of datasets and whether the groups differ (oktopy.groups, context only).
-# name = column of inventory/datasets.tsv; "region" = the regions each test used.
-by = { species = "species", tissue = "region", assay = "modality" }
+# name = column of inventory/datasets.tsv; "region" = the regions each test used; "contrast" = the comparison each
+# test used. Mouse models and human diseases are kept apart (2026-12-11): "model" is the dataset's model or disease,
+# "comparison" the comparison of each test (a dataset can hold several).
+by = { species = "species", model = "model", comparison = "contrast", tissue = "region", assay = "modality" }
+
+[groups.labels.comparison]
+"nintedanib" = "mouse: bleomycin + nintedanib"
+"aged_vs_young" = "mouse: ageing"
+"bleo_early" = "mouse: bleomycin, early (days 1-9)"
+"bleo_late" = "mouse: bleomycin, late (after day 28)"
+"bleo" = "mouse: bleomycin (days 10-28)"
+"silica" = "mouse: silica"
+"I73T" = "mouse: Sftpc I73T"
+"IPF_vs_COPD" = "human: IPF versus COPD"
+"IPF_vs_ILDother" = "human: IPF versus other ILD"
+"ILDother" = "human: other ILD"
+"IPF" = "human: IPF"
+"ILD" = "human: fibrotic ILD"
+"within" = "within cases"
+"injury_day|model_day" = "mouse: days after injury"
 
 [groups.labels.assay]
 # regular expression -> group label, first match wins
@@ -88,7 +127,10 @@ by = { species = "species", tissue = "region", assay = "modality" }
 # case_label, scope (what the records are about, for "Ask the atlas"), examples (questions), ask_placeholder,
 # stop_words, region_groups / region_group_of (columns of the data landscape), key_findings ([{label, title, text,
 # href}]), graph_start (node ids), template (a page of the project's own), extras ("module:function" adding tables)
-title = "Lung fibrosis atlas"
+# 2026-12-11: the page is not an atlas (an atlas is a reference map of cells); named a living evidence review
+title = "Lung fibrosis claims: a living evidence review"
+brand = "Lung fibrosis evidence review"
+noun = "review"
 headline = "What the single-cell studies of lung fibrosis claim, and what holds up"
 lead = "Claims of single-cell studies of human IPF and other fibrotic ILD and of mouse fibrosis models (first pass)."
 disease = "ILD"
@@ -100,6 +142,10 @@ ask_placeholder = "Ask a question about lung fibrosis, e.g. what happens to alve
 stop_words = ["ipf", "ild", "fibrosis", "lung", "pulmonary"]
 dataset_kind = "single-cell, single-nucleus and spatial"
 data_note = "Human datasets are explant, donor, biopsy, bronchoalveolar lavage and blood samples; mouse datasets are whole lungs or sorted lung cells after bleomycin or other injury. Ancestry is rarely reported, so the human conclusions mostly describe cohorts of unknown or predominantly European ancestry."
+organ = "lung"  # outline on the landing page (oktopy 0.7: lung or brain)
+# 2026-12-11: the Genes pages pool each dataset's edgeR results per gene and cell class (oktopy atlas gene_meta)
+gene_meta = ["IPF_vs_control", "bleo_fibrotic_vs_control"]
+gene_meta_labels = { IPF_vs_control = "human: IPF vs control", bleo_fibrotic_vs_control = "mouse: bleomycin vs control" }
 
 [paths]
 # Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)

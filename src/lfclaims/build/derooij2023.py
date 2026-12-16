@@ -25,7 +25,14 @@ DISEASE = {"IPF": "IPF", "control": "control"}
 PATCH = {"cap_1": "Endothelial", "cap_2": "Endothelial", "cap_CX3CL1": "Endothelial", "cap_PB": "Endothelial",
          "large_vessel": "Endothelial", "macro_alveolar": "Macrophages", "macro_alveolar_SPP1": "Macrophages",
          "macro_HS3ST2": "Macrophages", "cDC_type_1": "Dendritic cells", "cDC_type_2": "Dendritic cells",
-         "migDC": "Dendritic cells"}
+         "migDC": "Dendritic cells",
+         # 2026-12-11, marker review of the dot plot (config/harmonise.toml markers, mean log1p CP10k / % nuclei):
+         # vascular_SMC: the "vascular" rule sent them to Endothelial; ACTA2 2.0/79, MYH11 1.9/79, PDGFRB 1.6/80,
+         # PECAM1 0.2/16 -> Smooth muscle. myofibroblast: CTHRC1 0.1/5, POSTN 0.1/10, ACTA2 0.6/40, a fibroblast
+         # profile (COL1A2 1.2/67, DCN 1.1/61) -> the broader Fibroblasts (the class's CTHRC1/POSTN markers are absent).
+         # mesothelial: MSLN 0.0/1, UPK3B 0.0/1, WT1 0.0/3, CALB2 and ITLN1 not detected, fibroblast-like genes
+         # (DCN 1.5/64, LAMA2) -> Unknown (identity unclear; kept out of every class). The authors' labels are unchanged.
+         "vascular_SMC": "Smooth muscle", "myofibroblast": "Fibroblasts", "mesothelial": "Unknown"}
 
 
 def load():

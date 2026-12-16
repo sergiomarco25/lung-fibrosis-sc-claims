@@ -141,6 +141,22 @@ markers = ["LILRA4", "CLEC4C"]
 species = "human"
 markers = ["CCR7", "FSCN1"]
 
+# ---- mononuclear phagocytes: monocytes and macrophages together ------------------------------------------------------
+# 2026-12-11: added for morse2019-C12 (FCN1hi monocyte/macrophages, a share of all monocytes and macrophages in Morse
+# 2019). The macrophage group above holds Macrophages only, so a monocyte-like state needs a group that holds both
+# classes. FCN1 from Morse 2019; VCAN, S100A8, S100A9 are canonical classical-monocyte genes (agreement check only).
+# Every author monocyte label carries FCN1 (mean log expression 1.0-3.6) and no macrophage label does (<= 0.53, the
+# Natri MDM label highest), checked per label on 2026-12-11; the author maps at the end follow that.
+# Mouse endothelial states (Truchi 2025 gCap/aCap/sCap/SV EC/Lrg1+ capillaries) are NOT added: no mouse dataset carries
+# endothelial subpopulation labels (Truchi's GEO release has none, Strunz labels only CECs/VECs), so they could be
+# neither read nor transferred (2026-12-11).
+[groups.phagocytes]
+within = ["Macrophages", "Monocytes"]
+
+[groups.phagocytes.states."FCN1hi monocytes"]
+species = "human"
+markers = ["FCN1", "VCAN", "S100A8", "S100A9"]
+
 # =====================================================================================================================
 # Author labels -> states. A dataset with a map is a reference for that group (unless in transfer_exclude); states its
 # map does not name are not resolved in it. Datasets whose labels leave a claimed state out are not given a map, so
@@ -291,3 +307,22 @@ markers = ["CCR7", "FSCN1"]
 "Lipofibroblasts" = "Alveolar fibroblasts"
 "Adventitial fibroblasts" = "Adventitial fibroblasts"
 "Cthrc1+ Myofibroblasts" = "CTHRC1+ fibroblasts"
+
+# 2026-12-11: author monocyte labels -> FCN1hi monocytes (group phagocytes; morse2019-C12). Each listed label has FCN1
+# mean log expression >= 1.0; macrophage labels stay "other". Datasets not listed get transferred labels.
+[author.natri2024.phagocytes]
+"Monocyte" = "FCN1hi monocytes"
+"Inflammatory monocyte" = "FCN1hi monocytes"
+[author.habermann2020.phagocytes]
+"Monocytes" = "FCN1hi monocytes"
+[author.adams2020.phagocytes]
+"cMonocyte" = "FCN1hi monocytes"
+"ncMonocyte" = "FCN1hi monocytes"
+[author.derooij2023.phagocytes]
+"monocyte_classical" = "FCN1hi monocytes"
+"monocyte_non_classical" = "FCN1hi monocytes"
+"monocyte_IL1B" = "FCN1hi monocytes"
+[author.ediga2025.phagocytes]
+"Monocytes" = "FCN1hi monocytes"
+[author.vannan2025.phagocytes]
+"Monocytes/MDMs" = "FCN1hi monocytes"

@@ -45,3 +45,26 @@ Claims whose comparison is between the sexes get the contrast `sex`. With `[test
 | `note` | why this measure tests the claim, or why it cannot be tested |
 
 Without `[tests] sex`, or without a row, a `sex` claim is not testable.
+
+## `claims/design_tests.tsv`: designs the templates do not cover
+
+With `[tests] designs = true` (set 2026-12-11), the claims listed here are tested by a curated design of oktopy's
+`designs` module before any other test, in the datasets named, whatever their context's status. Rows of one claim in
+one dataset are parts that must all hold (the weakest part is the claim's result). Columns: `claim_id`, `design`,
+`dataset`, `params` (`key=value; ...`), `note` (why the design tests the claim and what it leaves out). The designs
+and their parameters are described in the module's docstring. Spatial designs read `results/spatial/<dataset>.parquet`
+(`scripts/spatial_coords.py`: vannan2025 cell centroids, and the authors' airspaces and airspace-remodelling
+pseudotime). Choices made for this field (2026-12-11):
+
+- vannan2025 niches: the authors' TNiche / CNiche labels; shares of all cells per donor (cores pooled), ILD vs control
+  donors; more vs less affected cores as donor x grade units with a permutation that swaps grades within the 5 donors
+  having both and shuffles them among the rest.
+- Percent pathology: scored per core; per donor the cell-weighted mean, Spearman across donors.
+- Neighbourhoods: 10 nearest neighbours in the core (1 for "nearest neighbour" claims); observed against the rate
+  among the neighbours of the core's other cells (the authors' regression compares anchor cell types), log2 ratio
+  per donor, Wilcoxon across donors.
+- Airspace pseudotime: the authors' `lumen_rank` (1,747 alveolar airspaces ranked by T4 transcript share); per donor
+  Spearman of a label's share per airspace with rank; "initial" / "late" = below / above the median rank.
+- Paths between labelled states: diffusion pseudotime on the cells of the path's states (author labels; transferred
+  labels flagged as indirect), rooted in the start state, the claim's genes left out of the features; a path is only
+  tested where the pseudotime separates its end from its start (AUROC >= 0.8), which the 343-gene Xenium panel does not.

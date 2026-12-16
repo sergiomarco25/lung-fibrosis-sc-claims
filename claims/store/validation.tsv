@@ -1404,3 +1404,9 @@ tsukui2020-C27	source_dataset	source dataset not harmonised
 tsukui2020-C28	source_dataset	source dataset not harmonised
 tsukui2020-C29	source_dataset	source dataset not harmonised
 tsukui2020-C30	source_dataset	source dataset not harmonised
+narrative.md#human_lung	synthesis	error: CS-H04 is cited as 'partly supported' but its verdict is 'supported'
+narrative.md#human_lung	synthesis	error: CS-H07 is cited as 'inconclusive' but its verdict is 'partly supported'
+narrative.md#human_lung	synthesis	error: CS-H12 is cited as 'partly supported' but its verdict is 'supported'
+narrative.md#human_lung	synthesis	error: CS-H15 is cited as 'not yet tested' but its verdict is 'supported'
+narrative.md#mouse	synthesis	error: CS-M08 is cited as 'partly supported' but its verdict is 'supported'
+narrative.md#mouse	synthesis	error: CS-M07 is cited as 'supported' but its verdict is 'partly supported'

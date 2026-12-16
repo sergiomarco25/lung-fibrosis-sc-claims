@@ -1,0 +1,48 @@
+# Reviewed cell classes of marker-clustered datasets (Leiden clusters from `oktopy harmonise`, author_cell_type = leiden_*),
+# applied by scripts/apply_cluster_classes.py over the class oktopy.harmonise.label_clusters gave (marker_class).
+# Reviewed 2026-12-11: each cluster scored on the raw mean log1p CP10k and the detection of every class's markers of
+# config/harmonise.toml [markers] plus its top genes (scripts/dev/cluster_review/). label_clusters z-scores marker
+# scores across cells, so in a dataset dominated by one class (sorted epithelium, AT2- or immune-rich) that class's
+# clusters lose to a rarer class with a shared or ambient marker. Only clusters the markers clearly show to be
+# mislabelled are listed; doublet clusters whose current class is one of their components are left as they are.
+# evidence: mean log1p CP10k / % of cells detected. n_cells and marker_class guard against a re-clustering (the script
+# stops when they do not match the h5ad). Rerun the script after any `oktopy harmonise` or `oktopy relabel` of these datasets.
+dataset	cluster	class	evidence	n_cells	marker_class
+moos2024	leiden_2	Endothelial	Cldn5 1.6/57, Pecam1 1.2/49, Car4 0.7/26, top Epas1/Adgrf5/Hpgd/Cavin2 (as leiden_1, Endothelial); Ager 0.3/12, Rtkn2 0.1/4; Scgb1a1 4.4 is ambient (2-4 in every cluster)	2330	AT1
+moos2024	leiden_14	Monocytes	Ptprc 3.3/100, Adgre4 2.7/98, Plac8 2.0/86, Cd68 0.9/72, top Fyb/Cybb/Pou2f2/Itgal/Lst1 (Ly6C-low patrolling monocytes, Ly6c2 0.1/8); Sftpc 0.1/8, Lamp3 0/0 (AT2 call came from Napsa 1.7/92)	3116	AT2
+moos2024	leiden_25	Unknown	erythrocytes: Hbb-bs 8.1/100, Hba-a1 7.6; Scgb3a2 0.1/10, Cyp2f2 0.0/3 (Scgb1a1 2.8 ambient)	3104	Secretory
+moos2024	leiden_5	Unknown	no coherent class: Scgb3a2 0.2/8, Cyp2f2 0.1/5 (Scgb1a1 4.4 ambient), Ptprc 0.6/22, ambient macrophage genes (Chil3, Lyz2), Gm42418 6.8	2467	Secretory
+moos2024	leiden_0	Unknown	mitochondrial-transcript cluster (mt-Co3 6.3, mt-Nd4 5.3 top genes); Foxj1 0.2/8, Tppp3 0.6/21 (real ciliated leiden_23: Foxj1 1.6/93)	1562	Ciliated
+moos2024	leiden_39	Unknown	multi-lineage doublets with erythrocytes: Hbb-bs 6.6/100, Ptprc 1.7/93, Cldn5 1.3/85, Inmt 1.3/85, Plac8 1.3/82; Scgb3a2 0.9/72, Cyp2f2 0.2/23 (club leiden_24: 3.7/92, 1.7/78)	772	Secretory
+moos2024	leiden_35	Unknown	platelets: Pf4 4.0/94, Ppbp 3.6/90, Itga2b, Clec1b (Mmrn1 1.0/37 is platelet); Prox1 0.0/1, Ccl21a 0.0/2	310	Lymphatic endothelial
+liang2022	leiden_10	AT1	Ager 3.6/93, Hopx 1.8/65, Rtkn2 0.7/34 (highest of the dataset), Pdpn 1.4/64 (AT1 marker in mouse; drove the Lymphatic call), Igfbp2 1.2/50, Akap5 0.7/38; injury genes Krt8 2.6/92, Lgals3 3.2/97, Cldn4 0.5/28; Prox1 0/0, Mmrn1 0/0, Ccl21a 0/0	1642	Lymphatic endothelial
+liang2022	leiden_17	Epithelial (other)	pulmonary neuroendocrine cells: Calca 4.0/99, Resp18 3.8/97, Ascl1 2.3/89, Chga 1.1/73 (Prox1 0.6/57 is neuroendocrine); Mmrn1 0/0, Ccl21a 0/0	715	Lymphatic endothelial
+liang2022	leiden_4	Unknown	22 macrophage-epithelial doublets: C1qa 2.8/100, Krt8 3.6/100; Plac8 0/0, Ly6c2 0.1/9	22	Monocytes
+reyfman2019	leiden_2	AT2	SFTPC 6.6/100, LAMP3 1.4/90, NAPSA 2.4/98, SFTPA1 4.8/100, ABCA3 1.0/80 (AT2-cluster levels) with SCGB3A2 3.4/97; MSLN 0.8/70 but UPK3B 0.0/1, WT1 0.0/0	3428	Mesothelial
+reyfman2019	leiden_29	AT2	SFTPC 4.4/99, SFTPB 4.5/100, NAPSA 2.7/98, SLC34A2 2.6, LAMP3 0.8/64, ABCA3 0.8/68; AGER 0.2/24, RTKN2 0.0/2, CLIC5 0.0/4 (AT1 call came from HOPX 3.1/99, EMP2 1.3/82); KRT17 0.0/2	4907	AT1
+reyfman2019	leiden_28	Secretory	SCGB3A1 2.9/79, SCGB3A2 2.6/67, SCGB1A1 2.0/58, top MMP7/CEACAM6/PIGR/WFDC2; KRT5 0.5/30, TP63 0.2/19, KRT15 0.8/41 (basal minority)	2929	Basal
+truchi2025	leiden_12	Endothelial	Cldn5 1.6/57, Pecam1 1.6/58, Kdr 0.8/32, top Epas1/Ptprb/Adgrf5/Calcrl/Hpgd; Ager 0.1/2, Rtkn2 0.0/1, Akap5 0.1/2	2883	AT1
+truchi2025	leiden_4	Endothelial	capillary EC (aerocytes): Cldn5 3.1/95, Pecam1 2.5/94, Car4 2.4/83, Kdr 2.5/86, Cdh5 2.7/96; Ager 0.0/4, Rtkn2 0.0/1 (AT1 call came from Emp2, Hopx 1.9/81)	1142	AT1
+truchi2025	leiden_18	Monocytes	Ly6C-low monocytes: Ptprc 3.0/98, Adgre4 1.7/83, Plac8 2.4/86, top Pou2f2/Gngt2/Lst1/Itgal/Csf1r; Foxj1 0/0, Dnah5 0/0 (Ciliated call came from Tppp3 0.9/50)	1441	Ciliated
+truchi2025	leiden_24	Dendritic cells	Flt3 0.7/58, Itgax 0.5/50, Cd209a 0.9/44, Clec9a 0.4/33, Xcr1 0.3/22, top Cd74/H2-Aa/Plbd1; Sftpc 0.1/12, Lamp3 0.0/0 (AT2 call came from Napsa 1.5/83)	809	AT2
+truchi2025	leiden_20	Neutrophils	Retnlg 2.6/90, Csf3r 1.7/83, S100a8/S100a9 4.9/5.0, Il1b 3.9 (profile of neutrophil cluster leiden_14); Ly6c2 0.6/33	237	Monocytes
+truchi2025	leiden_29	Unknown	platelets: Pf4 4.9/99, Ppbp 4.5, Itga2b 3.5, Clec1b 3.5 (Mmrn1 1.4/57 is platelet); Prox1 0.0/0	99	Lymphatic endothelial
+enomoto2024	leiden_30	Dendritic cells	plasmacytoid DC: Siglech 3.5/98, Bst2 3.1/98, Ccr9 2.4/94, Irf8, Tcf4, Ly6c2 2.5/91; Jchain 0.0/9, Mzb1 0.4/39 (Xbp1 1.5/93 is not specific)	274	Plasma cells
+enomoto2024	leiden_22	Unknown	debris: top genes mitochondrial and rRNA (mt-Rnr1, Gm28437); Msln 0.5/18, Upk3b and Wt1 not detected	1123	Mesothelial
+enomoto2024	leiden_15	Unknown	endothelial-fibroblast doublets: Cldn5 2.4/96, Pecam1 2.1/95, Col1a2 1.5/87, Inmt, Gpx3; Higd1b 0.6/44, Pdgfrb 0.8/55 (pericytes leiden_32: 1.9/88, 3.0/98)	1964	Pericytes
+enomoto2024	leiden_34	Unknown	B-T doublets: Ms4a1 1.6/89, Cd79a, Igkc, Cd3e 0.6/52, Nkg7 1.0/52	412	NK cells
+enomoto2024	leiden_35	Unknown	endothelial-lymphocyte doublets: Cldn5 2.2/97, Pecam1 2.1/97, Cd3e 0.6/55, Nkg7 1.0/52	316	NK cells
+enomoto2024	leiden_31	Unknown	erythrocytes: Hbb-bs 8.1/100, Hba-a2 7.7, Alas2	95	Secretory
+tsukui2024	leiden_2	Fibroblasts	alveolar fibroblasts: Inmt 3.4/100, Npnt 2.8/100, Pdgfra 2.4/99, Col1a2 2.9/100; Jchain 0.0/1, Mzb1 0.0/0 (Xbp1 1.6/94 is not specific)	472	Plasma cells
+tsukui2024	leiden_10	Fibroblasts	Dcn 2.9/90, Lum 1.9/80, Col1a2 3.0/99, Hhip, Acta2 2.3/89, Tagln 2.6/89 (peribronchial Hhip+ fibroblasts); Higd1b 0.0/1, Kcnj8 0.2/22, Cox4i2 low (pericytes leiden_13: Higd1b 2.4/90, Cox4i2 3.5/98); Cthrc1 0.2/16	2329	Pericytes
+tsukui2024	leiden_7	Fibroblasts	low-quality fibroblasts (mitochondrial, Gm42418 6.0): Col1a2 2.7/88, Pdgfra 1.2/59, Inmt 1.3/57; Cthrc1 0.1/8, Postn 0.2/12, Acta2 0.8/43	2886	Myofibroblasts
+tsukui2024	leiden_8	Fibroblasts	low-quality fibroblasts (ribosomal, ferritin): Col1a2 2.0/83, Inmt 1.6/66; Cthrc1 0.1/7, Postn 0.1/10, Acta2 0.9/46	705	Myofibroblasts
+tsukui2024	leiden_9	Fibroblasts	alveolar fibroblasts: Npnt 2.3/99, Pdgfra 1.7/96, Inmt 1.9/89, Eln, Mfap5; Cthrc1 0.1/11, Postn 0.1/13 (myofibroblasts leiden_6: Cthrc1 0.7/52, Postn 0.7/55); Acta2 1.5/82	1761	Myofibroblasts
+markov2025	leiden_21	Unknown	ribosomal-transcript cluster: Jchain 0.0/0, Mzb1 0.0/0, Igkc 0.0/0 (Xbp1 1.3/36 only); all lineage markers < 0.5	685	Plasma cells
+markov2025	leiden_2	Macrophages	monocyte-derived macrophages: CD68 1.6/76, C1QA 1.9/71, MRC1 1.3/67, MARCO 1.2/58, CD14 1.2/60, FCN1 0.8/40, VCAN 0.6/35; CD1C 0.3/16, CLEC10A 0.5/32, FCER1A 0.2/11; panel raw score Macrophages 1.55 > Monocytes 1.46 >> Dendritic cells 0.21 (Macrophages vs Monocytes uncertain)	11065	Dendritic cells
+markov2025	leiden_19	Macrophages	CD68 1.7/92, C1QA 2.9/98, MARCO 1.8/93, top FN1/CCL18; SCGB1A1 1.4/89 and SCGB3A1 1.5 ambient (secretory leiden_6: SCGB1A1 6.1/97)	2131	Secretory
+markov2025	leiden_11	Macrophages	proliferating macrophages: MKI67 1.6, TOP2A, C1QA 3.5/100, MARCO 3.1/99, CD68 2.2/100; FCN1 0.4/31	993	Monocytes
+moore2026	leiden_1	Macrophages	monocyte-derived macrophages: CD68 1.6/76, C1QA 2.1/76, MRC1 1.8/75, MARCO 1.6/68, CD14 1.1/65, VCAN 0.9/48, FCN1 0.4/28; CD1C 0.2/12, CLEC10A 0.4/28, FCER1A 0.2/9; panel raw score Macrophages 1.82 > Monocytes 1.42 >> Dendritic cells 0.21	4488	Dendritic cells
+moore2026	leiden_14	Macrophages	proliferating macrophages: MKI67 1.6/89, C1QA 3.7/100, MARCO 3.1/99, FABP4 3.5/99; FCN1 0.2/14, VCAN 0.4/36	1347	Monocytes
+moore2026	leiden_5	Unknown	MALAT1/NEAT1/mitochondrial cluster: CD3E 0.1/5, NKG7 0.1/3; C1QA 1.7/56, PTPRC 1.9/67 (no coherent class)	1518	T cells
+wu2025	leiden_19	Fibroblasts	Col1a2 1.0/42, Col3a1 1.1/45, Pdgfra 0.7/26, Hhip, Col5a2; Cthrc1 0.0/0, Postn 0.0/2, Acta2 0.1/6	964	Myofibroblasts

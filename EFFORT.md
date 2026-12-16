@@ -36,6 +36,22 @@
   - Sorted sets (serezani2026, mayr2024, tsukui2024, liang2022) enter the pseudobulk for their sorted classes only and
     are flagged for composition (`enriched_sort`).
 - Round 4 states (2026-12-04, defaults for review): marker AUROC >= 0.7 for transferred states; Natri "Interstitial macrophage" = SPP1+ macrophages, Natri MDM unmapped; human "profibrotic" macrophage claims tested as SPP1+ macrophages (proxy); DATP / PATS = Krt8+ ADI; pVE = systemic venous EC; subpopulation shares are of the state's group (e.g. goblet of epithelial cells, not of all cells as in Morse); graded regions pooled.
+- Cell-class review (2026-12-11, after the atlas dot plots showed classes without their own markers): the marker
+  clustering (oktopy.harmonise.label_clusters) z-scores marker scores across cells, so in a dataset dominated by one
+  class (sorted epithelium, AT2-, immune- or macrophage-rich) that class's clusters lose to a rarer class with a shared
+  or ambient marker (Napsa, Pdpn, Hopx/Emp2, Tppp3, Mmrn1 in platelets, Scgb1a1 ambient, Xbp1). 38 clusters of 9
+  marker-clustered datasets were reclassed by hand from raw marker means, detection and top genes
+  (config/cluster_classes.tsv, applied by scripts/apply_cluster_classes.py; evidence per row), and 3 derooij2023 author
+  labels re-mapped (loader PATCH). Choices to review: (a) erythrocyte, platelet, mitochondrial/ribosomal-debris and
+  two-lineage doublet clusters whose current class was not one of their components -> Unknown; doublet clusters whose
+  current class is one of their components were left; (b) Myofibroblasts kept only where CTHRC1/POSTN are detected
+  (tsukui2024 leiden_7/8/9, wu2025 leiden_19, derooij2023 "myofibroblast" -> Fibroblasts; derooij2023
+  "fibroblast_matrix", CTHRC1 32% / POSTN 57%, stays Fibroblasts as the authors named it); (c) BAL clusters between
+  monocytes and macrophages (C1QA/MARCO in most cells, FCN1/VCAN in 28-48%) -> Macrophages by the raw panel score
+  (markov2025 leiden_2, moore2026 leiden_1; moore2026 then has no Monocytes); (d) pDCs -> Dendritic cells (enomoto2024),
+  neuroendocrine cells -> Epithelial (other) (liang2022); (e) derooij2023 "mesothelial" (no MSLN/UPK3B/WT1) -> Unknown.
+  moos2024 has no AT2 cluster after the review (Sftpc <= 1.3 in every cluster; Sftpc I73T knock-in). Every later
+  `oktopy harmonise` or `oktopy relabel` of a listed dataset must be followed by scripts/apply_cluster_classes.py.
 
 ## Steps
 | Date | Step | Wall time | Code | What changed |
@@ -61,6 +77,7 @@
 | 2026-12-04 | Engine: oktopy 0.4.0 (branch subpopulation-states; released 2026-12-04, tag v0.4.0): opt-in `[tests] states`, labels (author or transferred, marker AUROC check), state_share / state_expression / state_versus, rating rules 2.2.0 (transferred labels = indirect); worked example identical to 0.3.3 with the switch off | ~3 h | engine +~900 lines with 7 tests | oktopy docs/states.md |
 | 2026-12-04 | States: config/states.toml (6 groups, 36 states, author maps for 8 datasets), 54 claims mapped (claims/state_claims.tsv, 3 class fixes), labels for 26 datasets (`oktopy states`, 13-210 s each), Natri macrophage labels remapped after a marker check | ~3 h wall, ~45 min compute | ~200 lines (scripts/dev/states/) + config/states.toml (293 lines) | config/states.toml, claims/state_claims.tsv, contrast_overrides.tsv, signatures/morse2019.tsv |
 | 2026-12-04 | 7-8 Round 4: `oktopy run --from pseudobulk` (0.4.0, states on) | 107 min compute (450 GB node) | 0 | results/, claims/store/, reports/states/, reports/rounds/ |
+| 2026-12-11 | Cell-class review (1 agent): marker means, detection and top genes per cluster for every class of config/harmonise.toml in the 10 flagged datasets; 38 clusters of 9 marker-clustered datasets reclassed, 3 derooij2023 author labels re-mapped; per changed dataset apply/harmonise, states, pseudobulk, de-cache, tests; then meta, store, rating, store, dot plots and UMAPs (backup of store, tests, meta and donors tables in the group area, oktopy_cmp/relabel_backup/) | ~4 h wall; compute ~10 min per marker dataset, derooij2023 re-harmonise 1 h 50 min, meta-rating ~5 min (cpu_p nodes) | 95 lines (scripts/apply_cluster_classes.py) + 76 lines (scripts/dev/cluster_review/) | config/cluster_classes.tsv, src/lfclaims/build/derooij2023.py (PATCH), harmonised/, results/, claims/store/ |
 
 ## Results (first pass, round 2, 2026-12-03)
 416 claims from 14 papers; 2,908 claim x dataset rows. Verdicts: Supported 81 (High 31, Moderate 24, Low 14,

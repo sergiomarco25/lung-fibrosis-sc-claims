@@ -50,7 +50,7 @@ aran2019-C20	aran2019	aran2019	lung	Macrophages; Fibroblasts	C2; C3 (Cx3cr1+)	bl
 aran2019-C21	aran2019	aran2019	lung	Fibroblasts	cluster A (cycling fibroblasts)	bleo_fibrotic_vs_control	enriched	state_enrichment	state_signature	ok	bleomycin day 14 vs steady-state	False
 aran2019-C22	aran2019	aran2019	lung	Macrophages	PDGF-AA+ macrophages	not_available	up	de_gene	de_pseudobulk	not_available	fibrotic vs non-fibrotic regions within IPF lungs	False
 choi2020-C01	choi2020	choi2020		Transitional epithelial	DATP	bleo_fibrotic_vs_control	enriched	state_enrichment	composition_donor	no dataset	bleomycin day 14 vs PBS	False
-choi2020-C02	choi2020	choi2020		Transitional epithelial	DATP	not_available	exists	state_existence	state_signature	no dataset	DATPs vs other AT2-lineage clusters	False
+choi2020-C02	choi2020	choi2020		Transitional epithelial	DATP	within	exists	state_existence	state_signature	no dataset	DATPs vs other AT2-lineage clusters	False
 choi2020-C03	choi2020	choi2020		Transitional epithelial	DATP	within	down	de_gene	de_pseudobulk	no dataset	DATPs vs mature AT1 cells	False
 choi2020-C04	choi2020	choi2020		Transitional epithelial	DATP	within	up	de_pathway	geneset_shift	no dataset	DATPs vs other AT2-lineage clusters	False
 choi2020-C05	choi2020	choi2020		Transitional epithelial	DATP	within	up	de_gene	de_pseudobulk	no dataset	DATPs vs other AT2-lineage clusters	False
@@ -58,11 +58,11 @@ choi2020-C06	choi2020	choi2020		Transitional epithelial	DATP	within	up	de_pathwa
 choi2020-C07	choi2020	choi2020		Transitional epithelial	DATP	within	up	de_pathway	geneset_shift	no dataset	DATPs vs other AT2-lineage clusters	False
 choi2020-C08	choi2020	choi2020		AT2	pAT2	bleo_fibrotic_vs_control	down	state_existence	state_signature	no dataset	pAT2 vs homeostatic AT2 (hAT2), bleomycin day 14	False
 choi2020-C09	choi2020	choi2020		AT2	pAT2	bleo_fibrotic_vs_control	up	de_gene	de_pseudobulk	no dataset	pAT2 vs hAT2, bleomycin day 14	False
-choi2020-C10	choi2020	choi2020		AT2	hAT2	not_available	down	composition	composition_donor	no dataset	bleomycin day 14 vs PBS	False
+choi2020-C10	choi2020	choi2020		AT2	hAT2	bleo_fibrotic_vs_control	down	composition	composition_donor	no dataset	bleomycin day 14 vs PBS	False
 choi2020-C11	choi2020	choi2020		Transitional epithelial	DATP	injury_day	down	composition	composition_donor	no dataset	bleomycin day 28 vs day 14	False
 choi2020-C12	choi2020	choi2020		Transitional epithelial	DATP	injury_day	exists	trajectory	trajectory	no dataset	AT2 to pAT2 to DATP to AT1 pseudotime, bleomycin time course	False
 choi2020-C13	choi2020	choi2020		Macrophages	interstitial macrophages	bleo_early_vs_control	up	composition	composition_donor	no dataset	bleomycin day 7 vs PBS	False
-choi2020-C14	choi2020	choi2020		Macrophages		not_available	up	de_gene	de_pseudobulk	no dataset	bleomycin day 14 vs PBS (non-lineage-labeled cells)	False
+choi2020-C14	choi2020	choi2020		Macrophages		bleo_fibrotic_vs_control	up	de_gene	de_pseudobulk	no dataset	bleomycin day 14 vs PBS (non-lineage-labeled cells)	False
 choi2020-C15	choi2020	choi2020		Macrophages	interstitial macrophages	within	up	de_gene	de_pseudobulk	no dataset	interstitial vs alveolar macrophages, uninjured lung	False
 choi2020-C16	choi2020	choi2020		Macrophages	alveolar macrophages	within	up	de_gene	de_pseudobulk	no dataset	alveolar vs interstitial macrophages, uninjured lung	False
 choi2020-C17	choi2020	choi2020		Transitional epithelial	DATP; pAT2	not_available	up	composition	not_testable	no dataset	IL-1b-treated vs control organoids	False
@@ -109,7 +109,7 @@ habermann2020-C26	habermann2020	natri2024	lung	Fibroblasts; Myofibroblasts		ILD_
 habermann2020-C27	habermann2020	natri2024	lung	Fibroblasts; Myofibroblasts; Epithelial (other)		within	enriched	communication	communication_liana	ok	fibroblast ligands to epithelial receptors in PF lungs	False
 habermann2020-C28	habermann2020	natri2024	lung	Transitional epithelial; Secretory; Fibroblasts	KRT5-/KRT17+; SCGB3A2+; transitional AT2; PLIN2+	not_available	exists	state_existence	state_signature	not_available	transfer-anchor annotation of GSE122960 and GSE128033	False
 habermann2020-C29	habermann2020	natri2024	lung	Secretory		ILD_vs_control	up	composition	not_testable	not_testable	PF vs control	False
-habermann2020-C30	habermann2020	natri2024	lung	Fibroblasts; Myofibroblasts	HAS1hi; ACTA2+ myofibroblasts; PLIN2+		NA	spatial_colocalisation	not_testable	not_testable	PF (n=6) vs control (n=2) for HAS1+ depth	False
+habermann2020-C30	habermann2020	natri2024	lung	Fibroblasts; Myofibroblasts	HAS1hi; ACTA2+ myofibroblasts; PLIN2+	not_available	NA	spatial_colocalisation	not_testable	not_testable	PF (n=6) vs control (n=2) for HAS1+ depth	False
 habermann2020-C31	habermann2020	natri2024	lung	Transitional epithelial	KRT5-/KRT17+ epithelial cells	not_available	exists	other	not_testable	not_testable	early (asymptomatic familial IPF biopsy) vs explanted PF	False
 kobayashi2020-C01	kobayashi2020	kobayashi2020		Transitional epithelial	PATS	not_available	exists	state_existence	state_signature	no dataset	PATS vs other epithelial clusters in day-10 organoids	False
 kobayashi2020-C02	kobayashi2020	kobayashi2020		Transitional epithelial	PATS Ctgf+ subset	not_available	exists	state_existence	state_signature	no dataset	Ctgf+ PATS vs other epithelial clusters in organoids	False
@@ -169,7 +169,7 @@ mayr2021-C28	mayr2021	mayr2021		Pericytes	SSTR2+/CFHR1+ activated pericytes	not_
 mayr2021-C29	mayr2021	mayr2021		Pericytes	SSTR2+/CFHR1+ activated pericytes	ILD_vs_control	NA	spatial_colocalisation	not_testable	no dataset	ILD vs control lung sections	False
 mayr2021-C30	mayr2021	mayr2021		AT2; Secretory; Lymphatic endothelial		within	exists	state_existence	state_signature	no dataset	cell-type expression of CRTAC1	False
 mayr2021-C31	mayr2021	mayr2021		AT2; AT1		ILD_vs_control	down	de_gene	de_pseudobulk	no dataset	ILD vs control	False
-mayr2021-C32	mayr2021	mayr2021		ALL		not_available	down	de_gene	de_pseudobulk	no dataset	ILD vs control and ILD vs COPD (bulk lung)	False
+mayr2021-C32	mayr2021	mayr2021		ALL		ILD_vs_control	down	de_gene	de_pseudobulk	no dataset	ILD vs control and ILD vs COPD (bulk lung)	False
 mayr2021-C33	mayr2021	mayr2021		AT2		within	associated_pos	de_pathway	geneset_shift	no dataset	gene-gene correlation with CRTAC1 within SFTPC+ AT2 cells (surfactant and cholesterol genes positive; immune, ECM negative)	False
 mayr2021-C34	mayr2021	mayr2021		AT2		within	NA	state_existence	state_signature	no dataset	gene-gene correlation with CRTAC1 within AT2 cells (CEBPD positive, SOX4 negative)	False
 mayr2021-C35	mayr2021	mayr2021		AT2; Transitional epithelial	AT2 to aberrant basaloid trajectory	within	associated_neg	trajectory	trajectory	no dataset	along the authors' pseudotime from SFTPC+ AT2 to SFTPC-/SOX4+ aberrant basaloid cells (higher = closer to basaloid)	False
@@ -189,7 +189,7 @@ morse2019-C08	morse2019	pittsburgh	lung	Secretory	goblet cells	IPF_vs_control	up
 morse2019-C09	morse2019	pittsburgh	lung	Secretory	club cells	IPF_vs_control	up	composition	composition_donor	ok	IPF lower lobe vs control lung	False
 morse2019-C10	morse2019	pittsburgh	lung	AT1; AT2		IPF_vs_control	down	composition	composition_donor	ok	IPF lower lobe vs control lung	False
 morse2019-C11	morse2019	pittsburgh	lung	Macrophages	FABP4hi macrophages	IPF_vs_control	down	composition	composition_donor	ok	IPF lower lobe vs control lung; graded control > upper > lower	False
-morse2019-C12	morse2019	pittsburgh	lung	Macrophages; Monocytes	FCN1hi monocyte/macrophages	not_available	down	composition	composition_donor	not_available	IPF lower lobe vs control lung; graded control > upper > lower	False
+morse2019-C12	morse2019	pittsburgh	lung	Macrophages; Monocytes	FCN1hi monocyte/macrophages	IPF_vs_control	down	composition	composition_donor	ok	IPF lower lobe vs control lung; graded control > upper > lower	False
 morse2019-C13	morse2019	pittsburgh	lung	NK cells		IPF_vs_control	down	composition	composition_donor	ok	IPF lower lobe vs control lung; graded control > upper > lower	False
 morse2019-C14	morse2019	pittsburgh	lung	Macrophages	SPP1hi macrophages	IPF_vs_control	up	composition	composition_donor	ok	IPF lower lobe vs control lung	False
 morse2019-C15	morse2019	pittsburgh	lung	Macrophages	SPP1hi macrophages	IPF_vs_control	up	composition	composition_donor	ok	IPF lower lobe vs IPF upper lobe	False
@@ -229,7 +229,7 @@ natri2024-C11	natri2024	natri2024	lung	AT2; AT1; Transitional epithelial; Epithe
 natri2024-C12	natri2024	natri2024	lung	ALL		not_available	enriched	genetic_enrichment	not_testable	not_testable	int-eSNPs of equally expressed eGenes vs matched non-int-eQTLs	False
 natri2024-C13	natri2024	natri2024	lung	ALL		ILD_vs_control	NA	de_gene	de_pseudobulk	ok	ILD vs unaffected, per cell type	False
 natri2024-C14	natri2024	natri2024	lung	ALL		ILD_vs_control	NA	de_gene	de_pseudobulk	ok	ILD vs unaffected, per cell type	True
-natri2024-C15	natri2024	natri2024	lung	AT2; AT1; Transitional epithelial; Epithelial (other)			NA	de_gene	not_testable	not_testable	rs2003916 0/0 vs carriers	True
+natri2024-C15	natri2024	natri2024	lung	AT2; AT1; Transitional epithelial; Epithelial (other)		not_available	NA	de_gene	not_testable	not_testable	rs2003916 0/0 vs carriers	True
 natri2024-C16	natri2024	natri2024	lung	ALL		not_available	NA	genetic_enrichment	not_testable	not_testable	single-cell eQTLs vs GTEx lung bulk eQTLs	False
 natri2024-C17	natri2024	natri2024	lung	ALL		not_available	enriched	genetic_enrichment	not_testable	not_testable	eQTLs vs IPF GWAS loci (P<1e-6)	False
 natri2024-C18	natri2024	natri2024	lung	ALL		not_available	NA	genetic_enrichment	not_testable	not_testable	int-eQTLs vs null eQTLs at IPF GWAS loci	False
@@ -304,7 +304,7 @@ strunz2020-C23	strunz2020	strunz2020	lung	Transitional epithelial	Krt8+ ADI	not_
 strunz2020-C24	strunz2020	strunz2020	lung	Transitional epithelial; AT2; Secretory	Krt8+ ADI	within	down	trajectory	trajectory	ok	along the authors' AT2 and MHC-II+ club -> Krt8+ ADI trajectories	False
 strunz2020-C25	strunz2020	strunz2020	lung	Transitional epithelial; AT2; Secretory	Krt8+ ADI	within	up	trajectory	trajectory	ok	along the authors' AT2 and MHC-II+ club -> Krt8+ ADI trajectories	False
 strunz2020-C26	strunz2020	strunz2020	lung	Transitional epithelial; AT1	Krt8+ ADI; pre-AT1	within	exists	trajectory	trajectory	ok	along the authors' Krt8+ ADI -> AT1 pseudotime	False
-strunz2020-C27	strunz2020	strunz2020	lung	AT1			exists	state_existence	state_signature	no contrast	AT1 vs Krt8+ ADI and other alveolar cells	False
+strunz2020-C27	strunz2020	strunz2020	lung	AT1		within	exists	state_existence	state_signature	ok	AT1 vs Krt8+ ADI and other alveolar cells	False
 strunz2020-C28	strunz2020	strunz2020	lung	AT2		not_available	down	other	not_testable	not_testable	Wnt inhibitor vs control in isolated AT2 cells in vitro	False
 strunz2020-C29	strunz2020	strunz2020	lung	Transitional epithelial	Krt8+ ADI	not_available	NA	other	not_testable	not_testable	Krt8+ ADI vs myofibroblasts (staining)	False
 strunz2020-C30	strunz2020	strunz2020	lung	Transitional epithelial	aberrant KRT5-/KRT17+ basaloid cells	IPF_vs_control	up	composition	composition_donor	ok	IPF vs control	False
@@ -320,7 +320,7 @@ truchi2025-C03	truchi2025	truchi2025	lung	Plasma cells		aged_vs_young_bleo	up	co
 truchi2025-C04	truchi2025	truchi2025	lung	ALL		aged_vs_young_bleo	up	other	not_testable	not_testable	aged vs young bleomycin at day 28	False
 truchi2025-C05	truchi2025	truchi2025	lung	Macrophages	AM3 (monocyte-derived alveolar macrophages)	bleo_fibrotic_vs_control	up	composition	composition_donor	ok	bleomycin vs PBS along the time course (day 14, 28, 60)	False
 truchi2025-C06	truchi2025	truchi2025	lung	Macrophages	AM1 (tissue-resident alveolar macrophages)	bleo_fibrotic_vs_control	down	composition	composition_donor	ok	bleomycin vs PBS along the time course (day 14, 28, 60)	False
-truchi2025-C07	truchi2025	truchi2025	lung	Macrophages		not_available	NA	composition	composition_donor	not_available	aged vs young bleomycin along the time course (day 14, 28, 60)	True
+truchi2025-C07	truchi2025	truchi2025	lung	Macrophages		aged_vs_young_bleo	NA	composition	composition_donor	ok	aged vs young bleomycin along the time course (day 14, 28, 60)	True
 truchi2025-C08	truchi2025	truchi2025	lung	Endothelial	SV EC (systemic venous EC)	not_available	up	composition	composition_donor	not_available	bleomycin vs PBS at day 14	False
 truchi2025-C09	truchi2025	truchi2025	lung	Endothelial	sCap (systemic capillary EC)	bleo_fibrotic_vs_control	exists	state_existence	state_signature	ok	bleomycin vs PBS at day 14	False
 truchi2025-C10	truchi2025	truchi2025	lung	Endothelial	sCap (systemic capillary EC)	not_available	up	composition	composition_donor	not_available	bleomycin vs PBS at day 14	False

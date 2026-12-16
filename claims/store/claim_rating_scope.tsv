@@ -1,0 +1,270 @@
+claim_id	facet	target	family	verdict	certainty	k_tests	k_cohorts	score	score_loo_min	score_loo_max	score_pivot	n_for	n_against	est	lo	hi	reasons
+adams2020-C01	species	mouse: silica	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+adams2020-C02	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	57.0	57.0	57.0		0	0	0.1986	-1.2361	1.6332	imprecision: 1 test(s), 8 donor units
+adams2020-C02	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	63.3	41.1	69.1	enomoto2024	0	0	0.1359	-0.45	0.7217	inconsistency: I² 0%, 25% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.45 to 0.72 spans trivial and important effects
+adams2020-C02	species	mouse: silica	effect	Inconclusive	Very low	1	1	23.8	23.8	23.8		0	0	-0.7175	-2.0553	0.6203	imprecision: 1 test(s), 12 donor units
+adams2020-C03	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	57.0	57.0	57.0		0	0	0.1986	-1.2361	1.6332	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 8 donor units
+adams2020-C03	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	4	4	57.4	22.3	73.2	strunz2020	0	0	0.0418	-0.7606	0.8441	inconsistency: I² 41%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart; imprecision: CI -0.76 to 0.84 spans trivial and important effects
+adams2020-C03	species	mouse: silica	effect	Inconclusive	Very low	1	1	45.0	45.0	45.0		0	0	-0.1145	-1.422	1.193	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 12 donor units
+adams2020-C04	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	14.4	14.4	14.4		0	0	-1.3165	-2.8866	0.2535	imprecision: 1 test(s), 8 donor units
+adams2020-C04	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	37.2	12.7	64.7	peyser2019	0	1	-0.1902	-1.0751	0.6948	inconsistency: I² 50%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.08 to 0.69 spans trivial and important effects
+adams2020-C04	species	mouse: silica	effect	Likely not	Very low	1	1	17.6	17.6	17.6		0	0	-0.9705	-2.3337	0.3926	imprecision: 1 test(s), 12 donor units
+adams2020-C05	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	5	5	99.0	94.9	99.8	strunz2020	2	0	1.0366	0.1674	1.9058	inconsistency: I² 63%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.17 to 1.91 spans trivial and important effects
+adams2020-C05	species	mouse: silica	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+adams2020-C06	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.0	87.0	87.0		0	0	1.3165	-0.2535	2.8866	imprecision: 1 test(s), 8 donor units
+adams2020-C06	species	mouse: bleomycin (days 10-28)	effect	Supported	High	5	5	99.6	98.0	99.5	enomoto2024	2	0	1.0924	0.5755	1.6092	imprecision: 70 donor units (< 200); upgrade: large effect (SMD 1.09, CI 0.58 to 1.61)
+adams2020-C06	species	mouse: silica	effect	Likely supported	Very low	1	1	87.5	87.5	87.5		0	0	1.2365	-0.1607	2.6337	imprecision: 1 test(s), 12 donor units
+adams2020-C07	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 26 donor units
+adams2020-C08	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 26 donor units
+adams2020-C13	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 26 donor units
+adams2020-C17	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+adams2020-C17	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	6	0				imprecision: 131 donor units
+adams2020-C17	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+adams2020-C18	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	2	2	39.7	39.7	39.7		1	0	-0.3146	-1.9248	1.2956	inconsistency: I² 0%, 50% of datasets in the pooled direction; imprecision: 2 test(s), 6 donor units
+adams2020-C19	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	64.4	64.4	64.4		0	0	0.4133	-1.0323	1.8589	imprecision: 1 test(s), 8 donor units
+adams2020-C19	species	mouse: bleomycin (days 10-28)	effect	Supported	Moderate	8	8	99.8	99.0	99.9	enomoto2024	2	0	0.8423	0.3764	1.3081	imprecision: 84 donor units (< 200)
+adams2020-C19	species	mouse: silica	effect	Inconclusive	Very low	1	1	40.3	40.3	40.3		0	0	-0.2325	-1.5425	1.0775	imprecision: 1 test(s), 12 donor units
+adams2020-C25	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with partial state counterpart; imprecision: 2 test(s), 29 donor units
+aran2019-C04	species	human: IPF	effect	Contradicted	Low	10	10	4.4	0.8	10.0	adams2020	0	2	-0.3	-0.6322	0.0321	inconsistency: I² 48%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.63 to 0.03 spans trivial and important effects
+aran2019-C07	species	human: IPF	effect	Supported	Low	6	6	99.4	98.1	99.9	pittsburgh	4	0	0.9063	0.3099	1.5027	inconsistency: I² 71%, 83% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart
+aran2019-C08	species	human: IPF and fibrotic ILD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 15 donor units
+aran2019-C13	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	11.8	11.8	11.8		0	1	-1.5337	-3.1504	0.0829	imprecision: 1 test(s), 8 donor units
+aran2019-C13	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	4	4	59.0	21.0	88.0	truchi2025	1	0	0.1198	-1.1082	1.3479	inconsistency: I² 82%, 50% of datasets in the pooled direction; imprecision: CI -1.11 to 1.35 spans trivial and important effects
+aran2019-C13	species	mouse: silica	effect	Likely not	Very low	1	1	11.8	11.8	11.8		0	0	-1.3118	-2.72	0.0963	imprecision: 1 test(s), 12 donor units
+aran2019-C14	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	94.0	94.0	94.0		1	0	2.6145	0.6936	4.5355	imprecision: 1 test(s), 8 donor units
+aran2019-C14	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	5	5	99.7	98.6	100.0	enomoto2024	4	0	1.5009	0.4357	2.5661	inconsistency: I² 71%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 79 donor units (< 200)
+aran2019-C14	species	mouse: silica	effect	Likely supported	Very low	1	1	80.3	80.3	80.3		0	0	0.8959	-0.459	2.2509	imprecision: 1 test(s), 12 donor units
+aran2019-C15	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	90.0	90.0	90.0		0	0	1.7623	0.0906	3.434	imprecision: 1 test(s), 8 donor units
+aran2019-C15	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	5	5	97.4	90.5	99.9	enomoto2024	2	0	1.1233	-0.1429	2.3896	inconsistency: I² 81%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.14 to 2.39 spans trivial and important effects
+aran2019-C15	species	mouse: silica	effect	Inconclusive	Very low	1	1	74.8	74.8	74.8		0	0	0.6849	-0.6502	2.02	imprecision: 1 test(s), 12 donor units
+aran2019-C18	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Very low	5	5	99.1	96.7	99.9	pittsburgh	3	0	1.3952	0.2661	2.5243	inconsistency: I² 84%, 80% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart; imprecision: 174 donor units (< 200)
+aran2019-C18	species	human: SSc-ILD, within cases	effect	Inconclusive	Very low	1	1	73.0	73.0	73.0		0	0	0.7646	-0.8216	2.3508	indirectness: 100% of weight with two mismatches (region, state proxy); imprecision: 1 test(s), 8 donor units
+choi2020-C01	species	human: IPF	effect	Likely supported	Very low	2	2	92.6	72.5	95.5	vannan2025	1	0	0.8045	-0.433	2.042	inconsistency: I² 82%, 100% of datasets in the pooled direction; imprecision: CI -0.43 to 2.04 spans trivial and important effects
+choi2020-C02	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Moderate	2	2	99.9	98.2	98.6	natri2024	2	0	3.0222	2.1733	3.8711	imprecision: 73 donor units (< 200); upgrade: large effect (SMD 3.02, CI 2.17 to 3.87)
+choi2020-C03	species	human: IPF and fibrotic ILD, within cases	pattern	Likely supported	Low	4	4	96.9	93.8	93.8	adams2020	0	0				inconsistency: detected in 0% of datasets; imprecision: 182 donor units
+choi2020-C04	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Low	2	2	98.6	93.0	98.5	natri2024	2	0	3.4637	-1.4843	8.4116	inconsistency: I² 95%, 100% of datasets in the pooled direction; imprecision: CI -1.48 to 8.41 spans trivial and important effects; upgrade: large effect (SMD 3.46, CI -1.48 to 8.41)
+choi2020-C05	species	human: IPF and fibrotic ILD, within cases	effect	Inconclusive	Very low	2	2	59.5	9.0	94.8	natri2024	1	1	0.1656	-1.8682	2.1994	inconsistency: I² 93%, 50% of datasets in the pooled direction; imprecision: CI -1.87 to 2.20 spans trivial and important effects
+choi2020-C06	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Low	2	2	97.1	80.8	98.5	natri2024	1	0	3.206	-2.2612	8.6732	inconsistency: I² 96%, 100% of datasets in the pooled direction; imprecision: CI -2.26 to 8.67 spans trivial and important effects; upgrade: large effect (SMD 3.21, CI -2.26 to 8.67)
+choi2020-C07	species	human: IPF and fibrotic ILD, within cases	effect	Likely supported	Very low	2	2	91.0	18.1	98.5	natri2024	1	0	2.582	-3.6268	8.7909	inconsistency: I² 97%, 50% of datasets in the pooled direction; imprecision: CI -3.63 to 8.79 spans trivial and important effects
+choi2020-C08	species	human: IPF	effect	Supported	High	7	7	99.8	99.2	99.9	natri2024	3	0	0.5889	0.3089	0.8689	no serious concerns in the domains assessed
+choi2020-C09	species	human: IPF	effect	Likely not	High	7	7	7.7	6.2	13.7	ediga2025	0	0	-0.2142	-0.4888	0.0603	no serious concerns in the domains assessed
+choi2020-C10	species	human: IPF	effect	Supported	High	9	9	100.0	100.0	100.0	adams2020	7	0	1.1694	0.7808	1.558	upgrade: large effect (SMD 1.17, CI 0.78 to 1.56)
+choi2020-C14	species	human: IPF	effect	Contradicted	Low	9	9	0.9	0.1	2.2	ediga2025	0	0	-0.5771	-1.0052	-0.149	inconsistency: I² 62%, 89% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.01 to -0.15 spans trivial and important effects
+choi2020-C15	species	human: IPF and fibrotic ILD, within cases	effect	Contradicted	Low	3	3	0.1	0.6	0.8	derooij2023	0	3	-1.5789	-2.1875	-0.9704	inconsistency: I² 0%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 72 donor units (< 200)
+choi2020-C16	species	human: IPF and fibrotic ILD, within cases	effect	Contradicted	Low	2	2	1.9	4.5	12.2	derooij2023	0	1	-1.2804	-2.2886	-0.2721	imprecision: 40 donor units (< 200)
+choi2020-C23	species	human: IPF and fibrotic ILD, within cases	effect	Likely supported	Very low	2	2	85.2	46.0	93.1	natri2024	1	0	0.4769	-0.5657	1.5196	inconsistency: I² 78%, 50% of datasets in the pooled direction; imprecision: CI -0.57 to 1.52 spans trivial and important effects
+choi2020-C24	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Low	2	2	97.1	80.8	98.5	natri2024	1	0	3.206	-2.2612	8.6732	inconsistency: I² 96%, 100% of datasets in the pooled direction; imprecision: CI -2.26 to 8.67 spans trivial and important effects; upgrade: large effect (SMD 3.21, CI -2.26 to 8.67)
+habermann2020-C01	species	mouse: silica	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+habermann2020-C04	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	14.4	14.4	14.4		0	0	-1.3165	-2.8866	0.2535	imprecision: 1 test(s), 8 donor units
+habermann2020-C04	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	37.2	12.7	64.7	peyser2019	0	1	-0.1902	-1.0751	0.6948	inconsistency: I² 50%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.08 to 0.69 spans trivial and important effects
+habermann2020-C04	species	mouse: silica	effect	Likely not	Very low	1	1	17.6	17.6	17.6		0	0	-0.9705	-2.3337	0.3926	imprecision: 1 test(s), 12 donor units
+habermann2020-C06	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.8401	-2.3295	0.6493	imprecision: 1 test(s), 8 donor units
+habermann2020-C06	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	6	6	30.6	16.6	66.1	enomoto2024	0	1	-0.1736	-0.8152	0.4681	inconsistency: I² 46%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.82 to 0.47 spans trivial and important effects
+habermann2020-C06	species	mouse: silica	effect	Inconclusive	Very low	1	1	20.6	20.6	20.6		0	0	-0.8374	-2.1863	0.5116	imprecision: 1 test(s), 12 donor units
+habermann2020-C10	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+habermann2020-C10	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	6	0				imprecision: 131 donor units
+habermann2020-C10	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+habermann2020-C11	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 26 donor units
+habermann2020-C14	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 26 donor units
+habermann2020-C15	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+habermann2020-C15	species	mouse: bleomycin, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	enomoto2024	0	0				inconsistency: detected in 0% of datasets; imprecision: 47 donor units
+habermann2020-C15	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+habermann2020-C16	species	mouse: Sftpc I73T, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+habermann2020-C16	species	mouse: bleomycin, within cases	pattern	Likely not	Moderate	3	3	6.2	12.5	12.5	enomoto2024	0	0				imprecision: 75 donor units
+habermann2020-C16	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+habermann2020-C17	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 26 donor units
+habermann2020-C21	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Low	4	4	89.6	72.9	98.4	wu2025	1	0	0.8956	-0.4964	2.2875	inconsistency: I² 73%, 75% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.50 to 2.29 spans trivial and important effects
+habermann2020-C24	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	81.8	81.8	81.8		0	0	0.8401	-0.6493	2.3295	imprecision: 1 test(s), 8 donor units
+habermann2020-C24	species	mouse: bleomycin (days 10-28)	effect	Supported	High	6	6	99.9	99.8	99.9	truchi2025	4	0	1.2664	0.7949	1.7379	imprecision: 88 donor units (< 200); upgrade: large effect (SMD 1.27, CI 0.79 to 1.74)
+habermann2020-C24	species	mouse: silica	effect	Likely supported	Very low	1	1	82.2	82.2	82.2		0	0	0.8374	-0.5116	2.1863	imprecision: 1 test(s), 12 donor units
+habermann2020-C25	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	92.1	92.1	92.1		0	0	2.0985	0.3361	3.861	imprecision: 1 test(s), 8 donor units
+habermann2020-C25	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	4	4	99.3	96.5	99.3	enomoto2024	1	0	1.0281	0.4417	1.6144	inconsistency: I² 5%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 59 donor units (< 200)
+kobayashi2020-C04	species	human: IPF and fibrotic ILD, within cases	effect	Supported	Low	2	2	99.8	98.2	98.5	natri2024	2	0	4.2556	0.9017	7.6095	inconsistency: I² 88%, 100% of datasets in the pooled direction; imprecision: 73 donor units (< 200); upgrade: large effect (SMD 4.26, CI 0.90 to 7.61)
+kobayashi2020-C06	species	human: IPF	effect	Likely supported	Very low	2	2	92.6	72.5	95.5	vannan2025	1	0	0.8045	-0.433	2.042	inconsistency: I² 82%, 100% of datasets in the pooled direction; imprecision: CI -0.43 to 2.04 spans trivial and important effects
+kobayashi2020-C12	species	human: IPF and fibrotic ILD, within cases	effect	Likely supported	Very low	2	2	95.3	58.3	98.5	natri2024	1	0	3.0183	-2.8272	8.8638	inconsistency: I² 97%, 100% of datasets in the pooled direction; imprecision: CI -2.83 to 8.86 spans trivial and important effects
+kobayashi2020-C13	species	human: IPF and fibrotic ILD, within cases	effect	Inconclusive	Very low	2	2	70.4	6.9	97.8	natri2024	1	1	0.5365	-2.547	3.6201	inconsistency: I² 96%, 50% of datasets in the pooled direction; imprecision: CI -2.55 to 3.62 spans trivial and important effects
+kobayashi2020-C20	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 26 donor units
+kobayashi2020-C22	species	mouse: bleomycin, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 26 donor units
+kobayashi2020-C24	species	mouse: bleomycin, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 26 donor units
+mayr2021-C02	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	1	1	97.2	97.2	97.2		1	0	2.4881	1.0934	3.8828	imprecision: 1 test(s), 15 donor units
+mayr2021-C03	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.8401	-2.3295	0.6493	imprecision: 1 test(s), 8 donor units
+mayr2021-C03	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Low	8	8	90.2	76.7	97.5	enomoto2024	2	1	0.445	-0.3038	1.1938	inconsistency: I² 58%, 62% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.30 to 1.19 spans trivial and important effects
+mayr2021-C03	species	mouse: silica	effect	Inconclusive	Very low	1	1	22.2	22.2	22.2		0	0	-0.7744	-2.1173	0.5685	imprecision: 1 test(s), 12 donor units
+mayr2021-C04	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+mayr2021-C04	species	mouse: bleomycin (days 10-28)	effect	Supported	High	6	6	100.0	99.9	100.0	strunz2020	5	0	1.3539	0.8727	1.8351	imprecision: 88 donor units (< 200); upgrade: large effect (SMD 1.35, CI 0.87 to 1.84)
+mayr2021-C04	species	mouse: silica	effect	Likely supported	Very low	1	1	82.0	82.0	82.0		0	0	0.9705	-0.3926	2.3337	imprecision: 1 test(s), 12 donor units
+mayr2021-C05	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		1	0	3.0	0.9482	5.0518	imprecision: 1 test(s), 8 donor units
+mayr2021-C05	species	mouse: bleomycin (days 10-28)	effect	Supported	High	5	5	100.0	100.0	100.0	strunz2020	5	0	2.7861	2.1563	3.4158	imprecision: 79 donor units (< 200); upgrade: large effect (SMD 2.79, CI 2.16 to 3.42)
+mayr2021-C05	species	mouse: silica	effect	Likely supported	Very low	1	1	92.4	92.4	92.4		0	0	1.7536	0.2705	3.2367	imprecision: 1 test(s), 12 donor units
+mayr2021-C06	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	16.8	16.8	16.8		0	0	-1.1508	-2.6892	0.3877	imprecision: 1 test(s), 8 donor units
+mayr2021-C06	species	mouse: bleomycin (days 10-28)	effect	Likely not	Low	6	6	14.9	7.4	34.6	enomoto2024	0	0	-0.2962	-0.7541	0.1617	inconsistency: I² 5%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.75 to 0.16 spans trivial and important effects
+mayr2021-C06	species	mouse: silica	effect	Inconclusive	Very low	1	1	53.4	53.4	53.4		0	0	0.0901	-1.2171	1.3972	imprecision: 1 test(s), 12 donor units
+mayr2021-C07	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.1	87.1	87.1		0	0	1.4621	-0.1386	3.0627	imprecision: 1 test(s), 8 donor units
+mayr2021-C07	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	5	5	70.2	40.5	97.7	strunz2020	1	1	0.3059	-1.2474	1.8593	inconsistency: I² 88%, 60% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.25 to 1.86 spans trivial and important effects
+mayr2021-C07	species	mouse: silica	effect	Inconclusive	Very low	1	1	75.8	75.8	75.8		0	0	0.7188	-0.6192	2.0567	imprecision: 1 test(s), 12 donor units
+mayr2021-C09	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	14.4	14.4	14.4		0	0	-1.3165	-2.8866	0.2535	imprecision: 1 test(s), 8 donor units
+mayr2021-C09	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	37.2	12.7	64.7	peyser2019	0	1	-0.1902	-1.0751	0.6948	inconsistency: I² 50%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.08 to 0.69 spans trivial and important effects
+mayr2021-C09	species	mouse: silica	effect	Likely not	Very low	1	1	17.6	17.6	17.6		0	0	-0.9705	-2.3337	0.3926	imprecision: 1 test(s), 12 donor units
+mayr2021-C10	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	5	5	99.0	94.9	99.8	strunz2020	2	0	1.0366	0.1674	1.9058	inconsistency: I² 63%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.17 to 1.91 spans trivial and important effects
+mayr2021-C10	species	mouse: silica	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+mayr2021-C23	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	77.8	77.8	77.8		0	0	1.0464	-0.66	2.7527	imprecision: 1 test(s), 6 donor units
+mayr2021-C23	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	3	3	98.6	89.9	98.7	enomoto2024	2	0	1.265	0.441	2.089	inconsistency: I² 5%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 32 donor units (< 200)
+mayr2021-C24	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	1	1	60.9	60.9	60.9		0	0	0.2292	-0.8474	1.3059	imprecision: 1 test(s), 15 donor units
+mayr2021-C25	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	1	1	60.9	60.9	60.9		0	0	0.2292	-0.8474	1.3059	imprecision: 1 test(s), 15 donor units
+mayr2021-C26	species	mouse: Sftpc I73T, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+mayr2021-C26	species	mouse: bleomycin, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 35 donor units
+mayr2021-C26	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+mayr2021-C32	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.8	23.8	23.8		0	0	-0.8058	-2.2906	0.6791	imprecision: 1 test(s), 8 donor units
+mayr2021-C32	species	mouse: bleomycin (days 10-28)	effect	Likely not	Very low	1	1	5.8	5.8	5.8		0	1	-1.5913	-2.8065	-0.3761	imprecision: 1 test(s), 15 donor units
+mayr2021-C34	species	mouse: bleomycin, within cases	pattern	Likely not	Moderate	5	5	1.6	3.1	3.1	enomoto2024	0	0				imprecision: 119 donor units
+mayr2021-C34	species	mouse: silica, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 12 donor units
+morse2019-C01	species	mouse: bleomycin, within cases	effect	Likely supported	Very low	1	1	80.6	80.6	80.6		1	0	3.6927	0.0117	7.3738	imprecision: 1 test(s), 6 donor units
+morse2019-C02	species	mouse: bleomycin, within cases	effect	Likely supported	Very low	1	1	80.6	80.6	80.6		1	0	3.6927	0.0117	7.3738	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 6 donor units
+morse2019-C03	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+morse2019-C03	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	3	0				imprecision: 131 donor units
+morse2019-C03	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+morse2019-C05	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.8401	-2.3295	0.6493	imprecision: 1 test(s), 8 donor units
+morse2019-C05	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	6	6	30.6	16.6	66.1	enomoto2024	0	1	-0.1736	-0.8152	0.4681	inconsistency: I² 46%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.82 to 0.47 spans trivial and important effects
+morse2019-C05	species	mouse: silica	effect	Inconclusive	Very low	1	1	20.6	20.6	20.6		0	0	-0.8374	-2.1863	0.5116	imprecision: 1 test(s), 12 donor units
+morse2019-C07	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	57.0	57.0	57.0		0	0	0.1986	-1.2361	1.6332	imprecision: 1 test(s), 8 donor units
+morse2019-C07	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	63.3	41.1	69.1	enomoto2024	0	0	0.1359	-0.45	0.7217	inconsistency: I² 0%, 25% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.45 to 0.72 spans trivial and important effects
+morse2019-C07	species	mouse: silica	effect	Inconclusive	Very low	1	1	23.8	23.8	23.8		0	0	-0.7175	-2.0553	0.6203	imprecision: 1 test(s), 12 donor units
+morse2019-C08	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	57.0	57.0	57.0		0	0	0.1986	-1.2361	1.6332	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 8 donor units
+morse2019-C08	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	4	4	57.4	22.3	73.2	strunz2020	0	0	0.0418	-0.7606	0.8441	inconsistency: I² 41%, 50% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart; imprecision: CI -0.76 to 0.84 spans trivial and important effects
+morse2019-C08	species	mouse: silica	effect	Inconclusive	Very low	1	1	45.0	45.0	45.0		0	0	-0.1145	-1.422	1.193	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 12 donor units
+morse2019-C09	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	70.9	70.9	70.9		0	0	0.624	-0.8397	2.0877	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 8 donor units
+morse2019-C09	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	5	5	84.6	62.5	97.1	liang2022	1	0	0.4554	-0.6018	1.5127	inconsistency: I² 71%, 60% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart; imprecision: CI -0.60 to 1.51 spans trivial and important effects
+morse2019-C09	species	mouse: silica	effect	Inconclusive	Very low	1	1	31.6	31.6	31.6		0	0	-0.4689	-1.789	0.8511	indirectness: 100% of weight with partial state counterpart; imprecision: 1 test(s), 12 donor units
+morse2019-C10	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	14.4	14.4	14.4		0	0	-1.3165	-2.8866	0.2535	imprecision: 1 test(s), 8 donor units
+morse2019-C10	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	4	4	37.2	12.7	64.7	peyser2019	0	1	-0.1902	-1.0751	0.6948	inconsistency: I² 50%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.08 to 0.69 spans trivial and important effects
+morse2019-C10	species	mouse: silica	effect	Likely not	Very low	1	1	17.6	17.6	17.6		0	0	-0.9705	-2.3337	0.3926	imprecision: 1 test(s), 12 donor units
+morse2019-C11	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+morse2019-C11	species	mouse: bleomycin (days 10-28)	effect	Supported	High	4	4	99.9	99.7	99.9	strunz2020	3	0	1.5084	0.9724	2.0444	imprecision: 73 donor units (< 200); upgrade: large effect (SMD 1.51, CI 0.97 to 2.04)
+morse2019-C13	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	85.3	85.3	85.3		0	0	1.3165	-0.2535	2.8866	imprecision: 1 test(s), 8 donor units
+morse2019-C13	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Low	5	5	85.9	65.7	97.3	strunz2020	2	1	0.4087	-0.611	1.4285	inconsistency: I² 74%, 60% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.61 to 1.43 spans trivial and important effects
+morse2019-C14	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with partial state counterpart; imprecision: 2 test(s), 29 donor units
+morse2019-C15	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with partial state counterpart; imprecision: 2 test(s), 29 donor units
+morse2019-C17	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	75.4	75.4	75.4		0	0	0.0	-1.4314	1.4314	imprecision: 1 test(s), 8 donor units
+morse2019-C17	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	5	5	58.4	60.1	81.8	aran2019	3	0	-0.0636	-1.0441	0.9169	inconsistency: I² 74%, prediction interval crosses 0; imprecision: CI -1.04 to 0.92 spans trivial and important effects
+morse2019-C17	species	mouse: silica	effect	Inconclusive	Very low	1	1	76.1	76.1	76.1		0	0	0.3496	-0.9645	1.6637	imprecision: 1 test(s), 12 donor units
+morse2019-C18	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	84.2	84.2	84.2		0	0	-1.0701	-2.5944	0.4543	imprecision: 1 test(s), 8 donor units
+morse2019-C18	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	1	1	94.9	94.9	94.9		1	0	-1.864	-3.1279	-0.6001	imprecision: 1 test(s), 15 donor units
+morse2019-C18	species	mouse: silica	effect	Inconclusive	Very low	1	1	74.3	74.3	74.3		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+morse2019-C19	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		1	0	3.0	0.9482	5.0518	imprecision: 1 test(s), 8 donor units
+morse2019-C19	species	mouse: bleomycin (days 10-28)	effect	Supported	High	5	5	100.0	100.0	100.0	strunz2020	5	0	2.7861	2.1563	3.4158	imprecision: 79 donor units (< 200); upgrade: large effect (SMD 2.79, CI 2.16 to 3.42)
+morse2019-C19	species	mouse: silica	effect	Likely supported	Very low	1	1	92.4	92.4	92.4		0	0	1.7536	0.2705	3.2367	imprecision: 1 test(s), 12 donor units
+morse2019-C20	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	26.4	26.4	26.4		0	0	-0.7036	-2.1759	0.7687	imprecision: 1 test(s), 8 donor units
+morse2019-C20	species	mouse: bleomycin (days 10-28)	effect	Likely not	Low	6	6	15.2	2.3	36.3	truchi2025	0	0	-0.3315	-1.0277	0.3646	inconsistency: I² 54%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.03 to 0.36 spans trivial and important effects
+morse2019-C20	species	mouse: silica	effect	Inconclusive	Very low	1	1	20.3	20.3	20.3		0	0	-0.8505	-2.2007	0.4998	imprecision: 1 test(s), 12 donor units
+morse2019-C21	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+morse2019-C21	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Low	6	6	94.6	82.4	99.0	strunz2020	1	0	0.592	-0.2063	1.3904	inconsistency: I² 62%, 83% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.21 to 1.39 spans trivial and important effects
+morse2019-C21	species	mouse: silica	effect	Likely supported	Very low	1	1	92.3	92.3	92.3		1	0	1.7391	0.2587	3.2194	imprecision: 1 test(s), 12 donor units
+morse2019-C23	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.4314	1.4314	imprecision: 1 test(s), 8 donor units
+morse2019-C23	species	mouse: bleomycin (days 10-28)	effect	Supported	High	8	8	100.0	99.9	100.0	enomoto2024	4	0	0.9919	0.523	1.4608	imprecision: 84 donor units (< 200); upgrade: large effect (SMD 0.99, CI 0.52 to 1.46)
+morse2019-C23	species	mouse: silica	effect	Inconclusive	Very low	1	1	67.9	67.9	67.9		0	0	0.4689	-0.8511	1.789	imprecision: 1 test(s), 12 donor units
+morse2019-C24	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	57.0	57.0	57.0		0	0	0.1986	-1.2361	1.6332	imprecision: 1 test(s), 8 donor units
+morse2019-C24	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	5	5	96.2	88.4	97.6	enomoto2024	0	0	0.6804	0.0734	1.2873	inconsistency: I² 0%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.07 to 1.29 spans trivial and important effects
+morse2019-C25	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	26.9	26.9	26.9		0	0	-0.6846	-2.1547	0.7856	imprecision: 1 test(s), 8 donor units
+morse2019-C25	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	6	6	99.3	96.8	99.8	truchi2025	2	0	0.9372	0.1986	1.6757	inconsistency: I² 54%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.20 to 1.68 spans trivial and important effects
+morse2019-C25	species	mouse: silica	effect	Likely supported	Very low	1	1	83.0	83.0	83.0		0	0	1.0184	-0.3503	2.3872	imprecision: 1 test(s), 12 donor units
+morse2019-C26	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	90.6	90.6	90.6		0	0	1.8404	0.1487	3.5322	imprecision: 1 test(s), 8 donor units
+morse2019-C26	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	6	6	21.4	2.1	39.8	peyser2019	1	2	-0.3359	-1.3895	0.7177	inconsistency: I² 77%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -1.39 to 0.72 spans trivial and important effects
+morse2019-C26	species	mouse: silica	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.7446	-2.0847	0.5956	imprecision: 1 test(s), 12 donor units
+morse2019-C27	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.8401	-2.3295	0.6493	imprecision: 1 test(s), 8 donor units
+morse2019-C27	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	6	6	47.4	31.9	68.6	enomoto2024	0	0	-0.0146	-0.451	0.4217	inconsistency: I² 0%, 33% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 88 donor units (< 200)
+morse2019-C27	species	mouse: silica	effect	Inconclusive	Very low	1	1	24.3	24.3	24.3		0	0	-0.6987	-2.035	0.6375	imprecision: 1 test(s), 12 donor units
+morse2019-C28	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	23.0	23.0	23.0		0	0	-0.8401	-2.3295	0.6493	imprecision: 1 test(s), 8 donor units
+morse2019-C28	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	6	6	47.4	31.9	68.6	enomoto2024	0	0	-0.0146	-0.451	0.4217	inconsistency: I² 0%, 33% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 88 donor units (< 200)
+morse2019-C28	species	mouse: silica	effect	Inconclusive	Very low	1	1	24.3	24.3	24.3		0	0	-0.6987	-2.035	0.6375	imprecision: 1 test(s), 12 donor units
+morse2019-C30	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	50.8	50.8	50.8		0	0	0.034	-1.5665	1.6344	imprecision: 1 test(s), 6 donor units
+morse2019-C30	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Very low	1	1	27.3	27.3	27.3		0	0	-0.4673	-1.5137	0.5792	imprecision: 1 test(s), 15 donor units
+natri2024-C14	species	mouse: Sftpc I73T	effect	Likely not	Very low	1	1	18.2	18.2	18.2		1	0	0.8401	-0.6493	2.3295	imprecision: 1 test(s), 8 donor units
+natri2024-C14	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Low	3	3	33.1	20.4	31.1	peyser2019	3	0	-0.2091	-1.3307	0.9124	imprecision: 3 test(s), 29 donor units
+natri2024-C14	species	mouse: silica	effect	Inconclusive	Very low	1	1	22.8	22.8	22.8		1	0	-0.4701	-1.7902	0.85	imprecision: 1 test(s), 12 donor units
+peyser2019-C02	species	human: IPF	effect	Inconclusive	High	9	9	55.4	34.5	72.4	adams2020	7	2	0.1732	-0.1076	0.4539	no serious concerns in the domains assessed
+peyser2019-C08	species	human: IPF	effect	Contradicted	Low	10	10	4.4	0.8	10.0	adams2020	0	2	-0.3	-0.6322	0.0321	inconsistency: I² 48%, 80% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.63 to 0.03 spans trivial and important effects
+peyser2019-C09	species	human: IPF	effect	Supported	Low	9	9	99.5	98.5	99.8	natri2024	3	0	0.5446	0.1867	0.9025	inconsistency: I² 53%, 78% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI 0.19 to 0.90 spans trivial and important effects
+reyfman2019-C01	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with partial state counterpart; imprecision: 2 test(s), 29 donor units
+reyfman2019-C02	species	mouse: Sftpc I73T, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+reyfman2019-C02	species	mouse: bleomycin, within cases	pattern	Likely supported	Low	6	6	93.8	89.1	98.4	aran2019	0	0				inconsistency: detected in 0% of datasets; imprecision: 131 donor units
+reyfman2019-C02	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+reyfman2019-C03	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		1	0	3.0	0.9482	5.0518	imprecision: 1 test(s), 8 donor units
+reyfman2019-C03	species	mouse: bleomycin (days 10-28)	effect	Supported	High	5	5	100.0	100.0	100.0	strunz2020	5	0	2.7861	2.1563	3.4158	imprecision: 79 donor units (< 200); upgrade: large effect (SMD 2.79, CI 2.16 to 3.42)
+reyfman2019-C03	species	mouse: silica	effect	Likely supported	Very low	1	1	92.4	92.4	92.4		0	0	1.7536	0.2705	3.2367	imprecision: 1 test(s), 12 donor units
+reyfman2019-C04	species	mouse: bleomycin (days 10-28)	effect	Likely not	Very low	1	1	2.1	2.1	2.1		0	1	-2.4474	-3.6388	-1.2559	imprecision: 1 test(s), 20 donor units
+reyfman2019-C05	species	mouse: bleomycin (days 10-28)	effect	Likely not	Very low	1	1	3.9	3.9	3.9		0	1	-1.6972	-2.7559	-0.6384	imprecision: 1 test(s), 20 donor units
+reyfman2019-C06	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	76.5	76.5	76.5		0	0	0.8401	-0.6493	2.3295	imprecision: 1 test(s), 8 donor units
+reyfman2019-C06	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	6	6	99.6	98.5	99.9	strunz2020	3	0	0.9991	0.4005	1.5976	inconsistency: I² 33%, 83% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 88 donor units (< 200)
+reyfman2019-C06	species	mouse: silica	effect	Likely supported	Very low	1	1	86.9	86.9	86.9		0	0	1.2365	-0.1607	2.6337	imprecision: 1 test(s), 12 donor units
+reyfman2019-C07	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+reyfman2019-C07	species	mouse: bleomycin (days 10-28)	effect	Supported	Low	6	6	99.8	98.9	99.8	strunz2020	2	0	1.0643	0.4457	1.6829	inconsistency: I² 37%, 100% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 88 donor units (< 200)
+reyfman2019-C07	species	mouse: silica	effect	Inconclusive	Very low	1	1	78.9	78.9	78.9		0	0	0.8374	-0.5116	2.1863	imprecision: 1 test(s), 12 donor units
+reyfman2019-C16	species	mouse: bleomycin (days 10-28)	effect	Likely not	Very low	1	1	10.0	10.0	10.0		0	0	-1.1696	-2.3219	-0.0174	imprecision: 1 test(s), 15 donor units
+reyfman2019-C18	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+reyfman2019-C22	species	mouse: bleomycin, within cases	pattern	Likely supported	Low	5	5	89.1	81.2	96.9	enomoto2024	0	0				inconsistency: detected in 0% of datasets; imprecision: 119 donor units
+reyfman2019-C22	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+reyfman2019-C23	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.0	87.0	87.0		0	0	1.3165	-0.2535	2.8866	imprecision: 1 test(s), 8 donor units
+reyfman2019-C23	species	mouse: bleomycin (days 10-28)	effect	Inconclusive	Moderate	4	4	59.1	61.6	80.5	peyser2019	1	0	0.1902	-0.6948	1.0751	imprecision: CI -0.69 to 1.08 spans trivial and important effects
+reyfman2019-C23	species	mouse: silica	effect	Likely supported	Very low	1	1	84.1	84.1	84.1		0	0	0.9705	-0.3926	2.3337	imprecision: 1 test(s), 12 donor units
+reyfman2019-C24	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with partial state counterpart; imprecision: 2 test(s), 29 donor units
+strunz2020-C04	species	human: IPF	effect	Supported	High	6	6	100.0	100.0	100.0	adams2020	4	0	1.4519	1.0018	1.902	imprecision: 111 donor units (< 200); upgrade: large effect (SMD 1.45, CI 1.00 to 1.90)
+strunz2020-C07	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	High	5	5	98.4	96.9	96.9	adams2020	3	0				no serious concerns in the domains assessed
+strunz2020-C08	species	human: IPF	effect	Likely supported	Very low	2	2	92.6	72.5	95.5	vannan2025	1	0	0.8045	-0.433	2.042	inconsistency: I² 82%, 100% of datasets in the pooled direction; imprecision: CI -0.43 to 2.04 spans trivial and important effects
+strunz2020-C11	species	human: IPF	effect	Contradicted	Low	8	8	3.5	1.6	8.7	vannan2025	0	1	-0.2702	-0.5332	-0.0071	inconsistency: I² 0%, 88% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.53 to -0.01 spans trivial and important effects
+strunz2020-C15	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	Moderate	4	4	96.9	93.8	93.8	adams2020	2	0				imprecision: 182 donor units
+strunz2020-C17	species	human: IPF and fibrotic ILD, within cases	pattern	Likely supported	Low	4	4	81.2	68.8	93.8	adams2020	0	0				inconsistency: detected in 0% of datasets; imprecision: 182 donor units
+strunz2020-C20	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	High	9	9	99.9	99.8	99.8	adams2020	6	0				no serious concerns in the domains assessed
+strunz2020-C20	species	human: SSc-ILD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 11 donor units
+strunz2020-C27	species	human: IPF and fibrotic ILD, within cases	effect	Supported	High	8	8	100.0	100.0	100.0	ediga2025	8	0	6.0849	5.0955	7.0743	imprecision: 169 donor units (< 200); upgrade: large effect (SMD 6.08, CI 5.10 to 7.07)
+strunz2020-C31	species	mouse: silica	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3067	1.3067	imprecision: 1 test(s), 12 donor units
+truchi2025-C05	species	human: IPF	effect	Supported	Low	6	6	99.4	98.1	99.9	pittsburgh	4	0	0.9063	0.3099	1.5027	inconsistency: I² 71%, 83% of datasets in the pooled direction, prediction interval crosses 0; indirectness: 100% of weight with partial state counterpart
+truchi2025-C06	species	human: IPF	effect	Supported	High	8	8	99.9	99.8	99.9	pittsburgh	4	0	0.6062	0.3046	0.9078	no serious concerns in the domains assessed
+truchi2025-C09	species	human: IPF	effect	Inconclusive	Moderate	9	9	78.5	62.0	88.7	vannan2025	1	0	0.1271	-0.1927	0.447	inconsistency: I² 33%, 67% of datasets in the pooled direction, prediction interval crosses 0
+truchi2025-C11	species	human: IPF	effect	Inconclusive	Moderate	9	9	23.5	15.0	35.6	pittsburgh	0	0	-0.0793	-0.3238	0.1651	inconsistency: I² 0%, 56% of datasets in the pooled direction, prediction interval crosses 0
+truchi2025-C13	species	human: IPF	effect	Inconclusive	Moderate	4	4	69.2	41.1	89.7	natri2024	0	0	0.1085	-0.474	0.691	imprecision: CI -0.47 to 0.69 spans trivial and important effects
+truchi2025-C14	species	human: IPF	effect	Likely supported	Low	3	3	83.4	54.2	92.2	natri2024	0	0	0.2965	-0.249	0.842	inconsistency: I² 33%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.25 to 0.84 spans trivial and important effects
+truchi2025-C16	species	human: IPF	effect	Likely supported	Moderate	9	9	85.5	72.2	95.4	vannan2025	1	1	0.1896	-0.1573	0.5364	imprecision: CI -0.16 to 0.54 spans trivial and important effects
+truchi2025-C17	species	human: IPF	effect	Likely supported	Moderate	9	9	81.7	60.7	88.2	natri2024	2	0	0.1516	-0.1755	0.4786	inconsistency: I² 36%, 56% of datasets in the pooled direction, prediction interval crosses 0
+truchi2025-C18	species	human: IPF	effect	Supported	High	9	9	100.0	99.9	100.0	natri2024	4	0	0.8091	0.5048	1.1133	upgrade: large effect (SMD 0.81, CI 0.50 to 1.11)
+truchi2025-C19	species	human: IPF	effect	Inconclusive	Moderate	9	9	35.6	10.1	52.9	pittsburgh	1	1	-0.0751	-0.4722	0.322	inconsistency: I² 56%, 67% of datasets in the pooled direction, prediction interval crosses 0
+truchi2025-C20	species	human: IPF	effect	Inconclusive	Low	9	9	76.6	59.2	93.3	adams2020	1	1	0.1406	-0.2336	0.5149	inconsistency: I² 50%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.23 to 0.51 spans trivial and important effects
+truchi2025-C22	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	93.2	93.2	93.2		0	0	2.3316	0.5002	4.163	imprecision: 1 test(s), 8 donor units
+truchi2025-C22	species	mouse: bleomycin (days 10-28)	effect	Supported	Moderate	5	5	100.0	99.9	100.0	strunz2020	4	0	2.4127	1.4774	3.3481	inconsistency: I² 38%, prediction interval crosses 0; imprecision: 56 donor units (< 200); upgrade: large effect (SMD 2.41, CI 1.48 to 3.35)
+truchi2025-C22	species	mouse: silica	effect	Likely supported	Very low	1	1	88.0	88.0	88.0		0	0	1.2832	-0.1207	2.6871	imprecision: 1 test(s), 12 donor units
+tsukui2020-C01	species	human: IPF	effect	Supported	High	7	7	100.0	100.0	100.0	adams2020	6	0	1.2442	0.92	1.5685	imprecision: 185 donor units (< 200); upgrade: large effect (SMD 1.24, CI 0.92 to 1.57)
+tsukui2020-C02	species	human: IPF and fibrotic ILD, within cases	pattern	Likely supported	Moderate	8	8	91.0	85.5	96.5	adams2020	1	0				inconsistency: detected in 12% of datasets
+tsukui2020-C04	species	human: IPF	effect	Likely not	Very low	7	7	19.9	3.2	37.2	natri2024	1	3	-0.3211	-1.221	0.5788	inconsistency: I² 84%, 57% of datasets in the pooled direction; imprecision: CI -1.22 to 0.58 spans trivial and important effects
+tsukui2020-C05	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	Moderate	7	7	99.6	99.2	99.2	adams2020	2	0				inconsistency: detected in 29% of datasets
+tsukui2020-C06	species	human: IPF and fibrotic ILD, within cases	pattern	Likely supported	Moderate	8	8	99.8	99.6	99.6	adams2020	0	0				inconsistency: detected in 0% of datasets
+tsukui2020-C07	species	human: IPF and fibrotic ILD, within cases	pattern	Inconclusive	High	8	8	25.4	14.5	36.3	adams2020	0	0				no serious concerns in the domains assessed
+tsukui2020-C07	species	human: SSc-ILD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 14 donor units
+tsukui2020-C07	species	human: sarcoidosis, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				indirectness: 100% of weight with other region; imprecision: 1 test(s), 16 donor units
+tsukui2020-C09	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	High	9	9	99.9	99.8	99.8	adams2020	7	0				no serious concerns in the domains assessed
+tsukui2020-C10	species	human: IPF and fibrotic ILD, within cases	pattern	Supported	Moderate	8	8	99.8	99.6	99.6	adams2020	3	0				inconsistency: detected in 38% of datasets
+tsukui2020-C14	species	human: IPF	effect	Supported	High	9	9	100.0	100.0	100.0	natri2024	8	0	1.0176	0.6911	1.3441	upgrade: large effect (SMD 1.02, CI 0.69 to 1.34)
+tsukui2020-C15	species	mouse: bleomycin (days 10-28)	effect	Supported	High	4	4	99.9	99.6	99.8	enomoto2024	4	0	1.6121	0.9386	2.2855	imprecision: 47 donor units (< 200); upgrade: large effect (SMD 1.61, CI 0.94 to 2.29)
+tsukui2020-C16	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+tsukui2020-C16	species	mouse: bleomycin (days 10-28)	effect	Supported	High	8	8	100.0	100.0	100.0	enomoto2024	5	0	1.2875	0.8034	1.7716	imprecision: 84 donor units (< 200); upgrade: large effect (SMD 1.29, CI 0.80 to 1.77)
+tsukui2020-C16	species	mouse: silica	effect	Inconclusive	Very low	1	1	37.3	37.3	37.3		0	0	-0.3094	-1.6219	1.0031	imprecision: 1 test(s), 12 donor units
+tsukui2020-C17	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+tsukui2020-C17	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	3	0				imprecision: 131 donor units
+tsukui2020-C17	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+tsukui2020-C18	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+tsukui2020-C18	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	3	0				imprecision: 131 donor units
+tsukui2020-C18	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 12 donor units
+tsukui2020-C19	species	mouse: Sftpc I73T	effect	Inconclusive	Very low	1	1	70.1	70.1	70.1		0	0	0.6872	-0.9597	2.3341	imprecision: 1 test(s), 6 donor units
+tsukui2020-C19	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Low	3	3	90.5	54.4	94.1	enomoto2024	1	0	0.7039	-0.5142	1.922	inconsistency: I² 59%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.51 to 1.92 spans trivial and important effects
+tsukui2020-C20	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+tsukui2020-C20	species	mouse: bleomycin (days 10-28)	effect	Supported	High	6	6	100.0	99.9	100.0	enomoto2024	4	0	1.5586	0.9748	2.1424	imprecision: 61 donor units (< 200); upgrade: large effect (SMD 1.56, CI 0.97 to 2.14)
+tsukui2020-C20	species	mouse: silica	effect	Inconclusive	Very low	1	1	78.9	78.9	78.9		0	0	0.8374	-0.5116	2.1863	imprecision: 1 test(s), 12 donor units
+tsukui2020-C21	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+tsukui2020-C21	species	mouse: bleomycin, within cases	pattern	Supported	Low	5	5	98.4	96.9	96.9	enomoto2024	2	0				inconsistency: detected in 40% of datasets; imprecision: 122 donor units
+tsukui2020-C22	species	mouse: Sftpc I73T	effect	Likely supported	Very low	1	1	87.9	87.9	87.9		1	0	1.5337	-0.0829	3.1504	imprecision: 1 test(s), 8 donor units
+tsukui2020-C22	species	mouse: bleomycin (days 10-28)	effect	Supported	High	8	8	100.0	100.0	100.0	enomoto2024	6	0	1.3784	0.89	1.8669	imprecision: 84 donor units (< 200); upgrade: large effect (SMD 1.38, CI 0.89 to 1.87)
+tsukui2020-C22	species	mouse: silica	effect	Likely supported	Very low	1	1	82.0	82.0	82.0		0	0	0.9705	-0.3926	2.3337	imprecision: 1 test(s), 12 donor units
+tsukui2020-C23	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+tsukui2020-C23	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	5	5	98.4	96.9	96.9	aran2019	3	0				imprecision: 119 donor units
+vannan2025-C22	species	mouse: Sftpc I73T, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 8 donor units
+vannan2025-C22	species	mouse: bleomycin, within cases	pattern	Supported	Moderate	6	6	99.2	98.4	98.4	aran2019	3	0				imprecision: 131 donor units
+vannan2025-C22	species	mouse: silica, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 12 donor units
+vannan2025-C25	species	mouse: bleomycin (days 10-28)	effect	Likely supported	Very low	2	2	84.9	52.9	86.8	strunz2020	0	0	0.608	-0.1793	1.3954	indirectness: 100% of weight with two mismatches (region, state proxy); imprecision: 2 test(s), 29 donor units

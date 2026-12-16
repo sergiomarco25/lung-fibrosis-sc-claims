@@ -7,6 +7,9 @@ null_pattern = 'not significantly|no significant|not changed|unchanged|no differ
 
 rules = [
     # experiments no expression dataset of the project reproduces
+    # 2026-12-11: the words "lineage", "bulk" and "transfer" also catch comparisons that are testable ("DATPs vs other
+    # AT2-lineage clusters", "non-lineage-labeled cells", "bulk lung"): choi2020-C02, choi2020-C14 and mayr2021-C32 are
+    # set in claims/contrast_overrides.tsv rather than here, so no other claim moves.
     ["organoid|in vitro|culture|plating|lineage|ablation|fl/fl|knockout|overexpression|transfer|nutlin|inhibitor|digoxin|il-1b-treated|conditioned medium|eqtl|gwas|egene|esnp|proteom|balf protein|plasma|singler|annotation|bulk|rnascope|staining|surface-marker|ctgf-gfp|precision-cut|neonatal|lps-injured|lung adenocarcinoma|mashr|sorted macrophages|atac", "not_available"],
     ["nintedanib", "nintedanib_vs_bleo"],
     ["aged vs young bleomycin", "aged_vs_young_bleo"],

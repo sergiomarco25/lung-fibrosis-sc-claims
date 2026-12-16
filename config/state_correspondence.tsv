@@ -1,0 +1,42 @@
+# Cell-state counterparts between human and mouse for the cross-species tests (oktopy.orthology). Curated
+# 2026-12-11 from the cited papers; relation: same / equivalent / partial / none. States not listed are not tested
+# in the other species.
+state	species	counterpart	counterpart_species	relation	reference	note
+AT1		AT1		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+AT2		AT2		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+Ciliated		Ciliated		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+Alveolar macrophages		Alveolar macrophages		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+Interstitial macrophages		Interstitial macrophages		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+Myofibroblasts		Myofibroblasts		same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved cell type in the human-mouse comparison
+Club		Club		partial	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	club cells differ in gene expression and distribution between species
+Basal		Basal		partial	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	mouse basal cells are confined to the trachea; human basal cells line the airways down to small bronchioles
+Goblet		Goblet		partial	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	goblet cells are rare in the healthy mouse airway
+Alveolar fibroblasts		Alveolar fibroblasts		same	Tsukui 2020 Nat Commun doi:10.1038/s41467-020-15647-5	described in both species by the same study
+Adventitial fibroblasts		Adventitial fibroblasts		same	Tsukui 2020 Nat Commun doi:10.1038/s41467-020-15647-5	described in both species by the same study
+CTHRC1+ fibroblasts		CTHRC1+ fibroblasts		same	Tsukui 2020 Nat Commun doi:10.1038/s41467-020-15647-5	described in both species by the same study
+Krt8+ ADI	mouse	Transitional AT2	human	equivalent	Strunz 2020 Nat Commun doi:10.1038/s41467-020-17358-3; Kobayashi 2020 Nat Cell Biol doi:10.1038/s41556-020-0542-8	KRT8-high transitional AT2-derived cells (PATS/ADI) found in human fibrotic lungs
+Krt8+ ADI	mouse	Aberrant basaloid	human	partial	Kobayashi 2020 Nat Cell Biol doi:10.1038/s41556-020-0542-8; Kadur Lakshminarasimha Murthy 2022 Nature doi:10.1038/s41586-022-04541-3	aberrant basaloid cells share the transitional programme but carry basal-like features absent in mouse; human AT2 regeneration passes through an AT0 state not seen in mouse
+Transitional AT2	human	Krt8+ ADI	mouse	equivalent	Strunz 2020 Nat Commun doi:10.1038/s41467-020-17358-3; Kobayashi 2020 Nat Cell Biol doi:10.1038/s41556-020-0542-8	
+Aberrant basaloid	human	Krt8+ ADI	mouse	partial	Kobayashi 2020 Nat Cell Biol doi:10.1038/s41556-020-0542-8; Kadur Lakshminarasimha Murthy 2022 Nature doi:10.1038/s41586-022-04541-3	basal-like features have no mouse counterpart
+Activated AT2	mouse		human	none	Strunz 2020 Nat Commun doi:10.1038/s41467-020-17358-3	no human counterpart established in the literature reviewed
+SCGB3A2+ secretory	human		mouse	none	Basil 2022 Nature doi:10.1038/s41586-022-04552-0; Kadur Lakshminarasimha Murthy 2022 Nature doi:10.1038/s41586-022-04541-3	respiratory-bronchiole secretory cells: the respiratory bronchioles have no mouse counterpart
+SPP1+ macrophages	human	Monocyte-derived macrophages	mouse	partial	Joshi 2020 Eur Respir J doi:10.1183/13993003.00646-2019	profibrotic monocyte-derived alveolar macrophages in fibrotic niches of both species; the mouse population is broader than the SPP1-high subset
+Monocyte-derived macrophages	mouse	SPP1+ macrophages	human	partial	Joshi 2020 Eur Respir J doi:10.1183/13993003.00646-2019	the human SPP1-high macrophages are a subset of what mouse studies call monocyte-derived
+Arg1+ macrophages	mouse		human	none		no human counterpart established in the literature reviewed
+Mfge8+ resolution macrophages	mouse		human	none		no human counterpart established in the literature reviewed
+PLIN2+ fibroblasts	human		mouse	none	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	lipofibroblast-like states differ between species; no agreed counterpart
+HAS1hi fibroblasts	human		mouse	none		no mouse counterpart established in the literature reviewed
+gCap	human	gCap	mouse	same	Gillich 2020 Nature doi:10.1038/s41586-020-2822-7	conserved between mouse and human
+aCap	human	aCap	mouse	same	Gillich 2020 Nature doi:10.1038/s41586-020-2822-7	aerocytes: conserved between mouse and human
+Arterial EC	human	Arterial EC	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	
+Venous EC	human	Venous EC	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	
+Systemic venous EC	human		mouse	none	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	no counterpart labelled in the mouse references
+Tregs	human	Tregs	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+CD4 T cells	human	CD4 T cells	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+CD8 T cells	human	CD8 T cells	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+cDC1	human	cDC1	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+cDC2	human	cDC2	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+pDC	human	pDC	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+Migratory DCs	human	Migratory DCs	mouse	same	Travaglini 2020 Nature doi:10.1038/s41586-020-2922-4	conserved immune lineage
+Langerhans DCs	human		mouse	none		no counterpart labelled in the mouse references
+FCN1hi monocytes	human		mouse	none		classical monocytes exist in mouse (Ly6C-high) but no mouse reference labels them as a state here

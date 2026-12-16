@@ -50,3 +50,9 @@ morse2019-C01	Alveolar macrophages	SPP1+ macrophages	versus	FABP4hi vs SPP1hi; g
 morse2019-C02	SPP1+ macrophages	Alveolar macrophages	versus	SPP1hi vs FABP4hi
 strunz2020-C16	Krt8+ ADI		versus	hallmark sets named only: no genes
 vannan2025-C19	Aberrant basaloid		versus	GO terms named only: no genes
+choi2020-C10	AT2		share	2026-12-11: homeostatic AT2 (hAT2) = AT2 state (Strunz 'AT2 cells'; activated AT2 kept apart); share of all epithelial cells, not of AT2-lineage cells (as choi2020-C01)
+truchi2025-C07	Alveolar macrophages		share	2026-12-11: no-difference claim on macrophage subsets, aged vs young bleomycin (days pooled): tested as the share of alveolar macrophages among macrophages (the rest: monocyte-derived, interstitial); one axis of the subset mix only, so a partial test
+morse2019-C12	FCN1hi monocytes		share	2026-12-11: FCN1hi monocyte/macrophages = FCN1hi monocytes of group phagocytes (share of monocytes + macrophages, as in Morse); graded lobes not available, IPF vs control
+choi2020-C02	Krt8+ ADI		versus	2026-12-11: DATP = Krt8+ ADI; named markers vs the rest of the epithelium. On transferred labels most of these genes are the state's canonical markers that gate the labels (agreement check), so there the test is close to circular; on Strunz's own labels it is not
+strunz2020-C27	AT1		versus	2026-12-11: AT1 vs the rest of the epithelium (Krt8+ ADI and other alveolar cells included); the contrast was empty (no rule matched 'AT1 vs ...')
+aran2019-C18	Monocyte-derived macrophages		versus	2026-12-11: C2/C3 = monocyte-derived macrophages (as aran2019-C07); Pdgfa vs the rest of the macrophages (C1 = alveolar macrophages mostly)

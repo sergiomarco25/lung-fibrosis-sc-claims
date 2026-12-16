@@ -1,0 +1,171 @@
+claim_id	category	reason
+adams2020-C16	contrast absent from all datasets (airway vs distal-lung vessels of normal lungs)	Considered for the curated designs (2026-12-11): no dataset samples airway and distal-lung vasculature of the same normal lungs apart, and the Xenium cores carry no anatomical-site label, so the comparison cannot be made.
+adams2020-C20	no engine test for this design (trajectory)	Considered for the curated designs: the claim places IPF myofibroblasts at the far end of the authors' diffusion pseudotime within myofibroblasts. A pseudotime inside one class has no labelled start or end to root it, and testing the archetype genes IPF vs control would test expression, not the position of IPF cells along the axis.
+adams2020-C21	no engine test for this design (trajectory)	"Considered for the curated designs: the claim is that IPF fibroblasts are only marginally enriched at the far end of the authors' fibroblast pseudotime; ""marginal"" sets no threshold and the axis has no labelled end to root a pseudotime."
+adams2020-C22	no engine test for this design (trajectory)	Considered for the curated designs: PAGA edge confidence between fibroblasts and myofibroblasts is a property of the authors' graph and clustering; no donor-level quantity tests it.
+adams2020-C27	no engine test for this design (gene network)	Considered for the curated designs: density and modularity of an inferred gene-regulatory network are properties of the network method, not a donor-level quantity.
+adams2020-C28	gene list not available	The top 300 PageRank genes are not in the supplement; only GO terms are named.
+aran2019-C01	method or annotation claim	About how well SingleR annotates cells, a method claim rather than a finding to re-test in tissue.
+aran2019-C02	method or annotation claim	About SingleR relabelling cells of a culture dataset, a method claim.
+aran2019-C03	method or annotation claim	About SingleR resolving PBMC subtypes, a method claim.
+aran2019-C05	no engine test for this design (continuum of reference scores)	Considered for the curated designs: a continuum of correlation scores against external bulk references; no gene list and no reference profiles in the project.
+aran2019-C06	gene list not available	The subcluster genes (Supplementary Table 2) could not be downloaded (author manuscript refused to scripts).
+aran2019-C09	gene list not available	The C1 and C3 genes (Supplementary Table 2) could not be downloaded, so the intermediate position of C2 cannot be scored.
+aran2019-C10	gene list not available	Needs the C2/C3 genes (not downloadable) in sorted macrophages at week 4 vs week 2; neither is in the project.
+aran2019-C11	lineage tracing/perturbation	A telomere-dysfunction mouse model (SPC-CreERT2 / Trf1) that no dataset of the project contains.
+aran2019-C12	gene list not available	The human orthologues of the C1 genes (Supplementary Table 3) could not be downloaded.
+aran2019-C16	lineage tracing/perturbation	Counts of Cx3cr1-lineage (TdTomato) cells from fate mapping.
+aran2019-C17	no engine test for this design (spatial position)	Considered for the curated designs: contact of lineage-traced (Cx3cr1 TdTomato+) SiglecF+ macrophages with fibroblast clusters in mouse sections; the project has no mouse spatial data and no lineage label.
+aran2019-C19	in vitro/organoid	Conditioned-medium and gap-closure assays in culture.
+aran2019-C20	lineage tracing/perturbation	Ablation of Cx3cr1+ cells (DTA mice).
+aran2019-C21	gene list not available	The fibroblast cluster markers and the cell-cycle gene set are named but not listed.
+aran2019-C22	contrast absent from all datasets (fibrotic vs non-fibrotic regions)	Considered for the curated designs: vannan2025 has more and less affected cores (the grade design), but PDGFA is not in its 343-gene Xenium panel; no other dataset keeps regions apart.
+choi2020-C11	contrast absent from all datasets (bleomycin day 28 vs day 14)	Considered for the curated designs: no mouse dataset has both day 14 and day 28 after bleomycin with the DATP / AT2 subsets labelled.
+choi2020-C17	in vitro/organoid	IL-1b treatment of AT2 organoids.
+choi2020-C18	lineage tracing/perturbation	AT2 lineage tracing (SPC-CreERT2) after bleomycin.
+choi2020-C19	lineage tracing/perturbation	Ndrg1 / Krt8 lineage tracing.
+choi2020-C20	lineage tracing/perturbation	Ndrg1 / Krt8 lineage tracing and organoids from sorted DATPs.
+choi2020-C21	lineage tracing/perturbation	Deletion of Il1r1 in AT2 cells.
+choi2020-C22	no engine test for this design (cell-cycle phase)	Considered for the curated designs: Il1r1 in G2/M vs S-phase cells within cycling AT2 cells at day 14 needs cell-cycle phase calls within the cycling AT2 cells of each mouse (tens per animal in the mouse datasets); not implemented in this round.
+choi2020-C25	lineage tracing/perturbation	Hif1a deletion and digoxin treatment.
+choi2020-C26	lineage tracing/perturbation	Il1r1 lineage tracing.
+choi2020-C27	bulk or other cohort not in the project	ATAC-seq of sorted Il1r1+ AT2 cells; no chromatin data in the project.
+choi2020-C28	in vitro/organoid	Sustained IL-1b in organoids.
+choi2020-C30	gene list not available	Needs the human KRT17+ marker list scored in mouse DATPs; the claim names only KRT17 and no cross-species list is linked to it.
+choi2020-C31	bulk or other cohort not in the project	Lung adenocarcinoma tissue; no tumour dataset in the project.
+habermann2020-C26	gene list not available	The ECM genes are only in the Fig. 1F heat map, not in the supplement.
+habermann2020-C27	no engine test for this design (cell communication)	Considered for the curated designs: the claim is about a ligand-receptor network (integrin signalling as the central route, networks enriched for DE genes) and names no ligand-receptor pairs to test.
+habermann2020-C28	method or annotation claim	Recovery of the states by label transfer in other datasets; a method claim (the project's own label transfer and agreement check speak to it, but there is no claim test).
+habermann2020-C29	protein or histology measure	Cell counts by RNA in situ hybridisation in sections.
+habermann2020-C30	protein or histology measure	Depth of HAS1+ fibroblasts from the pleura in sections.
+habermann2020-C31	bulk or other cohort not in the project	One biopsy of an asymptomatic person with familial IPF.
+kobayashi2020-C01	in vitro/organoid	A cluster found in day-10 alveolar organoids.
+kobayashi2020-C02	in vitro/organoid	A PATS subset found in organoids; no dataset labels it.
+kobayashi2020-C03	in vitro/organoid	A PATS subset found in organoids; no dataset labels it.
+kobayashi2020-C05	bulk or other cohort not in the project	LPS-injured mouse lung; no LPS model in the project.
+kobayashi2020-C07	lineage tracing/perturbation	Selective AEC1 ablation by diphtheria toxin.
+kobayashi2020-C08	lineage tracing/perturbation	AEC2 lineage tracing after bleomycin.
+kobayashi2020-C09	lineage tracing/perturbation	Marker staining of lineage-labelled AEC2 cells over days 8-12.
+kobayashi2020-C10	no engine test for this design (trajectory)	Considered for the curated designs: RNA velocity between Ctgf+ and Lgals3+ PATS subsets of organoid and LPS data; the subsets are not labelled in any dataset and velocity needs spliced/unspliced counts.
+kobayashi2020-C11	lineage tracing/perturbation	Krt19 lineage tracing.
+kobayashi2020-C14	protein or histology measure	Senescence and DNA-damage staining (X-gal, p21, gH2AX) in sections.
+kobayashi2020-C15	in vitro/organoid	2D culture of AEC2 cells.
+kobayashi2020-C16	lineage tracing/perturbation	Nutlin-3a treatment.
+kobayashi2020-C17	lineage tracing/perturbation	Trp53 deletion in AEC2 cells.
+kobayashi2020-C18	bulk or other cohort not in the project	Histone-mark and TP53 ChIP profiles; no chromatin data in the project.
+kobayashi2020-C23	gene list not available	KEGG terms are named without member genes.
+kobayashi2020-C26	protein or histology measure	Marker staining in fibrotic vs non-fibrotic regions of IPF sections.
+kobayashi2020-C27	protein or histology measure	Senescence and DNA-damage staining in IPF sections.
+mayr2021-C12	bulk or other cohort not in the project	Micro-CT-staged IPF cores (GSE124685, bulk); no staged samples in the project.
+mayr2021-C13	bulk or other cohort not in the project	Micro-CT-staged IPF cores (GSE124685, bulk); no staged samples in the project.
+mayr2021-C14	bulk or other cohort not in the project	Micro-CT-staged IPF cores (GSE124685, bulk); no staged samples in the project.
+mayr2021-C15	bulk or other cohort not in the project	Micro-CT-staged IPF cores (GSE124685, bulk); no staged samples in the project.
+mayr2021-C16	bulk or other cohort not in the project	Micro-CT-staged IPF cores (GSE124685, bulk); no staged samples in the project.
+mayr2021-C17	bulk or other cohort not in the project	BALF proteome against plasma LDH and a mouse BALF proteome.
+mayr2021-C18	bulk or other cohort not in the project	BALF protein levels by ILD diagnosis.
+mayr2021-C19	bulk or other cohort not in the project	BALF proteins against lung function (DLCO).
+mayr2021-C20	bulk or other cohort not in the project	BALF protein associations with lung function.
+mayr2021-C21	bulk or other cohort not in the project	A classifier trained on BALF proteins and lung function.
+mayr2021-C24	genes not detected	CFHR1 and SSTR2 are not among the genes kept in any dataset's pericyte tables (too lowly expressed in pericytes, or too few pericytes).
+mayr2021-C25	gene list not available	Pathway categories are named without genes, and the pericyte DE table behind them is not in the supplement.
+mayr2021-C27	no engine test for this design (trajectory)	Considered for the curated designs: the activated (SSTR2+/CFHR1+) pericyte state has no label in any dataset, so a path from resting to activated pericytes cannot be defined.
+mayr2021-C28	protein or histology measure	SSTR2 immunohistochemistry against the Ashcroft score.
+mayr2021-C29	protein or histology measure	Pericyte staining around remodelled vessels.
+mayr2021-C38	bulk or other cohort not in the project	CRTAC1 protein in BALF and plasma against lung function.
+mayr2021-C39	bulk or other cohort not in the project	BALF CFHR1 against lung function.
+mayr2021-C40	bulk or other cohort not in the project	Plasma proteome by ILD severity.
+morse2019-C04	no engine test for this design (composition ranking)	Which macrophage subset dominates normal lavage; there is no case-reference contrast to test.
+morse2019-C16	contrast absent from all datasets (IPF upper lobe vs control)	Considered for the curated designs: upper and lower lobes of IPF lungs are not kept apart in any dataset.
+morse2019-C22	contrast absent from all datasets (control, IPF upper lobe, IPF lower lobe)	Considered for the curated designs: lobes are not kept apart in any dataset.
+morse2019-C31	subpopulation not labelled in any dataset	Proliferating macrophages by subset in IPF lower lobes; no dataset labels them and lobes are not kept apart.
+morse2019-C32	no engine test for this design (cell communication)	Considered for the curated designs: the claim is about the density of a causal graph of DE genes between SPP1hi macrophages and fibroblasts, a property of the authors' graphical model.
+morse2019-C33	gene list not available	GO processes are named without genes and the paper's tables are not in the project.
+morse2019-C34	gene list not available	GO categories per macrophage subset are named without genes.
+morse2019-C36	protein or histology measure	Osteopontin and MERTK staining in lower vs upper lobes.
+morse2019-C37	protein or histology measure	EdU labelling and co-staining of explant cells by lobe.
+natri2024-C01	genetics eQTL/GWAS	eQTL mapping needs donor genotypes, which the project does not hold.
+natri2024-C02	genetics eQTL/GWAS	Counts of eGenes per cell type; needs genotypes.
+natri2024-C03	genetics eQTL/GWAS	Patterns of eQTL effect sizes across cell types; needs genotypes.
+natri2024-C04	genetics eQTL/GWAS	Sharing of eQTLs between cell types; needs genotypes.
+natri2024-C05	genetics eQTL/GWAS	Classes of eQTLs (global, multi-cell-type, unique); needs genotypes.
+natri2024-C06	genetics eQTL/GWAS	Clusters of eQTL effects across cell types; needs genotypes.
+natri2024-C07	genetics eQTL/GWAS	Disease-interaction eQTLs; needs genotypes.
+natri2024-C08	genetics eQTL/GWAS	Properties of interaction eQTLs; needs genotypes.
+natri2024-C09	genetics eQTL/GWAS	Overlap of interaction-eQTL genes with DE genes; the interaction-eQTL gene set comes from genotype data.
+natri2024-C10	genetics eQTL/GWAS	Overlap of interaction-eQTL genes with non-DE genes; the gene set comes from genotype data.
+natri2024-C11	genetics eQTL/GWAS	A genotype-by-disease effect at one SNP (rs2003916).
+natri2024-C12	genetics eQTL/GWAS	Transcription-factor motifs at interaction-eQTL SNPs.
+natri2024-C13	genetics eQTL/GWAS	Overlap of TF genes disrupted by interaction eQTLs with DE genes; the TF list comes from genotype data.
+natri2024-C15	genetics eQTL/GWAS	Expression by rs2003916 genotype group; no genotypes in the project.
+natri2024-C16	genetics eQTL/GWAS	Enrichment of single-cell eQTLs among GTEx eQTLs.
+natri2024-C17	genetics eQTL/GWAS	Enrichment of eQTLs at IPF GWAS loci.
+natri2024-C18	genetics eQTL/GWAS	Interaction eQTLs at IPF GWAS loci.
+natri2024-C19	genetics eQTL/GWAS	Cell types where IPF risk variants act as eQTLs.
+natri2024-C20	genetics eQTL/GWAS	Colocalisation of eQTLs with IPF GWAS loci.
+natri2024-C21	genetics eQTL/GWAS	Colocalisation of the MUC5B eQTL with IPF GWAS.
+natri2024-C22	genetics eQTL/GWAS	Colocalisation of the DSP eQTL with IPF GWAS.
+natri2024-C23	genetics eQTL/GWAS	Colocalisation of the KANSL1 eQTL with IPF GWAS.
+natri2024-C24	genetics eQTL/GWAS	Colocalisation of the JAML eQTL with IPF GWAS.
+natri2024-C25	genetics eQTL/GWAS	Colocalisation of asthma and IPF GWAS signals.
+peyser2019-C01	gene list not available	The 49-gene activated-fibroblast signature is not available (only the abstract could be read).
+peyser2019-C03	gene list not available	Needs the 49-gene signature, which is not available.
+peyser2019-C04	gene list not available	Needs the activated-fibroblast genes, which are not available.
+peyser2019-C05	no engine test for this design (conceptual claim)	Considered for the curated designs: that single markers fail to capture myofibroblast biology names no measurable quantity.
+peyser2019-C06	no engine test for this design (conceptual claim)	"Considered for the curated designs: the 49-gene activation signature is not released as a gene list, and ""poorly correlated"" sets no threshold."
+peyser2019-C07	no engine test for this design (conceptual claim)	Considered for the curated designs: names no gene, cell type or quantity to test.
+peyser2019-C10	subpopulation not labelled in any dataset	No dataset labels proliferating myeloid cells (Peyser's release has clusters only), and the whole immune class would be a different quantity.
+reyfman2019-C08	gene list not available	The CTD Pulmonary Fibrosis gene set is external (ctdbase.org); its members are not in the paper.
+reyfman2019-C09	gene list not available	The CTD Pulmonary Fibrosis gene set is external; its members are not in the paper.
+reyfman2019-C10	gene list not available	The CTD Pulmonary Fibrosis gene set is external; its members are not in the paper.
+reyfman2019-C11	bulk or other cohort not in the project	Bulk RNA-seq of whole lung and sorted cells, scored with an external gene set.
+reyfman2019-C12	bulk or other cohort not in the project	Agreement of single-cell with bulk fold changes; the bulk data are not in the project.
+reyfman2019-C13	gene list not available	The Notch genes are only in the Fig. 4A dot plot.
+reyfman2019-C14	gene list not available	The Notch target genes are only in the Fig. 4A dot plot.
+reyfman2019-C15	gene list not available	The EMT genes are only in the Fig. 4A dot plot.
+reyfman2019-C19	gene list not available	The 1,311-gene senescence list is external (reference 46).
+reyfman2019-C20	gene list not available	The senescence list is external and the AT2 cluster is not labelled in any dataset.
+reyfman2019-C21	subpopulation not labelled in any dataset	The reyfman2019 release has no cluster labels and no dataset labels this AT2 cluster (DMBT1/SERPINA1/CHI3L1).
+reyfman2019-C26	gene list not available	The AXIN2+ progenitor signature is external (Zacharias 2018) and the claim is an absence of a subcluster.
+reyfman2019-C27	protein or histology measure	RNAscope of CHI3L1 and SPP1 in sections.
+reyfman2019-C28	protein or histology measure	Protein in a subpopulation of alveolar macrophages.
+strunz2020-C02	subpopulation not labelled in any dataset	Strunz's release labels only non-classical (Ly6c2-) monocytes; no mouse dataset labels Ly6c2+ monocytes.
+strunz2020-C06	no engine test for this design (count of changing genes)	Considered for the curated designs: a count of genes changing over time depends on the DE method and thresholds; no comparable quantity.
+strunz2020-C10	protein or histology measure	Krt8 protein staining over the time course.
+strunz2020-C13	protein or histology measure	Cell shape in precision-cut lung slices.
+strunz2020-C14	bulk or other cohort not in the project	Hyperoxia and influenza injury models are not in the project.
+strunz2020-C16	gene list not available	Hallmark gene sets are named without member genes.
+strunz2020-C18	no engine test for this design (cell communication)	Considered for the curated designs: the number of receptor-ligand pairs per cell-type pair depends on the ligand-receptor resource and its thresholds; no pairs are named.
+strunz2020-C22	no engine test for this design (trajectory)	Considered for the curated designs: MHC-II+ club cells are not labelled in any dataset, and the one-week lag between the two conversions needs labelled time-resolved paths.
+strunz2020-C23	lineage tracing/perturbation	Sftpc and Sox2 lineage tracing.
+strunz2020-C28	in vitro/organoid	Wnt inhibition of isolated AT2 cells in culture.
+strunz2020-C29	protein or histology measure	YAP and pSMAD2 staining.
+strunz2020-C32	gene list not available	The human basaloid gene list is not in the supplement; the claim is a cross-species similarity score.
+strunz2020-C33	gene list not available	The Cdc42-knockout state signature is external (GEO), not in the supplement.
+strunz2020-C34	protein or histology measure	KRT8 protein staining in human ARDS and fibrotic lungs.
+strunz2020-C35	protein or histology measure	KRT8/KRT17 co-staining in IPF sections.
+strunz2020-C36	no engine test for this design (cell communication)	Considered for the curated designs: altered communication over the time course, without named ligands or receptors.
+truchi2025-C01	protein or histology measure	Fibrosis resolution by histology in aged vs young mice.
+truchi2025-C02	no engine test for this design (spatial topics)	Considered for the curated designs: Visium topics of the authors are not in the project (truchi2025 is single-cell).
+truchi2025-C03	genes not detected	Too few plasma cells in the mouse datasets to test aged vs young (truchi2025 is the only aged-vs-young set).
+truchi2025-C04	no engine test for this design (spatial topics)	Considered for the curated designs: a Visium topic of the authors; not in the project.
+truchi2025-C08	subpopulation not labelled in any dataset	SV EC are not labelled in any mouse dataset (Truchi's GEO release has no labels; Strunz has capillary/vascular EC only).
+truchi2025-C10	subpopulation not labelled in any dataset	sCap are not labelled in any mouse dataset.
+truchi2025-C12	subpopulation not labelled in any dataset	Lrg1+ gCap and aCap are not labelled in any mouse dataset.
+truchi2025-C25	subpopulation not labelled in any dataset	Truchi's endothelial subsets are not labelled in any mouse dataset, and the day-14-only aged vs young contrast is absent.
+truchi2025-C26	subpopulation not labelled in any dataset	Truchi's endothelial subsets are not labelled in any mouse dataset, and the day-28-only aged vs young contrast is absent.
+truchi2025-C27	subpopulation not labelled in any dataset	PV EC and arterial EC are not labelled in any mouse dataset.
+truchi2025-C28	subpopulation not labelled in any dataset	Lrg1-negative gCap and aCap are not labelled in any mouse dataset; all capillaries together would be a different quantity.
+truchi2025-C38	in vitro/organoid	LRG1 overexpression in cultured endothelial cells.
+tsukui2020-C08	no engine test for this design (spatial position)	Considered for the curated designs: anatomical positions of fibroblast subsets in mouse sections; the project has no mouse spatial data.
+tsukui2020-C11	no engine test for this design (trajectory)	Considered for the curated designs: the direction of RNA velocity into the Cthrc1+ cluster needs spliced/unspliced counts; the gene trends along the same path are tested for tsukui2020-C12 and C13.
+tsukui2020-C24	protein or histology measure	CTHRC1 RNA and protein in fibroblastic foci of IPF sections.
+tsukui2020-C25	subpopulation not labelled in any dataset	Peribronchial fibroblasts are not labelled in any dataset, and the four genes mark three subsets in opposite directions.
+tsukui2020-C26	lineage tracing/perturbation	Adoptive transfer of fibroblasts into bleomycin hosts.
+tsukui2020-C27	in vitro/organoid	TGF-beta stimulation of cultured fibroblasts.
+tsukui2020-C29	in vitro/organoid	Migration of purified cells in a gap assay.
+tsukui2020-C30	lineage tracing/perturbation	Engraftment after intratracheal transfer of purified cells.
+vannan2025-C15	no engine test for this design (spatial niches)	Considered for the curated designs: the claim's subject is epithelial detachment from the basement membrane, a histological annotation not released with the data. (That T3 and C3 hold 96% and 64% of KRT5-/KRT17+ cells is a count in the same data, not a test.)
+vannan2025-C19	gene list not available	GO terms are named without member genes.
+vannan2025-C20	no engine test for this design (spatial niches)	Considered for the curated designs: granulomas, lymphoid structures and multinucleated cells are histological annotations not released with the data.
+vannan2025-C32	no engine test for this design (pathology pseudotime)	Considered for the curated designs: shares of significant gene associations by cell type along the airspace pseudotime come from the authors' per-cell-type GAM fits; their count depends on that model and its thresholds.
+vannan2025-C33	no engine test for this design (pathology pseudotime)	Considered for the curated designs: as vannan2025-C32, for the late stage.
