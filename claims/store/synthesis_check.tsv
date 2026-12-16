@@ -1,7 +1,1 @@
 level	item	problem
-error	narrative.md#human_lung	CS-H04 is cited as 'partly supported' but its verdict is 'supported'
-error	narrative.md#human_lung	CS-H07 is cited as 'inconclusive' but its verdict is 'partly supported'
-error	narrative.md#human_lung	CS-H12 is cited as 'partly supported' but its verdict is 'supported'
-error	narrative.md#human_lung	CS-H15 is cited as 'not yet tested' but its verdict is 'supported'
-error	narrative.md#mouse	CS-M08 is cited as 'partly supported' but its verdict is 'supported'
-error	narrative.md#mouse	CS-M07 is cited as 'supported' but its verdict is 'partly supported'

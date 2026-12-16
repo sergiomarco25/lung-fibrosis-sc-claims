@@ -219,8 +219,8 @@ statements:
   - vannan2025-C14
   - vannan2025-C15
   - vannan2025-C16
-  note: Niche and graded-region claims need spatial neighbourhoods and region-level units, which the engine's templates
-    do not test yet.
+  note: Niche and graded-region claims are tested with curated spatial designs (claims/design_tests.tsv), in the source
+    study's data only.
 - id: CS-H16
   statement: 'Wnt signalling rises in the fibrotic human epithelium: the Wnt target AXIN2 is higher'
   short: AXIN2 / Wnt rises (human)
